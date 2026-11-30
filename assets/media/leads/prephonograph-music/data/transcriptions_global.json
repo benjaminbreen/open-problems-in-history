@@ -1,0 +1,625 @@
+{
+  "description": "Scan-verified pre-phonograph non-Western musical transcriptions (1585-1891) across all 7 inhabited continents for quantitative copy-dependence phylogeny & playable audio synthesis.",
+  "count": 42,
+  "melodies": [
+    {
+      "id": "du_halde_1736_air1",
+      "label": "Du Halde (1736, Tome III p. 328) Airs Chinois No. 1 [Liu-ye-jin]",
+      "year": 1736,
+      "region": "East Asia (China)",
+      "clef_original": "French violin clef (G4 on line 1), C time, 0 sharps",
+      "unit": "eighth=1",
+      "key_accidentals": {},
+      "abc": "g2 e d B2 B2 | g2 e d e2 e g | a3/2 g/2 e d B d d g | e d G A B2 B2 | B d d B d2 e g | d2 d2 e g e d | B2 B2 A G B A | G2 G2 A2 G A | G2 G A B A G A | B2 B2 B d d B | d2 e g d2 d2 | e g e d B2 B2 | A G B A G2 G2",
+      "source_corpus": "internet_archive_pilot"
+    },
+    {
+      "id": "rousseau_1767_chinois",
+      "label": "Rousseau (1767/68, Dictionnaire Planche N) Air Chinois",
+      "year": 1767,
+      "region": "East Asia (China)",
+      "clef_original": "Treble clef (G4 on line 2), cut time, 0 sharps",
+      "unit": "eighth=1",
+      "key_accidentals": {},
+      "abc": "g2 e d B2 B2 | g2 e d e2 e g | a f f d B d d g | e d G A B2 B2 | B d d B d2 e g | d2 d2 e g e d | B2 B2 A G B A | G2 G2 A2 G A | G2 G A B A G A | B2 B2 B d d B | d2 e g d2 d2 | e g e d B2 B2 | A G B A G2 G2",
+      "source_corpus": "internet_archive_pilot"
+    },
+    {
+      "id": "laborde_amiot_1780_lieou",
+      "label": "Laborde / Amiot (1780, Essai Tome I p. 146) Lieou ye Kin (from gongche)",
+      "year": 1780,
+      "region": "East Asia (China)",
+      "clef_original": "Treble clef (G4 on line 2), C time Grave, 0 sharps",
+      "unit": "eighth=1",
+      "key_accidentals": {},
+      "abc": "g4 e2 d2 | B4 B4 | g4 e2 d2 | e4 e4 | a2 g2 e2 d2 | B2 d2 d2 g2 | e2 d2 G2 A2 | B4 B4 | B2 d2 d2 B2 | d4 e2 g2 | d4 d4 | e2 g2 e2 d2 | B4 B4 | A2 G2 B2 A2 | G4 G4 | A4 G2 A2 | G4 G4 | A4 G2 A2 | B4 B4 | B2 d2 d2 B2 | d4 e2 g2 | d4 d4 | e2 g2 e2 d2 | B4 B4 | A2 G2 B2 A2 | G4 G4",
+      "source_corpus": "internet_archive_pilot"
+    },
+    {
+      "id": "crotch_1808_316_chinese",
+      "label": "Crotch (1808, Specimens p. 153 No. 316) Chinese Tune",
+      "year": 1808,
+      "region": "East Asia (China)",
+      "clef_original": "Treble clef, 2/4 time, 1 sharp (F#), with G-D bass drone",
+      "unit": "eighth=1",
+      "key_accidentals": {
+        "F": 1
+      },
+      "abc": "g2 e d | B2 B2 | g2 e d | e2 e g | a3/2 g/2 e d | B d d g | e d G A | B2 B2 | B d d B | d2 e g | d2 d2 | e g e d | B2 B2 | A G B A | G2 G2 | A2 G A | G2 G A | B A G A | B2 B2 | B d d B | d2 e g | d2 d2 | e g e d | B2 B2 | A G B A | G2 G2",
+      "source_corpus": "internet_archive_pilot"
+    },
+    {
+      "id": "shaw_1738_bedouin",
+      "label": "Shaw (1738, Barbary p. 272) The Bedoween Airs",
+      "year": 1738,
+      "region": "North Africa (Algeria)",
+      "clef_original": "Treble clef, C then 3/4, 0 sharps",
+      "unit": "eighth=1",
+      "key_accidentals": {},
+      "abc": "e f | g2 g2 g2 g2 | g a g f e c e f | g a g f e c e f | g a g f e c | g2 g2 g2 | f3 e d2 | c6",
+      "source_corpus": "internet_archive_pilot"
+    },
+    {
+      "id": "crotch_1808_313_bedouin",
+      "label": "Crotch (1808, Specimens p. 152 No. 313) Air Bedouin",
+      "year": 1808,
+      "region": "North Africa (Algeria, labeled Arabian)",
+      "clef_original": "Treble clef + bass octave doubling, C then 3/4, 0 sharps",
+      "unit": "eighth=1",
+      "key_accidentals": {},
+      "abc": "e f | g2 g2 g2 g2 | g a g f e c e f | g a g f e c e f | g a g f e c | g2 g2 g2 | f3 e d2 | c6",
+      "source_corpus": "internet_archive_pilot"
+    },
+    {
+      "id": "barrow_1804_boatmen",
+      "label": "Barrow (1804, Travels in China p. 81) Chinese Boatmen Song (Solo)",
+      "year": 1804,
+      "region": "East Asia (China)",
+      "clef_original": "Treble clef, 2/4 time, 1 sharp (F#)",
+      "unit": "eighth=1",
+      "key_accidentals": {
+        "F": 1
+      },
+      "abc": "g3 f/2 e/2 | d d | B B | G G | D/2 G/2 F/2 G/2 | G G | B A | G G",
+      "source_corpus": "internet_archive_pilot"
+    },
+    {
+      "id": "crotch_1808_320_boatmen",
+      "label": "Crotch (1808, Specimens p. 154 No. 320) Song of the Chinese Boatmen (Canon)",
+      "year": 1808,
+      "region": "East Asia (China)",
+      "clef_original": "Treble clef, 2/4 time, 1 flat (Bb)",
+      "unit": "eighth=1",
+      "key_accidentals": {
+        "B": -1
+      },
+      "abc": "f3 e/2 d/2 | c c | A A | F F | C/2 E/2 F/2 C/2 | F F | A A | F F",
+      "source_corpus": "internet_archive_pilot"
+    },
+    {
+      "id": "lery_1585_tupinamba_composite",
+      "label": "Lery (1585, Bresil pp. 159, 279, 285) Three Tupinamba Chants concatenated",
+      "year": 1585,
+      "region": "South America (Brazil - Tupinamba)",
+      "clef_original": "16th-c movable type C-clef, 1 flat (Bb)",
+      "unit": "quarter=1",
+      "key_accidentals": {
+        "B": -1
+      },
+      "abc": "G F A G G F A G G G F G | G G A G G G A G | c B A G F B A G F E F D E",
+      "source_corpus": "internet_archive_pilot"
+    },
+    {
+      "id": "rousseau_1767_canada",
+      "label": "Rousseau (1767/68, Planche N) Chanson des Sauvages du Canada [misattributed Brazil]",
+      "year": 1767,
+      "region": "Mislabeled North America (actually Brazil Tupinamba)",
+      "clef_original": "Soprano C-clef (C4 on line 1), 2 time",
+      "unit": "quarter=1",
+      "key_accidentals": {},
+      "abc": "G F A G2 G G F A G2 | G G A G G G A G | c2 B A G F B2 A G F E F D E2",
+      "source_corpus": "internet_archive_pilot"
+    },
+    {
+      "id": "burchell_1822_bushman",
+      "label": "Burchell (1822, Southern Africa p. 66) A Bushman Dance (Company vocal)",
+      "year": 1822,
+      "region": "Southern Africa (San)",
+      "clef_original": "Treble clef, C time, 2 sharps (F#, C#), half-sec per crotchet",
+      "unit": "eighth=1",
+      "key_accidentals": {
+        "F": 1,
+        "C": 1
+      },
+      "abc": "a2 | f2 f3/2 d/2 | d2 d3/2 f/2 | B2 d2 | d2 d2 d2",
+      "source_corpus": "internet_archive_pilot"
+    },
+    {
+      "id": "barrow_1804_mooliwa",
+      "label": "Barrow (1804, Travels in China p. 316) Moo-lee-wha [Jasmine Flower]",
+      "year": 1804,
+      "region": "East Asia (China)",
+      "source_corpus": "internet_archive_pilot",
+      "plate": "plates/barrow_1804/barrow_1804_p0340.png",
+      "clef_original": "Treble clef, C time, 2 sharps (F#, C#)",
+      "unit": "eighth=1",
+      "bpm": 108,
+      "key_accidentals": {
+        "F": 1,
+        "C": 1
+      },
+      "abc": "B2 B d e g g e | d2 d e d2 | B2 B d e g g e | d2 d e d2 | d2 d2 d2 A d | e2 e2 d4 | A2 G A B2 A G | E2 E G E4 | A G E G F3 G | B2 d g d4 | G2 A d G A F D | D4 E2 G2 | G3 A E F E D | D4"
+    },
+    {
+      "id": "bowdich_1819_fantee_dirge",
+      "label": "Bowdich (1819, Ashantee plate 3 No. 12) A Fantee Dirge [Flutes upper voice]",
+      "year": 1819,
+      "region": "West Africa (Ghana - Fante)",
+      "source_corpus": "internet_archive_pilot",
+      "plate": "plates/bowdich_1819/bowdich_1819_p0409.png",
+      "clef_original": "Treble clef, 2/4 Andante, 0 sharps (Flutes in parallel thirds)",
+      "unit": "eighth=1",
+      "bpm": 76,
+      "key_accidentals": {},
+      "abc": "A B2 A | A B2 A | A B2 A | G3 F | E4"
+    },
+    {
+      "id": "dukes_1885_fujian_mooliwa",
+      "label": "Dukes (1885, Everyday Life in China p. 243) Moo-lee-wha [copied from Barrow 1804]",
+      "year": 1885,
+      "region": "East Asia (China - Fujian)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044019572783",
+      "plate": "plates/harvard/dukes_1885_fujian_mooliwa.png",
+      "clef_original": "Treble clef, C time, 2 sharps (F#, C#)",
+      "unit": "eighth=1",
+      "bpm": 108,
+      "key_accidentals": {
+        "F": 1,
+        "C": 1
+      },
+      "abc": "B2 B d e g g e | d2 d e d2 | B2 B d e g g e | d2 d e d2 | d2 d2 d2 A d | e2 e2 d4 | A2 G A B2 A G | E2 E G E4 | A G E G F3 G | B2 d g d4 | G2 A d G A F D | D4 E2 G2 | G3 A E F E D | D4"
+    },
+    {
+      "id": "engel_1866_chinese_boat",
+      "label": "Engel (1866, National Music p. 134) Chinese Rowing Song 'Hai-yo hai-yau' [Solo, 4 bars]",
+      "year": 1866,
+      "region": "East Asia (China)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044041025362",
+      "plate": "plates/harvard/engel_1866_chinese_boat.png",
+      "clef_original": "Treble clef, 2/4, 1 sharp (F#)",
+      "unit": "eighth=1",
+      "bpm": 108,
+      "key_accidentals": {
+        "F": 1
+      },
+      "abc": "g3 f/2 e/2 | d d | B B | G G"
+    },
+    {
+      "id": "smith_1888_chinese_boat",
+      "label": "Smith (1888, Music of the Waters p. 352) Chinese Boatman's Song [Canon lower voice, F major]",
+      "year": 1888,
+      "region": "East Asia (China)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "HWDEYW",
+      "plate": "plates/harvard/smith_1888_chinese_boat.png",
+      "clef_original": "Treble clef, 2/4, 1 flat (Bb) [copied from Crotch 1808]",
+      "unit": "eighth=1",
+      "bpm": 108,
+      "key_accidentals": {
+        "B": -1
+      },
+      "abc": "C/2 E/2 F/2 C/2 | F F | A A | F F"
+    },
+    {
+      "id": "engel_1866_ashanti_dirge",
+      "label": "Engel (1866, National Music p. 158) Ashanti Funeral Dirge [mislabeled Bowdich Fantee Dirge]",
+      "year": 1866,
+      "region": "West Africa (Ghana - mislabeled Ashanti, actually Fante)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044041025362",
+      "plate": "plates/harvard/engel_1866_ashanti_dirge.png",
+      "clef_original": "Treble clef, 2/4 Andante, 0 sharps (Flutes upper voice)",
+      "unit": "eighth=1",
+      "bpm": 76,
+      "key_accidentals": {},
+      "abc": "A B2 A | A B2 A | A B2 A | G3 F | E4"
+    },
+    {
+      "id": "engel_1866_nile_boat",
+      "label": "Engel (1866, National Music p. 63) Nile Boatmen's Chorus 'Yulla haily ya salaamy'",
+      "year": 1866,
+      "region": "North Africa (Egypt)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044041025362",
+      "plate": "plates/harvard/engel_1866_nile_boat.png",
+      "clef_original": "Treble + Bass clef, C time, 1 sharp (F#)",
+      "unit": "eighth=1",
+      "bpm": 96,
+      "key_accidentals": {
+        "F": 1
+      },
+      "abc": "G2 G2 G2 D2 | B2 c2 d2 d2 | e2 c2 d4 | G2 G2 G2 B2 | G2 G2 G2 B2"
+    },
+    {
+      "id": "smith_1888_nile_boat",
+      "label": "Smith (1888, Music of the Waters p. 334) Nile Boatmen 'Yul-la nai-ly Ya sa-laa-my'",
+      "year": 1888,
+      "region": "North Africa (Egypt)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "HWDEYW",
+      "plate": "plates/harvard/smith_1888_nile_boat.png",
+      "clef_original": "Treble + Bass clef, C time, 1 sharp (F#) [copied from Engel 1866]",
+      "unit": "eighth=1",
+      "bpm": 96,
+      "key_accidentals": {
+        "F": 1
+      },
+      "abc": "e2 c2 d4 | G2 G2 G2 B2 | G2 G2 G2 B2"
+    },
+    {
+      "id": "wilkes_1845_samoa_boat",
+      "label": "Wilkes (1845, US Exploring Expedition v.2 p. 195) Samoan Boat-Song 'Fo-fa-e'",
+      "year": 1845,
+      "region": "Oceania (Samoa)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044058272733",
+      "plate": "plates/harvard/wilkes_1845_samoa_boat.png",
+      "clef_original": "Treble clef (2 voices), 2 flats (G minor) + explicit C# accidental",
+      "unit": "eighth=1",
+      "bpm": 100,
+      "key_accidentals": {
+        "B": -1,
+        "E": -1
+      },
+      "abc": "d3 ^c | d G | G G G G G | d G | d3 ^c | d G | G G G G"
+    },
+    {
+      "id": "smith_1888_samoa_boat",
+      "label": "Smith (1888, Music of the Waters p. 363) Samoan Boat-Song 'Fo-fa-e' [key sig & C# dropped!]",
+      "year": 1888,
+      "region": "Oceania (Samoa)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "HWDEYW",
+      "plate": "plates/harvard/smith_1888_samoa_boat.png",
+      "clef_original": "Treble clef (2 voices), 2/4, 0 flats [engraver dropped Wilkes 2 flats & C#]",
+      "unit": "eighth=1",
+      "bpm": 100,
+      "key_accidentals": {},
+      "abc": "d3 c | d G | G G G G G | d G | d3 c | d G | G G G G"
+    },
+    {
+      "id": "schweinfurth_1874_mittoo_en",
+      "label": "Schweinfurth (1874, Heart of Africa p. 487) Mittoo Air [South Sudan, English ed.]",
+      "year": 1874,
+      "region": "Sub-Saharan Africa (South Sudan - Mittu)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "TZ1JJE",
+      "plate": "plates/harvard/schweinfurth_1874_mittoo_en.png",
+      "clef_original": "Treble clef, 2/4, 1 flat (Bb)",
+      "unit": "eighth=1",
+      "bpm": 104,
+      "key_accidentals": {
+        "B": -1
+      },
+      "abc": "c A c A | c/2 c/2 d/2 c/2 B G | B G B G | B/2 B/2 c/2 B/2 A F | A F A F | G/2 G/2 A/2 G/2 F D | F D F D"
+    },
+    {
+      "id": "schweinfurth_1874_mittoo_de",
+      "label": "Schweinfurth (1874, Im Herzen von Afrika p. 498) Melodie der Mittu [German ed.]",
+      "year": 1874,
+      "region": "Sub-Saharan Africa (South Sudan - Mittu)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044088651419",
+      "plate": "plates/harvard/schweinfurth_1874_mittoo_de.png",
+      "clef_original": "Treble clef, 2/4, 1 flat (Bb)",
+      "unit": "eighth=1",
+      "bpm": 104,
+      "key_accidentals": {
+        "B": -1
+      },
+      "abc": "c A c A | c/2 c/2 d/2 c/2 B G | B G B G | B/2 B/2 c/2 B/2 A F | A F A F | G/2 G/2 A/2 G/2 F D | F D F D"
+    },
+    {
+      "id": "americanistas_1882_yaravi",
+      "label": "Congreso Internacional de Americanistas (1882, Madrid) Yaravies Quitenos",
+      "year": 1882,
+      "region": "South America (Ecuador - Quito)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "TZ12CJ",
+      "plate": "plates/harvard/americanistas_1882_yaravi.png",
+      "clef_original": "Treble + Bass clef, 1 sharp (F#)",
+      "unit": "eighth=1",
+      "bpm": 88,
+      "key_accidentals": {
+        "F": 1
+      },
+      "abc": "d e2 B A2 | G E G B2 | d d2 d d2"
+    },
+    {
+      "id": "grammatica_1883_yaravi_clone",
+      "label": "Grammatica frases, oraciones (1883 bound twin, phash dist=8) Yaravies Quitenos",
+      "year": 1883,
+      "region": "South America (Ecuador - Quito)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044080989452",
+      "plate": "plates/harvard/grammatica_1883_yaravi_clone.png",
+      "clef_original": "Treble + Bass clef, 1 sharp (F#) [identical lithographic plate to TZ12CJ]",
+      "unit": "eighth=1",
+      "bpm": 88,
+      "key_accidentals": {
+        "F": 1
+      },
+      "abc": "d e2 B A2 | G E G B2 | d d2 d d2"
+    },
+    {
+      "id": "wilkes_1845_samoa_war",
+      "label": "Wilkes (1845, US Exploring Expedition v.2 p. 115) Samoan War Song 'E-si-a Samoa'",
+      "year": 1845,
+      "region": "Oceania (Samoa)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044058272733",
+      "plate": "plates/harvard/wilkes_1845_samoa_war.png",
+      "clef_original": "Treble clef, 6/8, 2 flats (Bb, Eb)",
+      "unit": "eighth=1",
+      "bpm": 112,
+      "key_accidentals": {
+        "B": -1,
+        "E": -1
+      },
+      "abc": "c2 c d2 c | d3 B3 | d2 d d2 d | d3 B3 | A2 F F2 F | F2 F A2 A | B2 d B2 d | e2 A F2 F | F2 d B2 B | A2 d d2 d | d3 A3 | F2 F F2 F | F4"
+    },
+    {
+      "id": "bonwick_1870_bennelong_sydney",
+      "label": "Bonwick (1870, Tasmanians p. 35; from Jones 1811 / Bennelong 1790s) Wangal Sydney Song",
+      "year": 1811,
+      "region": "Australia (New South Wales - Wangal/Sydney)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044036967420",
+      "plate": "plates/harvard/bonwick_1870_tasmania.png",
+      "clef_original": "Treble clef, 2 flats (Bb, Eb), dotted-eighth/16th ostinato + leap to d5",
+      "unit": "eighth=1",
+      "bpm": 116,
+      "key_accidentals": {
+        "B": -1,
+        "E": -1
+      },
+      "abc": "G3/2 G/2 G3/2 G/2 | G3/2 G/2 G3/2 G/2 | E3/2 E/2 E3/2 E/2 | E3/2 E/2 E3/2 d/2 | d3"
+    },
+    {
+      "id": "engel_1866_nsw_australia",
+      "label": "Engel (1866, National Music p. 46) New South Wales Song 'Bar-ra-bu-la bar-ra-ma'",
+      "year": 1866,
+      "region": "Australia (New South Wales)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044041025362",
+      "plate": "plates/harvard/engel_1866_nsw_australia.png",
+      "clef_original": "Treble clef, 2/4, 2 flats (Bb, Eb), rhythmic monotone recitative",
+      "unit": "eighth=1",
+      "bpm": 112,
+      "key_accidentals": {
+        "B": -1,
+        "E": -1
+      },
+      "abc": "G/2 G/2 G G2 | G G G2 | G/2 G/2 G G G | G2 G2 | G/2 G/2 G G2"
+    },
+    {
+      "id": "hawaii_1868_liliuokalani",
+      "label": "Lilia K. Dominis [Queen Liliuokalani] (1868, Hawaiian Club Papers p. 126) He Mele La Hui Hawaii",
+      "year": 1868,
+      "region": "Oceania (Hawaii)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044019910470",
+      "plate": "plates/harvard/hawaii_1868_liliuokalani.png",
+      "clef_original": "4-part SATB choral score, 1 sharp (F#), soprano melody",
+      "unit": "eighth=1",
+      "bpm": 92,
+      "key_accidentals": {
+        "F": 1
+      },
+      "abc": "d/2 c/2 B2 B c | e2 B2 B A/2 B/2 | G4 B A B | c3 B B B B A"
+    },
+    {
+      "id": "engel_1866_tonga_song",
+      "label": "Engel (1866, National Music p. 163) Tonga Islanders Song [Upper part of 2-part harmony]",
+      "year": 1866,
+      "region": "Oceania (Tonga)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044041025362",
+      "plate": "plates/harvard/engel_1866_tonga_song.png",
+      "clef_original": "Treble clef, C time, 0 sharps, parallel 2-part vocal harmony",
+      "unit": "eighth=1",
+      "bpm": 96,
+      "key_accidentals": {},
+      "abc": "c2 c2 c B A B | c2 c2 c B A B | c2 B4 A2"
+    },
+    {
+      "id": "hanoteau_1867_kabyle_dadda",
+      "label": "Hanoteau (1867, Poesies populaires de la Kabylie p. 487) Kabyle Song 'A sidi Rebbi'",
+      "year": 1867,
+      "region": "North Africa (Algeria - Kabyle/Amazigh)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "HW8MPE",
+      "plate": "plates/harvard/hanoteau_1867_kabyle_dadda.png",
+      "clef_original": "Treble clef, 2/4 Presto, 0 sharps",
+      "unit": "eighth=1",
+      "bpm": 124,
+      "key_accidentals": {},
+      "abc": "c2 | c2 c2 | c2 B2 | A2 G2 | A2 B2 | A2 c2 | B2 A B | A4 | G2"
+    },
+    {
+      "id": "blunt_1881_nejd_bedouin",
+      "label": "Lady Anne Blunt (1881, Pilgrimage to Nejd p. 143) Arabian Nejd Bedouin Song",
+      "year": 1881,
+      "region": "Middle East (Arabia - Nejd)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044037721115",
+      "plate": "plates/harvard/blunt_1881_nejd_bedouin.png",
+      "clef_original": "Treble clef, free intro -> 2/4, 0 sharps",
+      "unit": "eighth=1",
+      "bpm": 96,
+      "key_accidentals": {},
+      "abc": "d4 d4 d4 | d d d | d c B A | B2 d e | d c B A | B2 | A4 | A A A A | d d d | d c B c B A | B A B2"
+    },
+    {
+      "id": "hay_1861_morocco",
+      "label": "Hay (1861, Morocco and the Moors p. 205) Moroccan Love Song 'Ya Lel-lat-si'",
+      "year": 1861,
+      "region": "North Africa (Morocco)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044005526108",
+      "plate": "plates/harvard/hay_1861_morocco.png",
+      "clef_original": "Treble clef + piano, 1 sharp (F#)",
+      "unit": "eighth=1",
+      "bpm": 100,
+      "key_accidentals": {
+        "F": 1
+      },
+      "abc": "G A | B B | B A | B G | d d | d B"
+    },
+    {
+      "id": "chodzko_1842_persia_azerbaijan",
+      "label": "Chodzko (1842, Popular Poetry of Persia p. 605) Persian / Azerbaijani Air",
+      "year": 1842,
+      "region": "Middle East / Caucasus (Persia / Azerbaijan)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044004577045",
+      "plate": "plates/harvard/chodzko_1842_persia_azerbaijan.png",
+      "clef_original": "Treble + Bass clef, 2 sharps (F#, C#)",
+      "unit": "eighth=1",
+      "bpm": 104,
+      "key_accidentals": {
+        "F": 1,
+        "C": 1
+      },
+      "abc": "f3/2 e/2 f g | e3/2 d/2 e f | d3/2 c/2 d e | c2 c2"
+    },
+    {
+      "id": "vigne_1842_kashmir_chumba",
+      "label": "Vigne (1842, Travels in Kashmir, Ladak p. 228) National Air of Chumba",
+      "year": 1842,
+      "region": "South Asia (Himalaya - Chamba/Kashmir)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044043451657",
+      "plate": "plates/harvard/vigne_1842_kashmir_chumba.png",
+      "clef_original": "Treble + Bass drone F2-F3, 2/4 Moderato, 1 flat (Bb)",
+      "unit": "eighth=1",
+      "bpm": 100,
+      "key_accidentals": {
+        "B": -1
+      },
+      "abc": "A A A B | c C d C | A A A B"
+    },
+    {
+      "id": "kane_1856_greenland_inuit",
+      "label": "Kane (1856, Arctic Explorations p. 433) Greenland Inuit Chant 'Am-na-yah'",
+      "year": 1856,
+      "region": "Arctic (Greenland - Inuit)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "HW9GSM",
+      "plate": "plates/harvard/kane_1856_greenland_inuit.png",
+      "clef_original": "Treble clef, explicit Bb/Eb accidentals + descending triplets",
+      "unit": "eighth=1",
+      "bpm": 96,
+      "key_accidentals": {},
+      "abc": "G | _B/2 c/2 c G | _B/2 c/2 c G | _E/2 D/2 C/2 C G | _E/2 D/2 C/2 C"
+    },
+    {
+      "id": "nansen_1890_greenland_lament",
+      "label": "Nansen (1890, First Crossing of Greenland p. 372) Greenlandic Inuit Lament",
+      "year": 1890,
+      "region": "Arctic (Greenland - Inuit)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044105226617",
+      "plate": "plates/harvard/nansen_1890_greenland_lament.png",
+      "clef_original": "Treble clef + piano, mixed meter 2/4 & 3/4, 1 sharp (F#)",
+      "unit": "eighth=1",
+      "bpm": 88,
+      "key_accidentals": {
+        "F": 1
+      },
+      "abc": "B3/2 B/2 | B2 A2 | B/2 B/2 B/2 B/2 B B"
+    },
+    {
+      "id": "baker_1882_iroquois_war",
+      "label": "Baker (1882, Musik der nordamerikanischen Wilden p. 78) Iroquois/Seneca War Song IX",
+      "year": 1882,
+      "region": "North America (Iroquois / Seneca)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044011695400",
+      "plate": "plates/harvard/baker_1882_iroquois_war.png",
+      "clef_original": "Bass clef, 2/8 Andante con moto, solo over rhythmic chorus",
+      "unit": "eighth=1",
+      "bpm": 100,
+      "key_accidentals": {},
+      "abc": "C, C, | _B,, B,, | G,, G,, | F,,2 | F,, | G,, _B,,"
+    },
+    {
+      "id": "northup_1855_roaring_river",
+      "label": "Solomon Northup (1855, Twelve Years a Slave p. 342) 'Roaring River' Plantation Fiddle Tune",
+      "year": 1855,
+      "region": "North America (Louisiana - Afro-Diaspora)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044025055252",
+      "plate": "plates/harvard/northup_1855_roaring_river.png",
+      "clef_original": "Treble clef, 1 sharp (F#), violin/fiddle air",
+      "unit": "eighth=1",
+      "bpm": 120,
+      "key_accidentals": {
+        "F": 1
+      },
+      "abc": "D G G | d2 | g d e/2 f/2 e/2 d/2 | B d d g"
+    },
+    {
+      "id": "rivero_1853_peru_haravi",
+      "label": "Rivero y Ustariz (1853, Peruvian Antiquities p. 167) I - Haravi in Sol Minor",
+      "year": 1853,
+      "region": "South America (Peru - Andes)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044072261506",
+      "plate": "plates/harvard/rivero_1853_peru_haravi.png",
+      "clef_original": "Treble + Bass clef, 2/4, 2 flats (G minor), top melody",
+      "unit": "eighth=1",
+      "bpm": 88,
+      "key_accidentals": {
+        "B": -1,
+        "E": -1
+      },
+      "abc": "B3/2 d/2 c/2 d/2 e/2 d/2 | c/2 B/2 A/2 G/2 ^F/2 d/2 c/2 A/2 | G/2 g/2 f/2 e/2 d/2 c/2 B/2 | c/2 d/2 e/2 d/2 d2"
+    },
+    {
+      "id": "cmg_1891_nyamwezi_ugogo",
+      "label": "Church Missionary Gleaner (Jan 1891, Vol. XVIII p. 11) An Nyamwezi Porters' Song [Ugogo]",
+      "year": 1891,
+      "region": "East Africa (Tanzania - Nyamwezi)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "AH6HDV",
+      "plate": "plates/harvard/cmg_nyamwezi_ugogo.png",
+      "clef_original": "SATB score, 6/8, 2 sharps (F#, C#), soprano melody",
+      "unit": "eighth=1",
+      "bpm": 108,
+      "key_accidentals": {
+        "F": 1,
+        "C": 1
+      },
+      "abc": "B3 B B3 A | B B B B3 | d3 d c3 A | B3 A3 | e3 e d3 c"
+    },
+    {
+      "id": "manchester_1889_dahomey_warrior",
+      "label": "J. Manchester Geographical Society (Vol. 5, 1889 p. 333) Dahomian Warrior's Song",
+      "year": 1889,
+      "region": "West Africa (Benin - Dahomey)",
+      "source_corpus": "harvard_visual_elements",
+      "barcode": "32044102916228",
+      "plate": "plates/harvard/manchester_dahomey_warrior.png",
+      "clef_original": "Treble + Bass clef, C time, 1 sharp (F#)",
+      "unit": "eighth=1",
+      "bpm": 108,
+      "key_accidentals": {
+        "F": 1
+      },
+      "abc": "B2 | B2 d2 A2 B2 | G2 E4 B2 | B2 d2 A3 D | G3 D G3"
+    }
+  ]
+}

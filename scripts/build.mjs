@@ -19,6 +19,7 @@ import { superstormTitle, superstormDescription, superstormHTML } from "../src/e
 import { makassarSmallpoxTitle, makassarSmallpoxDescription, makassarSmallpoxHTML } from "../src/exhibits/leads/makassar-smallpox.js";
 import { phantomTitle, phantomDescription, phantomHTML } from "../src/exhibits/leads/phantom-disasters.js";
 import { ceresTitle, ceresDescription, ceresHTML } from "../src/exhibits/leads/ceres-1893.js";
+import { prephonographMusicTitle, prephonographMusicDescription, prephonographMusicHTML } from "../src/exhibits/leads/prephonograph-music.js";
 import { grantDescription, grantHTML, grantTitle, langleyDescription, langleyHTML, langleyTitle, leadsDescription, leadsHTML } from "../src/exhibits/leads/index.js";
 import { wilkinsonDescription, wilkinsonHTML, wilkinsonTitle } from "../src/exhibits/leads/wilkinson.js";
 import { wilkinsonBDescription, wilkinsonBHTML, wilkinsonBTitle } from "../src/exhibits/leads/wilkinson-b.js";
@@ -60,7 +61,7 @@ for (const f of fs.readdirSync(dir).filter((f) => f.endsWith(".json")).sort()) {
   problems.push(p);
 }
 const byId = new Map(problems.map((p) => [p.id, p]));
-const leadTitles = new Map([...[...archiveLeads, ...leadStubs].map(lead => [lead.slug, lead.title]), ["ceres-1893", ceresTitle], ["phantom-disasters", phantomTitle], ["makassar-smallpox", makassarSmallpoxTitle], ["1770-superstorm", superstormTitle], ["dodo-journal", dodoTitle], ["grant-cylinder", grantTitle], ["wilkinson-dictionary", wilkinsonTitle], ["langley-kite", langleyTitle]]);
+const leadTitles = new Map([...[...archiveLeads, ...leadStubs].map(lead => [lead.slug, lead.title]), ["prephonograph-music", prephonographMusicTitle], ["ceres-1893", ceresTitle], ["phantom-disasters", phantomTitle], ["makassar-smallpox", makassarSmallpoxTitle], ["1770-superstorm", superstormTitle], ["dodo-journal", dodoTitle], ["grant-cylinder", grantTitle], ["wilkinson-dictionary", wilkinsonTitle], ["langley-kite", langleyTitle]]);
 for (const p of problems) {
   const links = [
     ...(p.leads || []).map((id) => ({ href: `/leads/${id}`, label: leadTitles.get(id) })),
@@ -282,6 +283,14 @@ for (const lead of archiveLeads) {
     main: lead.html(),
   }));
 }
+writeOut("leads/prephonograph-music/index.html", page({
+  title: `${prephonographMusicTitle} · ${SITE}`,
+  description: prephonographMusicDescription,
+  head: social({ title: prephonographMusicTitle, description: prephonographMusicDescription, url: `${URL}/leads/prephonograph-music`, image: `${URL}/og/prephonograph-music.jpg`, type: "article" })
+    + `<link rel="stylesheet" href="/leads/prephonograph-music/exhibit.css?v=${ver}">\n`
+    + `<script src="/leads/prephonograph-music/music-player.js?v=${ver}" type="module"></script>\n`,
+  main: prephonographMusicHTML(),
+}));
 writeOut("leads/ceres-1893/index.html", page({
   title: `${ceresTitle} · ${SITE}`,
   description: ceresDescription,
@@ -423,6 +432,7 @@ ${NEEDS.map((n) => `<url><loc>${URL}/for/${n.slug}</loc></url>`).join("\n")}
 <url><loc>${URL}/leads/heerlen-c</loc></url>
 <url><loc>${URL}/leads/grant-cylinder</loc></url>
 ${[...archiveLeads, ...leadStubs].map(lead => `<url><loc>${URL}/leads/${lead.slug}</loc></url>`).join("\n")}
+<url><loc>${URL}/leads/prephonograph-music</loc></url>
 <url><loc>${URL}/leads/ceres-1893</loc></url>
 <url><loc>${URL}/leads/phantom-disasters</loc></url>
 <url><loc>${URL}/leads/makassar-smallpox</loc></url>

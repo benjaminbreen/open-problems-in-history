@@ -11,6 +11,7 @@ import { superstormTitle, superstormDescription } from "./superstorm.js";
 import { makassarSmallpoxTitle, makassarSmallpoxDescription } from "./makassar-smallpox.js";
 import { phantomTitle, phantomDescription } from "./phantom-disasters.js";
 import { ceresTitle, ceresDescription } from "./ceres-1893.js";
+import { prephonographMusicTitle, prephonographMusicDescription } from "./prephonograph-music.js";
 
 export const grantTitle = "A voice from Vienna";
 export const grantDescription = "How a recurring noise on an Edison wax cylinder, a girl’s floor plan, and a school register helped put a possible name to an American voice in Vienna.";
@@ -28,6 +29,12 @@ export const leadsDescription = "Preliminary writeups of promising leads, cautio
 export function leadsHTML() {
   // First appearance of each writeup on the Leads index, in repository time.
   const entries = [
+    {
+      slug: "prephonograph-music", published: "2026-11-30T14:45:00-08:00",
+      label: "Global, 1585–1891 · Historical ethnomusicology", title: prephonographMusicTitle, description: prephonographMusicDescription,
+      image: "/media/leads/prephonograph-music/img/thumb.webp", alt: "1845 musical engraving of the Samoan war song E-si-a Samoa from Charles Wilkes’s U.S. Exploring Expedition.",
+      action: "Explore the map and listen",
+    },
     {
       slug: "ceres-1893", published: "2026-11-23T23:30:00-08:00",
       label: "Ceres, South Africa · December 1893 · Wax cylinder", title: ceresTitle, description: ceresDescription,
