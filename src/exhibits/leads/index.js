@@ -12,6 +12,12 @@ import { makassarSmallpoxTitle, makassarSmallpoxDescription } from "./makassar-s
 import { phantomTitle, phantomDescription } from "./phantom-disasters.js";
 import { ceresTitle, ceresDescription } from "./ceres-1893.js";
 import { prephonographMusicTitle, prephonographMusicDescription } from "./prephonograph-music.js";
+import { jamesDuboisTitle, jamesDuboisDescription } from "./james-dubois.js";
+import { elTitle, elDescription } from "./encephalitis-lethargica.js";
+import { opiumTitle, opiumDescription } from "./opium-eating.js";
+import { psalmanazarTitle, psalmanazarDescription } from "./psalmanazar.js";
+import { forcedSalesTitle, forcedSalesDescription } from "./forced-sales.js";
+import { archivalFilmsTitle, archivalFilmsDescription } from "./archival-films.js";
 
 export const grantTitle = "A voice from Vienna";
 export const grantDescription = "How a recurring noise on an Edison wax cylinder, a girl’s floor plan, and a school register helped put a possible name to an American voice in Vienna.";
@@ -37,6 +43,42 @@ export function leadIndexLabel(label) {
 export function leadsHTML() {
   // First appearance of each writeup on the Leads index, in repository time.
   const entries = [
+    {
+      slug: "archival-films", published: "2026-12-01T13:00:00-08:00",
+      label: "Berlin, Moscow, Paris & Washington · 1922–1960 · Archival film", title: archivalFilmsTitle, description: archivalFilmsDescription,
+      image: "/media/leads/archival-films/thumb.webp", alt: "Four-frame grid of archival newsreel stills showing Simone de Beauvoir in 1948 Berlin, W. E. B. Du Bois and Shirley Graham Du Bois in 1960 Washington, Claude McKay and Max Eastman in 1922 Moscow, and Isaac Babel in 1934 Moscow.",
+      action: "Inspect the map and film stills",
+    },
+    {
+      slug: "forced-sales", published: "2026-12-01T01:00:00-08:00",
+      label: "Minneapolis, Cambridge & Germany · 1937–1973 · Provenance research", title: forcedSalesTitle, description: forcedSalesDescription,
+      image: "/media/leads/forced-sales/thumb.webp", alt: "Split comparison pairing Minneapolis Institute of Art’s 1775 Dutch garden panel by Paulus Constantijn la Fargue with the black-and-white halftone plate printed in Hans W. Lange’s September 25, 1941 Berlin auction catalogue.",
+      action: "Compare the paintings and archives",
+    },
+    {
+      slug: "opium-eating", published: "2026-11-30T20:30:00-08:00",
+      label: "Ohio & Kentucky · 1861–1894 · Anonymous memoir", title: opiumTitle, description: opiumDescription,
+      image: "/media/leads/opium-eating/andersonville-thumb.webp", alt: "Prisoners’ shelters inside the Andersonville stockade, photographed by A. J. Riddle in August 1864.",
+      action: "Compare the memoir and the newspaper",
+    },
+    {
+      slug: "psalmanazar", published: "2026-11-30T17:20:00-08:00",
+      label: "Southern France & London · c. 1679–1764 · Biographical mystery", title: psalmanazarTitle, description: psalmanazarDescription,
+      image: "/media/leads/psalmanazar/thumb.webp", alt: "Engraved 1765 portrait of George Psalmanazar beside a highlighted page of James Roche’s 1850 Essays recalling traces of Psalmanazar in Castres in 1795.",
+      action: "Explore the map and highlighted scans",
+    },
+    {
+      slug: "encephalitis-lethargica", published: "2026-11-30T17:05:00-08:00",
+      label: "Global, 1916–1937 · Disease history & epidemiology", title: elTitle, description: elDescription,
+      image: "/media/leads/encephalitis-lethargica/thumb.webp", alt: "Page 93 of the April 1920 British Journal of Experimental Pathology listing four fatal cases at the Derby Girls’ Home and reporting no active inflammatory reaction in brain sections.",
+      action: "Examine the autopsies and pregnancy test",
+    },
+    {
+      slug: "james-dubois", published: "2026-11-30T16:00:00-08:00",
+      label: "Cambridge & Atlanta, 1888–1907 · Intellectual history", title: jamesDuboisTitle, description: jamesDuboisDescription,
+      image: "/media/leads/james-dubois/thumb.webp", alt: "Portraits of William James (1887) and W. E. B. Du Bois (1907) flanking James’s February 9, 1891 handwritten supper invitation to Du Bois.",
+      action: "Examine the manuscripts and press scans",
+    },
     {
       slug: "prephonograph-music", published: "2026-11-30T14:45:00-08:00",
       label: "Global, 1585–1891 · Historical ethnomusicology", title: prephonographMusicTitle, description: prephonographMusicDescription,
@@ -143,7 +185,7 @@ export function langleyHTML() {
       id: "island",
       body: ref => `<h2>A kite that might right itself</h2>
         <p>On March 10, 1902, Langley and Bell took a boat to Analostan Island in the Potomac River at Washington, D.C. They had come to try a kite with a six-sided frame and a curious tail. As Bell understood it, if the kite tilted, a weight would slide along a rod and adjust the tail to bring the kite level again. For anyone hoping to put a person in the air, it mattered whether a flying machine could recover its balance.</p>
-        <p>That afternoon there was hardly any wind. Bell ran with the string, then let go when he saw that Langley’s kite would come down hard. In his journal he suggested trying again from the top of a pole, where Langley could watch how the kite behaved without smashing it.${ref}</p>`,
+        <p>That afternoon there was hardly any wind. Bell ran with the string, then let go when he saw that Langley’s kite would come down hard. In <a href="${journal}#page=103">his journal</a> he suggested trying again from the top of a pole, where Langley could watch how the kite behaved without smashing it.${ref}</p>`,
       note: `Bell described the outing, sketched the kite from memory and explained what he thought the sliding weight did in <a href="${journal}#page=103">his journal, pp. 631–634</a>. The Smithsonian traces Langley’s progression from powered models to a machine with a pilot in its <a href="https://sirismm.si.edu/EADpdfs/NASM.XXXX.0494.pdf">guide to his papers</a>.`,
     },
     {
@@ -213,7 +255,7 @@ export function grantHTML() {
       <header class="lead-hero">
         <p class="lead-label">Vienna · Edison cylinder EDIS 93953 · 1889–90 collection</p>
         <h1 class="page-title">${grantTitle}</h1>
-        <p class="lead-intro">When Thomas Edison’s recording engineer Theo Wangemann took a phonograph to Europe, an American in Vienna used it to dictate a letter. He talked about the children and the apartment. The wax cylinder survived. The box it came in had no list of speakers.</p>
+        <p class="lead-intro">When Thomas Edison’s recording engineer <a href="https://www.nps.gov/edis/learn/photosmultimedia/theo-wangemann-biography.htm">Theo Wangemann</a> took a phonograph to Europe, an American in Vienna used it to dictate a letter. He talked about the children and the apartment. The wax cylinder survived. The box it came in had no list of speakers.</p>
         <p class="lead-intro">How do you put a name to a voice when nobody alive could recognize it? Here, two things helped. The cylinder made much the same swishing noise every time it turned, which gave us a way to quiet it. And the man happened to mention something his family had put on paper.</p>
       </header>
       ${leadByline([["Claude Opus 5.5", "Researched the cylinder and drafted this lead; reviewed by Benjamin Breen."]], `<a href="#listen">Listen to the cylinder ↓</a>`)}
@@ -249,7 +291,7 @@ export function grantHTML() {
 
       <section class="lead-evidence" aria-labelledby="papers-heading">
         <h2 id="papers-heading">An apartment plan and a school register</h2>
-        <p class="lead-intro">One American family in Vienna fits both passages. Frederick Dent Grant, the U.S. minister to Austria-Hungary, lived there with his wife Ida, their daughter Julia and their son Ulysses. Two documents let us check more than the names.</p>
+        <p class="lead-intro">One American family in Vienna fits both passages. <a href="https://history.state.gov/departmenthistory/people/grant-frederick-dent">Frederick Dent Grant</a>, the U.S. minister to Austria-Hungary, lived there with his wife Ida, their daughter Julia and their son Ulysses. Two documents let us check more than the names.</p>
         <div class="lead-docs">
           <figure><a class="lead-doc" href="${plan}" aria-label="Open Julia Grant’s letter at the full drawing on page 7">
               <img src="${media}/Julia-Grant-rooms.jpg" width="886" height="364" alt="Two adjoining rooms in Julia’s handwriting, labeled Julia’s room and Baby Brothers room." loading="lazy">

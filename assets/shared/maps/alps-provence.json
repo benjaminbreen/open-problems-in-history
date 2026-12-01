@@ -1,0 +1,11 @@
+{
+  "image": "/shared/maps/alps-provence.webp",
+  "bounds": [-0.5, 40.8, 18.5, 50],
+  "extent": [3.2, 42.9, 16.5, 48.05],
+  "labels": [
+    {"name": "Alps", "lon": 10, "lat": 46.65, "kind": "terrain"},
+    {"name": "Rhône", "lon": 4.53, "lat": 44.64},
+    {"name": "Provence", "lon": 5.95, "lat": 43.67},
+    {"name": "Mediterranean Sea", "lon": 5.35, "lat": 42.78, "kind": "water"}
+  ]
+}

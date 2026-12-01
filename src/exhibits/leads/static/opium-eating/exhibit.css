@@ -1,0 +1,80 @@
+.leads-page.neely { max-width: 66rem; margin: 1.65rem auto 4rem; }
+.neely { --mount: #ece5d9; --gold: #f9c341; }
+.neely figure { margin: 0; min-width: 0; }
+.neely figcaption { margin-top: .6rem; color: var(--muted); font: .92rem/1.4 var(--serif); }
+.neely figcaption a, .neely .cite { color: var(--ink-2); }
+.neely figcaption span { display: block; margin-top: .3rem; }
+.neely img { max-width: 100%; height: auto; display: block; }
+.neely-mast { margin-top: 1.25rem; padding: clamp(1.3rem,3.5vw,2.7rem) 0 1.35rem; border-block: 1px solid var(--ink); display: grid; grid-template-columns: 1.12fr 1fr; align-items: center; gap: clamp(1.6rem,5vw,4rem); }
+.neely .page-title { font-size: clamp(3.1rem,6vw,5.25rem); line-height: .99; margin: 0 0 1.05rem; text-wrap: balance; }
+.neely .page-title span { white-space: nowrap; }
+.neely-deck { max-width: 35ch; font: 1.4rem/1.37 var(--serif); margin: 0; }
+.opening-photo img { border: 1px solid #81765f; }
+.neely .opening-grid { display: grid; grid-template-columns: minmax(0, 41rem) minmax(12rem, 1fr); gap: clamp(1.4rem,5vw,4rem); align-items: start; }
+.neely .narrative, .neely-method, .comparison > p, .reader-help { font: 1.22rem/1.53 var(--serif); color: var(--ink-2); }
+.neely .narrative p, .neely-method > p { margin: 0 0 1em; }
+.neely strong { color: var(--ink); }
+.neely h2, .neely h3 { font: 500 clamp(1.8rem,3.3vw,2.65rem)/1.12 var(--serif); text-transform: none; color: var(--ink); border: 0; letter-spacing: -.025em; padding: 0; margin: 0 0 .65em; }
+.neely .neely-method h3 { font-size: clamp(1.45rem,2.6vw,1.9rem); margin-top: 1.35em; }
+.title-aside { max-width: 17rem; }
+.neely .title-aside .scan-zoom { padding: .65rem; background: var(--mount); }
+.neely .title-aside > .cite { font: .91rem/1.4 var(--serif); }
+.story-grid { margin: 1rem 0 1.4rem; }
+.neely .silence-aside { align-self: end; padding-bottom: 1.5rem; }
+.neely .cite { font-size: .86em; text-underline-offset: 3px; }
+.evidence-room, .neely-method { display: block; border-top: 1px solid var(--ink); padding-top: 1.65rem; margin: 1.5rem 0 2.8rem; scroll-margin-top: 5.5rem; }
+.evidence-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .4rem 1rem; }
+.evidence-heading h2 { margin: 0; }
+.highlight-control { display: inline-flex; align-items: center; gap: .5rem; font: .8rem/1.5 var(--mono); cursor: pointer; }
+.highlight-control input { width: 1rem; height: 1rem; accent-color: #79601f; margin: 0; }
+.neely .reader-help { font-size: 1.04rem; margin: .6rem 0 1.1rem; }
+.neely .comparison { border-top: 1px solid var(--rule); padding: 0; }
+.neely .comparison:last-child { border-bottom: 1px solid var(--rule); }
+.comparison summary { cursor: pointer; font: 500 1.4rem/1.25 var(--serif); padding: .8rem .25rem; color: var(--ink); }
+.comparison summary::marker { color: var(--muted); font-size: .65em; }
+.comparison[open] > summary { color: var(--ink); }
+.comparison > p { margin: .1rem 0 1.1rem; max-width: 68ch; font-size: 1.1rem; }
+.facing-pages { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.1rem,3vw,2rem); margin: 0 0 1.5rem; }
+.scan-zoom { display: block; width: fit-content; max-width: 100%; line-height: 0; cursor: zoom-in; }
+.scan-frame { display: inline-block; position: relative; max-width: 100%; line-height: 0; vertical-align: top; }
+.scan-frame img { width: 100%; }
+.ink-mark { position: absolute; pointer-events: none; background: var(--gold); opacity: .44; mix-blend-mode: multiply; }
+.neely:has(#neely-highlights:not(:checked)) .ink-mark { display: none; }
+.facing-pages .scan-zoom { background: var(--mount); padding: .6rem; }
+.neely-method { max-width: 48rem; }
+.neely-method > p { max-width: 64ch; }
+.neely-method > .facsimile { margin: 1.3rem 0 1.6rem; }
+.neely-method > .facsimile .scan-zoom { border: 1px solid #cfc6b2; }
+.neely-viewer { width: min(72rem,94vw); max-width: 94vw; max-height: 92dvh; padding: 1rem; box-sizing: border-box; border: 1px solid var(--rule); background: var(--bg); color: var(--ink); }
+.neely-viewer::backdrop { background: rgba(0,0,0,.74); }
+.neely-viewer header { display: flex; justify-content: space-between; align-items: baseline; gap: .6rem; padding-bottom: .65rem; }
+.neely .neely-viewer h2 { margin: 0; font-size: 1.25rem; }
+.neely-viewer button { white-space: nowrap; color: var(--ink); background: var(--bg-2); border: 1px solid var(--rule); padding: .4rem .65rem; cursor: pointer; font: .85rem var(--mono); }
+.viewer-body { padding: .75rem; background: var(--mount); text-align: center; overflow: auto; max-height: 65dvh; overscroll-behavior: contain; }
+.viewer-body .scan-frame img { width: auto; max-width: 100%; max-height: 65vh; }
+.viewer-body.magnified { text-align: left; }
+.viewer-body.magnified .scan-frame { width: max(180%, var(--scan-width)); max-width: none; }
+.viewer-body.magnified .scan-frame img { width: 100%; max-height: none; }
+.viewer-tools { display: flex; gap: 1rem; justify-content: space-between; align-items: center; margin-top: .6rem; font: .8rem/1.4 var(--mono); }
+.neely-viewer .magnify[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.neely :is(a,summary,button,input):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 760px) {
+  .neely-mast { grid-template-columns: 1fr; gap: 1.1rem; }
+  .neely .page-title { font-size: clamp(2.9rem,8vw,4rem); }
+  .neely-deck { max-width: 44ch; font-size: 1.22rem; }
+  .opening-photo { max-width: 32rem; }
+  .opening-photo img { width: 100%; }
+  .neely .opening-grid { display: block; }
+  .title-aside { display: grid; grid-template-columns: minmax(0,16rem); margin: .5rem auto 1.8rem; }
+  .neely .silence-aside { max-width: 23rem; padding-bottom: 0; }
+}
+@media (max-width: 600px) {
+  .facing-pages { grid-template-columns: minmax(0,1fr); gap: 1.35rem; }
+  .neely .narrative, .neely-method { font-size: 1.14rem; }
+  .neely .evidence-room, .neely .neely-method { scroll-margin-top: 8rem; }
+  .neely-mast { margin-top: .7rem; }
+}
+@media print {
+  .neely .scan-zoom, .neely figcaption { break-inside: avoid; }
+  .neely .highlight-control, .neely-viewer { display: none; }
+}

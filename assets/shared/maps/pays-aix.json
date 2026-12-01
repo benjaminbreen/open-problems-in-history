@@ -1,0 +1,11 @@
+{
+  "image": "/shared/maps/pays-aix.webp",
+  "bounds": [3.85, 42.68, 6.85, 44.52],
+  "extent": [4.52, 43.19, 6.14, 44.02],
+  "labels": [
+    {"name": "Aix-en-Provence", "lon": 5.447, "lat": 43.53},
+    {"name": "Salon-de-Provence", "lon": 5.098, "lat": 43.64},
+    {"name": "Durance", "lon": 5.39, "lat": 43.73, "kind": "water"},
+    {"name": "Étang de Berre", "lon": 5.1, "lat": 43.45, "kind": "water"}
+  ]
+}

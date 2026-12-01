@@ -1,0 +1,329 @@
+{
+  "id": "nazi-forced-sales",
+  "title": "Which works now in public collections passed through Nazi-era forced sales?",
+  "short": "Many museum objects have gaps in their ownership history for 1933–1945. Digitized auction catalogues and tax-office files now allow individual lots to be compared with museum images.",
+  "region": "Europe",
+  "field": "Material & visual",
+  "start": 1933,
+  "end": 1945,
+  "related": [
+    "vermeer"
+  ],
+  "leads": [
+    "forced-sales"
+  ],
+  "flags": [
+    "digitization"
+  ],
+  "needs": [
+    {
+      "who": "archivists",
+      "ask": "Identify which Oberfinanzpräsident, bank and dealer files hold sale accounts, consignor lists and buyer names, and help researchers read them against catalogue lots."
+    },
+    {
+      "who": "statisticians",
+      "ask": "Design a validation set of confirmed and rejected image matches so that the false-positive and miss rates of catalogue-to-museum image search can be reported."
+    },
+    {
+      "who": "economists",
+      "ask": "Compare hammer prices and estimates in sales of persecuted owners' property with comparable ordinary sales, and state what such comparisons can and cannot show."
+    },
+    {
+      "who": "conservation-scientists",
+      "ask": "Record labels, stamps, inscriptions and dimensions on the backs and frames of objects, and compare them with catalogue entries and photographs."
+    }
+  ],
+  "matters": "Museum acquisition records often begin after the Second World War and leave the years 1933–1945 blank. Whether a gap hides an ordinary sale or a sale forced by persecution affects decisions on claims, loans and publication, and it shapes how the history of the German art market is told. The scale of such sales is also debated. Studies of Aryanization, state auctions and dealer networks give different weight to coercion, profit and ordinary trade. A work-by-work record would make those arguments testable.",
+  "stuck": "Catalogues of the period often named consignors only by initials or not at all, and titles and attributions changed between sales and after the war. The records that identify consignors and buyers are spread across tax-office files, bank files, dealer papers and postwar restitution files held in different countries. Full-text search fails when a title or attribution has changed. Museum records are published in many formats, and a shared, openly published set of confirmed and rejected image matches, against which methods could be tested, is not known to exist. Whether a particular sale was forced is a legal and historical judgment that images alone cannot supply.",
+  "solved": "A published list of works in public collections that are matched to a dated lot in a 1933–1945 sale, with the catalogue page, the museum image, the evidence for the match, and the archival record that names the consignor or the selling authority. Each match needs a stated confidence and a record of independent checking. Claims about ownership or restitution would be left to the responsible institutions.",
+  "approach": [
+    "Build on the Heidelberg German Sales corpus (digitized catalogues, 1901–1945, with the Getty Provenance Index records linked to it) and the Heidelberg and Erlangen work on image-based search described by Zinnen and colleagues. Extract the plates, keep the page and lot references, and compare them with images from museum online catalogues, the Linz and Göring databases at the Deutsches Historisches Museum, and the ERR Jeu de Paume database.",
+    "Treat every image match as a lead. Check dimensions, support, signatures, inscriptions and later restoration against the lot entry, and record rejected near matches (copies, versions, workshop repetitions) as carefully as accepted ones.",
+    "Link a confirmed lot to the file that explains the sale. For Berlin and Brandenburg, the Oberfinanzpräsident files (Rep. 36A) are digitized and searchable by person. For sales by Weinmüller in Munich and Vienna, the annotated copies often give consignor and buyer. Bank and dealer papers, and the postwar restitution files, may show what followed.",
+    "Publish the matches with their evidence in a form that museum provenance researchers and the Lost Art Foundation can review, and tell the holding institution before publication where a match concerns a recent claim.",
+    "The work needs catalogue plates and museum images at suitable resolution, access to files that are not yet online, and continuing collaboration with provenance researchers in the holding museums."
+  ],
+  "existing": [
+    {
+      "year": 1994,
+      "authors": "Lynn H. Nicholas",
+      "title": "The Rape of Europa: The Fate of Europe's Treasures in the Third Reich and the Second World War",
+      "venue": "New York: Alfred A. Knopf",
+      "url": "https://openlibrary.org/works/OL3914147W",
+      "note": "Narrative history of Nazi seizures, forced sales and postwar recovery that brought the subject to a wide readership."
+    },
+    {
+      "year": 1996,
+      "authors": "Jonathan Petropoulos",
+      "title": "Art as Politics in the Third Reich",
+      "venue": "Chapel Hill: University of North Carolina Press",
+      "url": "https://openlibrary.org/works/OL463026W",
+      "note": "Study of Nazi cultural policy and the institutions that handled art, including the transfer of works from persecuted owners."
+    },
+    {
+      "year": 1997,
+      "authors": "Frank Bajohr",
+      "title": "\"Arisierung\" in Hamburg: Die Verdrängung der jüdischen Unternehmer 1933–1945",
+      "venue": "Hamburg: Christians",
+      "url": "https://openlibrary.org/works/OL2089972W",
+      "note": "Regional study of the removal of Jewish businesses and property, showing how forced sales and state auctions worked at city level."
+    },
+    {
+      "year": 1998,
+      "authors": "Washington Conference on Holocaust-Era Assets",
+      "title": "Washington Conference Principles on Nazi-Confiscated Art",
+      "venue": "U.S. Department of State, 3 December 1998",
+      "url": "https://www.state.gov/washington-conference-principles-on-nazi-confiscated-art/",
+      "note": "Non-binding principles endorsed by 44 states that called for provenance research, publication of findings and \"just and fair solutions\" for works found to have been confiscated."
+    },
+    {
+      "year": 2000,
+      "authors": "Anja Heuß",
+      "title": "Kunst- und Kulturgutraub: Eine vergleichende Studie zur Besatzungspolitik der Nationalsozialisten in Frankreich und der Sowjetunion",
+      "venue": "Heidelberg: Universitätsverlag C. Winter",
+      "url": "https://openlibrary.org/works/OL6245892W",
+      "note": "Comparative study of Nazi art seizures in occupied France and the Soviet Union, with attention to the agencies and the paperwork they produced."
+    },
+    {
+      "year": 2000,
+      "authors": "Jonathan Petropoulos",
+      "title": "The Faustian Bargain: The Art World in Nazi Germany",
+      "venue": "New York: Oxford University Press",
+      "url": "https://openlibrary.org/works/OL463025W",
+      "note": "Account of dealers, museum directors and collectors who worked within the regime and of the networks that moved works after 1933."
+    },
+    {
+      "year": 2003,
+      "authors": "Sophie Lillie",
+      "title": "Was einmal war: Handbuch der enteigneten Kunstsammlungen Wiens",
+      "venue": "Vienna: Czernin",
+      "url": "https://openlibrary.org/works/OL12687923W",
+      "note": "Reference work on the Viennese collections that were expropriated, with biographical entries and lists of known works."
+    },
+    {
+      "year": 2005,
+      "authors": "Götz Aly",
+      "title": "Hitlers Volksstaat: Raub, Rassenkrieg und nationaler Sozialismus",
+      "venue": "Frankfurt am Main: S. Fischer",
+      "url": "https://openlibrary.org/works/OL756173W",
+      "note": "Argues that plunder of persecuted people's property benefited a wide part of the German population. The thesis has been debated by other historians."
+    },
+    {
+      "year": 2008,
+      "authors": "Inka Bertz and Michael Dorrmann (eds.)",
+      "title": "Raub und Restitution: Kulturgut aus jüdischem Besitz von 1933 bis heute",
+      "venue": "Göttingen: Wallstein, for the Jüdisches Museum Berlin",
+      "url": "https://openlibrary.org/works/OL18632343W",
+      "note": "Essays and case studies on seizure, sale and postwar restitution of cultural property, published with an exhibition."
+    },
+    {
+      "year": 2012,
+      "authors": "Meike Hopp",
+      "title": "Kunsthandel im Nationalsozialismus: Adolf Weinmüller in München und Wien",
+      "venue": "Cologne, Weimar and Vienna: Böhlau",
+      "url": "https://openlibrary.org/works/OL19073998W",
+      "note": "Study of a major Munich and Vienna auction house that sold property of persecuted owners, drawing on the annotated catalogues later digitized by the Zentralinstitut für Kunstgeschichte."
+    },
+    {
+      "year": 2015,
+      "authors": "Christoph Kreutzmüller",
+      "title": "Final Sale in Berlin: The Destruction of Jewish Commercial Activity, 1930–1945",
+      "venue": "New York and Oxford: Berghahn Books",
+      "url": "https://openlibrary.org/works/OL22313792W",
+      "note": "Quantitative and archival study of Jewish-owned firms in Berlin, including how they were closed or sold under pressure."
+    },
+    {
+      "year": 2017,
+      "authors": "Jonathan Petropoulos",
+      "title": "Art Dealer Networks in the Third Reich and in the Postwar Period",
+      "venue": "Journal of Contemporary History 52 (3): 546–565",
+      "url": "https://doi.org/10.1177/0022009416637417",
+      "note": "Traces dealer networks that linked sales of the Nazi period to the postwar art market and to museum acquisitions."
+    },
+    {
+      "year": 2024,
+      "authors": "U.S. Department of State, Office of the Special Envoy for Holocaust Issues",
+      "title": "Best Practices for the Washington Conference Principles on Nazi-Confiscated Art",
+      "venue": "Washington, D.C., 5 March 2024",
+      "url": "https://www.state.gov/office-of-the-special-envoy-for-holocaust-issues/best-practices-for-the-washington-conference-principles-on-nazi-confiscated-art",
+      "note": "Non-binding guidance, endorsed by a group of states, that urges digitizing and sharing dealer and archive records and seeking owners' heirs proactively."
+    },
+    {
+      "year": 2025,
+      "authors": "Mathew Henrickson",
+      "title": "Named Experts in Fine Art Auction Text from the Getty Provenance Index German Sales (1900–1945)",
+      "venue": "Journal of Open Humanities Data 11",
+      "url": "https://doi.org/10.5334/johd.415",
+      "note": "Data paper on extracting named experts from the Getty Provenance Index German Sales records."
+    },
+    {
+      "year": 2026,
+      "authors": "Mathias Zinnen, Sabine Lang, Andreas Maier and Vincent Christlein",
+      "title": "Aiding Provenance Research. A Computer-Assisted Image Retrieval in Auction Catalogs",
+      "venue": "Zeitschrift für digitale Geisteswissenschaften, Sonderband 8 (Bildähnlichkeit und Bildsuche)",
+      "url": "https://doi.org/10.17175/sb008_005",
+      "note": "Describes an image-as-query search over extracted plates from the German Sales catalogues, designed to find objects whose titles or attributions changed."
+    }
+  ],
+  "archives": [
+    {
+      "repository": "Heidelberg University Library, German Sales",
+      "collection": "Digitized German-language auction and sales catalogues, 1901–1945, with full-text search and an experimental image search",
+      "url": "https://digi.ub.uni-heidelberg.de/en/sammlungen/artsales.html",
+      "digitized": "full",
+      "note": "The source of the plates and lot entries used for matching; the project was run with the Kunstbibliothek Berlin and the Getty Research Institute.",
+      "aliases": [
+        "Heidelberg German Sales",
+        "German Sales",
+        "Heidelberg University Library"
+      ],
+      "holdings": [
+        {
+          "name": "Hans W. Lange, Berlin, auction catalogue of 25 September 1941",
+          "ref": "lange1941_09_25",
+          "url": "https://digi.ub.uni-heidelberg.de/diglit/lange1941_09_25",
+          "note": "Catalogue with plates, used in the published Leads exhibit to compare two lots with museum images."
+        },
+        {
+          "name": "Adolf Weinmüller, Munich, auction catalogue of May 1937",
+          "ref": "weinmueller1937_05_28xx",
+          "url": "https://digi.ub.uni-heidelberg.de/diglit/weinmueller1937_05_28xx",
+          "note": "Weinmüller sale with plates, available for comparison with museum images."
+        },
+        {
+          "name": "Digital Provenance Research: image search in auction catalogues",
+          "url": "https://digi.ub.uni-heidelberg.de/en/germansales/projekte/bildersuche.html",
+          "note": "Project page for the search by image, run with the Friedrich-Alexander-Universität Erlangen-Nürnberg."
+        }
+      ]
+    },
+    {
+      "repository": "Getty Research Institute, Los Angeles (Getty Provenance Index)",
+      "collection": "German Sales, 1900–1945: records for lots in digitized German-language auction catalogues",
+      "url": "https://www.getty.edu/research/tools/provenance/search.html",
+      "digitized": "full",
+      "note": "Searchable lot-level records that link to the Heidelberg scans; the Getty project page states the scope.",
+      "aliases": [
+        "Getty Provenance Index"
+      ],
+      "holdings": [
+        {
+          "name": "German Sales Catalogs, 1900–1945 (project page)",
+          "url": "https://www.getty.edu/projects/german-sales-catalogs/",
+          "note": "Describes the scope and partners of the German Sales data in the Provenance Index."
+        }
+      ]
+    },
+    {
+      "repository": "Staatliche Museen zu Berlin, Kunstbibliothek",
+      "collection": "Art-sales catalogues, including the catalogues digitized for German Sales 1901–1945",
+      "url": "https://www.smb.museum/en/museums-institutions/kunstbibliothek/collection-research/research/german-sales-1901-1945/",
+      "digitized": "full",
+      "note": "Holds one of the principal collections of the printed catalogues, digitized with Heidelberg and the Getty."
+    },
+    {
+      "repository": "Zentralinstitut für Kunstgeschichte, Munich (Weinmüller database)",
+      "collection": "Annotated Weinmüller auction catalogues: 33 Munich sales 1936–1943 and 11 of 18 Vienna sales 1938–1944",
+      "url": "http://weinmueller.zikg.eu/",
+      "digitized": "full",
+      "note": "Hand copies with notes on buyers and prices, found in 2013 at the Neumeister auction house, digitized and transcribed, and also reachable through the Lost Art database.",
+      "aliases": [
+        "Zentralinstitut für Kunstgeschichte",
+        "Weinmüller database",
+        "annotated Weinmüller catalogues"
+      ],
+      "holdings": [
+        {
+          "name": "Project page: Find of annotated auction catalogues of Adolf Weinmüller",
+          "url": "https://www.zikg.eu/forschung/projekte/projekte-zi/annotierte-auktionskataloge-weinmueller",
+          "note": "Describes the find, scope and funding of the digitization."
+        }
+      ]
+    },
+    {
+      "repository": "Brandenburgisches Landeshauptarchiv, Potsdam",
+      "collection": "Rep. 36A Oberfinanzpräsident Berlin-Brandenburg (II): about 42,000 files on the realization of property of persecuted people",
+      "url": "https://ofp.blha.de/",
+      "digitized": "full",
+      "note": "Digitized personal files of the Berlin-Brandenburg finance authority, including sale accounts and correspondence, searchable through the OFP project portal.",
+      "aliases": [
+        "Brandenburgisches Landeshauptarchiv",
+        "Oberfinanzpräsident files",
+        "OFP files",
+        "Rep. 36A"
+      ],
+      "holdings": [
+        {
+          "name": "OFP project, Brandenburgisches Landeshauptarchiv",
+          "ref": "Rep. 36A OFP Berlin-Brandenburg (II)",
+          "url": "https://blha.brandenburg.de/blha/de/news-projekte/projekte/das-ofp-projekt/",
+          "note": "Describes the digitization and the evaluation of the files for provenance research."
+        }
+      ]
+    },
+    {
+      "repository": "German Lost Art Foundation, Magdeburg (Lost Art database and Proveana)",
+      "collection": "Lost Art database of search and found reports; Proveana research database of sources and projects on Nazi-era cultural property",
+      "url": "https://www.lostart.de/en",
+      "digitized": "full",
+      "note": "Register of cultural property lost through persecution and of found objects, with source records in Proveana; some pages ask for a browser check before loading.",
+      "aliases": [
+        "Lost Art Foundation",
+        "Lost Art database",
+        "Proveana",
+        "lostart.de"
+      ],
+      "holdings": [
+        {
+          "name": "Proveana",
+          "url": "https://www.proveana.de/en",
+          "note": "Database of archival sources, actors and projects, including the Rep. 36A files."
+        }
+      ]
+    },
+    {
+      "repository": "Deutsches Historisches Museum, Berlin",
+      "collection": "Databases of the Sonderauftrag Linz and the Hermann Göring Collection; Munich Central Collecting Point database",
+      "url": "https://www.dhm.de/datenbank/linzdb/",
+      "digitized": "full",
+      "note": "Illustrated records of works assembled for Hitler's planned Linz museum and by Göring, and of objects processed at the Munich Central Collecting Point after 1945.",
+      "aliases": [
+        "Deutsches Historisches Museum",
+        "Linz database",
+        "Göring database"
+      ],
+      "holdings": [
+        {
+          "name": "Hermann Göring Collection database",
+          "url": "https://www.dhm.de/datenbank/goering/",
+          "note": "Records and images of the Göring collection."
+        },
+        {
+          "name": "Central Collecting Point Munich database",
+          "url": "https://www.dhm.de/datenbank/ccp/",
+          "note": "Cards of the Munich Central Collecting Point, with Munich and Linz numbers."
+        }
+      ]
+    },
+    {
+      "repository": "ERR Project (Jeu de Paume database)",
+      "collection": "Database of art objects seized by the Einsatzstab Reichsleiter Rosenberg in occupied France",
+      "url": "https://www.errproject.org/jeudepaume/",
+      "digitized": "full",
+      "note": "Records and photographs of objects processed at the Jeu de Paume, useful for separating seizures from sales.",
+      "aliases": [
+        "ERR Project",
+        "ERR database"
+      ]
+    }
+  ],
+  "provenance": {
+    "drafted_by": "Claude Sonnet 5.5",
+    "drafted_on": "2026-12-01",
+    "compiled_by": "Claude Sonnet 5.5",
+    "compiled_on": "2026-12-01",
+    "needs_on": "2026-12-01",
+    "suggested_by": "Claude Opus 5.5",
+    "reviewed_by": null
+  }
+}

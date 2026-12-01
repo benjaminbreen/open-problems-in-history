@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://historyproblems.com"><img src="https://img.shields.io/badge/site-historyproblems.com-c4321c?style=flat-square" alt="Live Site"></a>
-  <a href="https://historyproblems.com/api/problems"><img src="https://img.shields.io/badge/open_problems-66-111111?style=flat-square" alt="66 Open Problems"></a>
+  <a href="https://historyproblems.com/api/problems"><img src="https://img.shields.io/badge/open_problems-78-111111?style=flat-square" alt="78 Open Problems"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-111111?style=flat-square" alt="Code License: MIT"></a>
   <a href="https://creativecommons.org/licenses/by/4.0/"><img src="https://img.shields.io/badge/data_%26_text-CC_BY_4.0-555555?style=flat-square" alt="Data License: CC BY 4.0"></a>
 </p>
@@ -31,7 +31,7 @@
   <a href="https://historyproblems.com/about">About</a>
 </p>
 
-**Open Problems in History** is a ranked catalog of 66 open historical problems—paired with primary-source research leads, archival maps, post-2016 scholarship logs, and an open JSON API—that historians working with archivists, scientists, amateurs, and AI research agents could plausibly solve.
+**Open Problems in History** is a ranked catalog of 78 open historical problems—paired with primary-source research leads, archival maps, post-2016 scholarship logs, and an open JSON API—that historians working with archivists, scientists, amateurs, and AI research agents could plausibly solve.
 
 ---
 
@@ -77,7 +77,7 @@ open-problems-in-history/
 ├── data/                         # Canonical structured research dataset
 │   ├── SCHEMA.md                 #   Problem record JSON schema & editorial standards
 │   ├── AGENT-BRIEF.md            #   Research brief for authoring new problem entries
-│   ├── problems/<id>.json        #   One JSON file per open problem (66 entries)
+│   ├── problems/<id>.json        #   One JSON file per open problem (78 entries)
 │   ├── recent/<id>.json          #   Dated post-2016 research logs (+ BRIEF.md)
 │   ├── images/<id>.json          #   Wikimedia Commons metadata & crop settings (+ BRIEF.md)
 │   ├── problems.json             #   Combined catalog (built by npm run build)
@@ -90,7 +90,8 @@ open-problems-in-history/
 ├── rating-passes/                # Versioned evaluation packets (Markdown) & model ballots (JSON)
 │   ├── 2026-10-08/               #   Early impact-only model ballots
 │   ├── 2026-11-19/               #   Original 72-question judging packet & 4 model ballots
-│   └── 2026-11-20/               #   Expanded & curated 66-question judging packets
+│   ├── 2026-11-20/               #   Expanded & curated judging packets (up to 66 questions)
+│   └── 2026-12-01/               #   Current 78-question judging packet
 │
 ├── scripts/                      # Build, local dev server & image pipeline
 │   ├── build.mjs                 #   Static site generator -> dist/ + combined data JSONs

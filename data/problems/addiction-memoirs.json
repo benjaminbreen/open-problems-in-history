@@ -1,0 +1,305 @@
+{
+  "id": "addiction-memoirs",
+  "title": "Who wrote the anonymous nineteenth-century narratives of opium and morphine habit?",
+  "short": "After De Quincey, many first-person accounts of opium and morphine habit appeared without a name. Identifying the writers would let their stories be checked against pension, medical and newspaper records.",
+  "region": "Global",
+  "field": "Texts & authorship",
+  "start": 1821,
+  "end": 1914,
+  "related": [
+    "anonymous-serials",
+    "cannabis-southeast-asia",
+    "my-secret-life"
+  ],
+  "leads": [
+    "opium-eating"
+  ],
+  "flags": [
+    "digitization"
+  ],
+  "needs": [
+    {
+      "who": "archivists",
+      "ask": "Locate and describe pension, hospital and asylum files for named candidates, and report which accompanying correspondence mentions a published account of the applicant's habit."
+    },
+    {
+      "who": "computational-linguists",
+      "ask": "Build a labelled corpus of signed and anonymous addiction narratives, and report error rates for authorship methods before any attribution is proposed for an unsigned text."
+    },
+    {
+      "who": "demographers",
+      "ask": "Link candidates across censuses, muster rolls, directories and pension indexes, and state the probability that each match is the same person."
+    }
+  ],
+  "matters": "First-person accounts of habit are among the few sources in which people who used opium, morphine or cocaine describe how they began, how they were treated and how they were regarded. Historians of addiction have used them since De Quincey's Confessions of an English Opium-Eater (1821). Most are anonymous or pseudonymous, so it is rarely known who the writer was, what he or she did or whether the story matches other records. Names would allow the narratives to be compared with medical case histories, pension files and later testimony. They would also show how far the published genre drew on lived experience, which bears on how nineteenth-century medicine and the press framed habit as disease, vice or injury.",
+  "stuck": "Authors chose anonymity or a pseudonym, and publishers seldom kept records that name them. Library catalogues often repeat a single earlier guess or give no author at all. Accounts were also printed in medical journals, religious periodicals and newspapers, where a signature could change from one printing to the next. Many details in a narrative are generic, and some were probably altered or invented. Records that could confirm a candidate, such as census returns, pension files and local newspapers, are spread across many repositories, and some are available only through subscription services.",
+  "solved": "For a given narrative, name a writer on the basis of at least two independent records. These might be a signed later text by the same person that repeats private details, a publisher's or copyright record, or a dated contemporary attribution. Test the method on signed narratives, such as Ludlow's The Hasheesh Eater (1857), and report how often it names the wrong person.",
+  "approach": [
+    "Compile a catalogue of first-person addiction narratives from 1821 to 1914 in books, medical journals and newspapers, recording for each the title, date, place, publisher, claimed profession and stated age, and whether it was signed. Start with the dated lists in Berridge, Courtwright, Hickman and Zieger, and with library catalogues, including the Wellcome Collection and the Internet Archive, that give the author as unknown.",
+    "Match the biographical details in each narrative to dated records. For American Civil War veterans these include state muster rolls, the National Park Service soldiers index and Civil War pension files. For British writers, use census returns, probate calendars and registers of medical and clerical professions.",
+    "Search digitized newspapers, such as Chronicling America, the National Tribune and the British Newspaper Archive, for a later signed or differently attributed telling of the same events. Newspaper and pension records can now be searched together for a given candidate, which makes it practical to test whether a veteran's later account repeats private details found in an anonymous earlier book. The Lead page on Opium Eating: An Autobiographical Sketch by an Habituate (1876) discusses one such test.",
+    "Run attribution on signed narratives first, using stylometric measures only to rank candidates. Report how often the method fails on known cases, and do not treat a stylistic resemblance as an identification.",
+    "Pension files at the National Archives and hospital records are the limiting resource, so archivists would need to prioritize files for named candidates and confirm which digitized series can be searched in bulk. Library of Congress copies, the Abraham Lincoln Presidential Library manuscript SC 1095 and the Library Company of Philadelphia can be checked for pencilled attributions, a publisher's or copyright record and related correspondence."
+  ],
+  "existing": [
+    {
+      "year": 1857,
+      "authors": "Fitz Hugh Ludlow",
+      "title": "The Hasheesh Eater: Being Passages from the Life of a Pythagorean",
+      "venue": "New York: Harper & Brothers",
+      "url": "https://openlibrary.org/works/OL1618909W",
+      "note": "Signed American account of cannabis use that follows De Quincey, useful as a control for narratives whose authors are known."
+    },
+    {
+      "year": 1968,
+      "authors": "Alethea Hayter",
+      "title": "Opium and the Romantic Imagination",
+      "venue": "London: Faber and Faber",
+      "url": "https://openlibrary.org/works/OL4726592W",
+      "note": "Study of opium use among British writers from De Quincey and Coleridge onward, drawing on the personal narratives that later accounts imitated."
+    },
+    {
+      "year": 1973,
+      "authors": "David F. Musto",
+      "title": "The American Disease: Origins of Narcotic Control",
+      "venue": "New Haven: Yale University Press",
+      "url": "https://openlibrary.org/works/OL1906820W",
+      "note": "History of American narcotic policy that sets nineteenth-century habit within medical and legal change."
+    },
+    {
+      "year": 1981,
+      "authors": "Virginia Berridge and Griffith Edwards",
+      "title": "Opium and the People: Opiate Use in Nineteenth-Century England",
+      "venue": "London: Allen Lane",
+      "url": "https://openlibrary.org/works/OL1975147W",
+      "note": "Standard history of opiate use in England, including medical accounts of habit and the sources on which they draw."
+    },
+    {
+      "year": 1982,
+      "authors": "David T. Courtwright",
+      "title": "Dark Paradise: Opiate Addiction in America before 1940",
+      "venue": "Cambridge, MA: Harvard University Press; enlarged edition 2001",
+      "url": "https://doi.org/10.4159/9780674029910",
+      "note": "Estimates the extent and social composition of American opiate addiction and uses case histories and memoirs, including accounts of soldiers' habit."
+    },
+    {
+      "year": 1995,
+      "authors": "Barry Milligan",
+      "title": "Pleasures and Pains: Opium and the Orient in Nineteenth-Century British Culture",
+      "venue": "Charlottesville: University Press of Virginia",
+      "url": "https://openlibrary.org/works/OL3491636W",
+      "note": "Literary study of how British writers represented opium and the East after De Quincey."
+    },
+    {
+      "year": 2007,
+      "authors": "Timothy A. Hickman",
+      "title": "The Secret Leprosy of Modern Days: Narcotic Addiction and Cultural Crisis in the United States, 1870-1920",
+      "venue": "Amherst: University of Massachusetts Press",
+      "url": "https://openlibrary.org/works/OL8855588W",
+      "note": "Examines how American doctors, reformers and addicts described narcotic habit in the decades after the Civil War."
+    },
+    {
+      "year": 2008,
+      "authors": "Susan Zieger",
+      "title": "Inventing the Addict: Drugs, Race, and Sexuality in Nineteenth-Century British and American Literature",
+      "venue": "Amherst: University of Massachusetts Press",
+      "url": "https://openlibrary.org/works/OL12006168W",
+      "note": "Reads addiction narratives, including anonymous ones, as part of the formation of the modern idea of the addict."
+    },
+    {
+      "year": 2020,
+      "authors": "Jonathan S. Jones",
+      "title": "Opium Slavery: Civil War Veterans and Opiate Addiction",
+      "venue": "Journal of the Civil War Era 10 (2): 185-212",
+      "url": "https://doi.org/10.1353/cwe.2020.0025",
+      "note": "Uses pension files and veterans' own writing to study opiate habit among Union veterans and how it was understood."
+    },
+    {
+      "year": 2025,
+      "authors": "Jonathan S. Jones",
+      "title": "Opium Slavery: Civil War Veterans and America's First Opioid Crisis",
+      "venue": "Chapel Hill: University of North Carolina Press",
+      "url": "https://doi.org/10.1353/book.136956",
+      "note": "Book-length study of veterans' opiate use, medical treatment and pension claims in the later nineteenth century."
+    }
+  ],
+  "archives": [
+    {
+      "repository": "Library of Congress, Washington, DC",
+      "collection": "Digitized copy of Opium Eating: An Autobiographical Sketch by an Habituate (Philadelphia, 1876); Chronicling America newspaper collection",
+      "url": "https://www.loc.gov/collections/chronicling-america/",
+      "digitized": "full",
+      "note": "Page images of the 1876 book and full-text searchable newspapers, including the National Tribune, a veterans' weekly. The site blocks some automated requests; open in a browser.",
+      "aliases": [
+        "Library of Congress",
+        "Chronicling America"
+      ],
+      "holdings": [
+        {
+          "name": "Opium Eating: An Autobiographical Sketch by an Habituate",
+          "ref": "gdcmassbookdig.opiumeatingauto00phil",
+          "url": "https://www.loc.gov/resource/gdcmassbookdig.opiumeatingauto00phil/",
+          "note": "Page images of the 1876 Claxton, Remsen & Haffelfinger edition.",
+          "match": [
+            "Opium Eating: An Autobiographical Sketch by an Habituate"
+          ]
+        },
+        {
+          "name": "National Tribune, Washington, DC, 30 August and 6 September 1894",
+          "ref": "LCCN sn82016187",
+          "url": "https://www.loc.gov/resource/sn82016187/1894-08-30/ed-1/?sp=1",
+          "note": "Issues of a veterans' newspaper discussed on the Lead page; the paper regularly printed soldiers' first-person narratives.",
+          "match": [
+            "National Tribune"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "National Archives and Records Administration, Washington, DC",
+      "collection": "Civil War and Later Pension Files (Record Group 15); Compiled Military Service Records (Record Group 94)",
+      "url": "https://www.archives.gov/veterans/military-service-records/pre-ww-1-records.html",
+      "digitized": "partial",
+      "note": "Pension files record medical examinations, affidavits and correspondence and sometimes describe morphine or opium habit. Only part is digitized, mainly through commercial and partner sites.",
+      "aliases": [
+        "National Archives"
+      ],
+      "holdings": [
+        {
+          "name": "General Index to Pension Files, 1861-1934",
+          "ref": "NARA microfilm publication T288",
+          "url": "https://catalog.archives.gov/search?q=pension",
+          "note": "Name index to the files, the usual starting point for a named candidate.",
+          "match": [
+            "pension files",
+            "Civil War pension files"
+          ]
+        },
+        {
+          "name": "Compiled Military Service Records, Union volunteer organizations",
+          "ref": "RG 94",
+          "note": "Enlistment, capture and discharge details by regiment, used to test a narrator's stated service.",
+          "match": [
+            "muster rolls"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "National Park Service, Civil War Soldiers and Sailors System",
+      "collection": "Soldiers index with regiment, company and rank",
+      "url": "https://www.nps.gov/civilwar/search-soldiers.htm",
+      "digitized": "full",
+      "note": "Free index of Union and Confederate soldiers by regiment; it gives rank and unit but not age or capture, so state rosters are needed for those.",
+      "aliases": [
+        "National Park Service soldiers index",
+        "soldiers index"
+      ]
+    },
+    {
+      "repository": "Abraham Lincoln Presidential Library, Springfield, Illinois",
+      "collection": "Manuscript collection; small collection SC 1095",
+      "url": "https://i-share-alp.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma99665343505817&context=L&vid=01CARLI_ALP%3ACARLI_ALP",
+      "digitized": "none",
+      "note": "Holds an 88-page signed manuscript of recollections of Confederate prisons, catalogued under a veteran's name. No digital facsimile is listed in the catalogue.",
+      "aliases": [
+        "Abraham Lincoln Presidential Library"
+      ],
+      "holdings": [
+        {
+          "name": "Reminiscences of eighteen months sojourn in Confederate prisons",
+          "ref": "SC 1095",
+          "url": "https://i-share-alp.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma99665343505817&context=L&vid=01CARLI_ALP%3ACARLI_ALP",
+          "note": "Dated 1875 in the catalogue and 1877 in a 1966 bibliography; inspection could settle the date and any link to a printed book.",
+          "match": [
+            "SC 1095"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "Wellcome Collection, London",
+      "collection": "Nineteenth-century medical books and pamphlets on opium and the opium habit, many digitized with the Internet Archive",
+      "url": "https://wellcomecollection.org/",
+      "digitized": "partial",
+      "note": "Large holdings of British and American medical writing on habit, including case narratives, plus objects such as opium tincture bottles.",
+      "aliases": [
+        "Wellcome Collection"
+      ],
+      "holdings": [
+        {
+          "name": "Opiophagism, or, Psychology of opium eating",
+          "ref": "b22442947",
+          "url": "https://archive.org/details/b22442947",
+          "note": "Digitized Wellcome copy of a nineteenth-century treatise on opium eating."
+        },
+        {
+          "name": "Opium smoking and opium eating, their treatment and cure",
+          "ref": "b21957769",
+          "url": "https://archive.org/details/b21957769",
+          "note": "Digitized Wellcome copy of a medical work on habit and treatment."
+        },
+        {
+          "name": "Opium and the opium-appetite",
+          "ref": "b20389231",
+          "url": "https://archive.org/details/b20389231",
+          "note": "Digitized Wellcome copy of Alonzo Calkins's 1871 study, which quotes patients' own accounts."
+        }
+      ]
+    },
+    {
+      "repository": "Library Company of Philadelphia",
+      "collection": "Claxton, Remsen & Haffelfinger records, MSS00270",
+      "url": "https://www.librarycompany.org/FindingAids/MSS00270-LCP-records-finding-aid_final.pdf",
+      "digitized": "none",
+      "note": "Business records of the Philadelphia firm that published the 1876 book. The finding aid lists a letter of 6 June 1879; no personal correspondence about the 1876 title was found in a check of the finding aid.",
+      "aliases": [
+        "Library Company of Philadelphia"
+      ],
+      "holdings": [
+        {
+          "name": "Claxton, Remsen & Haffelfinger records",
+          "ref": "MSS00270, box 22, folder 9",
+          "url": "https://www.librarycompany.org/FindingAids/MSS00270-LCP-records-finding-aid_final.pdf",
+          "note": "Letter from the firm dated 6 June 1879 on terms for supplying books.",
+          "match": [
+            "publisher's or copyright record"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "Internet Archive, San Francisco",
+      "collection": "Publishers' trade catalogues, state rosters and nineteenth-century medical periodicals",
+      "url": "https://archive.org/details/publisherstradel1876unse",
+      "digitized": "full",
+      "note": "Scans of the 1876 Publishers' Trade List Annual and state muster rolls, with full-text search of books and journals.",
+      "aliases": [
+        "Internet Archive"
+      ],
+      "holdings": [
+        {
+          "name": "Publishers' Trade List Annual, 1876",
+          "ref": "publisherstradel1876unse",
+          "url": "https://archive.org/details/publisherstradel1876unse",
+          "note": "Includes the publisher's own list, which gives the 1876 book at one dollar under the pseudonym only."
+        },
+        {
+          "name": "Official Roster of the Soldiers of the State of Ohio, vol. 4",
+          "ref": "ohiowarroster04howerich",
+          "url": "https://archive.org/details/ohiowarroster04howerich",
+          "note": "Printed roster that gives rank, enlistment and capture for Ohio regiments."
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "drafted_by": "Claude Sonnet 5.5",
+    "drafted_on": "2026-12-01",
+    "compiled_by": "Claude Sonnet 5.5",
+    "compiled_on": "2026-12-01",
+    "needs_on": "2026-12-01",
+    "suggested_by": "Claude Opus 5.5",
+    "reviewed_by": null
+  }
+}

@@ -2,6 +2,11 @@ import { notedPassages } from '../../lib/lead-notes.js';
 import { leadByline } from '../../render.js';
 import { cordReader } from './static/pachacamac-khipus/cords.js';
 
+import { atlasFigure, atlasCredits } from '../../lib/atlas-figure.js';
+import buruRegion from '../../../assets/shared/maps/buru.json' with { type: 'json' };
+import indonesia from '../../../assets/shared/maps/indonesia.json' with { type: 'json' };
+import { places as buruPlaces } from './static/buru-tsunami/places.js';
+
 const archive = number => `https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/7913/file/NL-HaNA_1.04.02_7913_${number}`;
 const map = 'https://commons.wikimedia.org/wiki/File:AMH-7996-KB_Map_of_the_island_of_Boero.jpg';
 const repository = 'https://zenodo.org/records/18025748';
@@ -26,12 +31,24 @@ const khipus = {
   action: 'Line up the cords', related: '/p/khipu', relatedLabel: 'What else could people record on a khipu besides numbers?',
 };
 
-function article(lead, passages) {
+function buruLocator() {
+  const overview = { ...indonesia, overview: undefined, title: 'Eastern Indonesia', name: 'eastern Indonesia', namedPlaces: ['kayeli'] };
+  return `<div id="buru-locator">${atlasFigure({
+    title: 'Buru and Ambon', region: { ...buruRegion, overview },
+    description: 'Kayeli Bay on Buru, where the water was observed, and Ambon, where the letters were sent.',
+    legend: [['primary', 'Flooding reported'], ['anchor', 'Letters sent here']],
+    places: buruPlaces,
+    credits: `Kayeli is marked at the <a href="https://ejournal.brin.go.id/amerta/article/download/3184/2187/9979">fort on the bay</a>. <a href="${archive('0792')}">Gledstein’s letter of 15 September</a>. ${atlasCredits}`,
+  })}</div>`;
+}
+
+function article(lead, passages, locator = '') {
+  const engraving = `<figure><a href="${lead.image}" aria-label="Enlarge the illustration"><img src="${lead.image}" alt="${lead.alt}"></a><figcaption>${lead.caption}</figcaption></figure>`;
   return `<article class="leads-page archive-lead">
     <div class="lead-page-links"><a class="back" href="/leads">← All leads</a><a class="methodology-jump" href="#methodology">How the search worked ↓</a></div>
-    <header class="archive-mast"><div><p class="lead-label">${lead.label}</p><h1 class="page-title">${lead.title}</h1>
+    <header class="archive-mast${locator ? ' archive-mast-pair' : ''}"><div><p class="lead-label">${lead.label}</p><h1 class="page-title">${lead.title}</h1>
     <p class="archive-deck">${lead.description}</p></div>
-    <figure><a href="${lead.image}" aria-label="Enlarge the illustration"><img src="${lead.image}" alt="${lead.alt}"></a><figcaption>${lead.caption}</figcaption></figure></header>
+    ${engraving}${locator}</header>
     ${leadByline(
       [["Claude Opus 5.5", "Researched the primary sources and drafted this lead; reviewed by Benjamin Breen."]],
       `<a href="#exhibit">${lead.action} ↓</a>`
@@ -79,7 +96,7 @@ function letterReader() {
 
 function buruHTML() {
   return article(buru, [
-    { id: 'morning', body: ref => `<h2>A morning on Buru</h2><p>At about eleven on 14 September 1738, the ground shook on Buru, an island in what is now eastern Indonesia. Then the sea came up the rivers so fast that the moat around the Dutch trading post filled almost at once. People ran uphill. The next day, Carel Gustaeff Gledstein, the Dutch East India Company official stationed there, sent an account to his superior on the island of Ambon.${ref}</p>`,
+    { id: 'morning', body: ref => `<h2>A morning on Buru</h2><p>At about eleven on 14 September 1738, the ground shook on Buru, an island in what is now eastern Indonesia. Then the sea came up the rivers so fast that the moat around the Dutch trading post filled almost at once. People ran uphill. The next day, Carel Gustaeff Gledstein, the Dutch East India Company official stationed there, sent <a href="${archive('0792')}">an account to his superior</a> on the island of Ambon.${ref}</p>`,
       note: `The surviving extract names Gledstein, his recipient and the date. He gives the hour of the earthquake and calls it “yesterday.” <a href="${archive('0792')}">Opening of the letter, scan 792</a> · <a href="${archive('0793')}">Continuation, scan 793</a>.` },
     { id: 'death', body: ref => `<p>Some of what Gledstein knew came from people around him. The headman of Masarete reported that an older man had drowned. A sergeant and an assistant surgeon examined the body. The letter preserves the headman’s report at second hand. The man who died goes unnamed in this passage.${ref}</p>`,
       note: `The drowning, the headman’s report and the examination appear together on <a href="${archive('0793')}">scan 793</a>.` },
@@ -89,14 +106,14 @@ function buruHTML() {
     { id: 'catalogues', body: ref => `<h2>What the letters add</h2><p>A tsunami is a series of waves that forms when a large amount of water is suddenly displaced. The timing of the shaking and the repeated rushes of seawater make a strong case that one reached Buru. Long before instruments recorded these waves, people kept track of where the water went. Their accounts can extend the history of a particular coast by centuries. The search found no entry for these waves on this date in the Indonesian and international catalogues it checked. A separate entry mentions earthquake damage to a church on Buru in 1739. Whether the same earthquake damaged the church remains an open question.${ref}</p>`,
       note: `Compare the Maluku entries in <a href="https://content.bmkg.go.id/wp-content/uploads/Katalog-Tsunami-Indonesia-Perwilayah-416-2025.pdf">Indonesia’s tsunami catalogue</a>, <a href="https://www.ngdc.noaa.gov/hazel/view/hazards/tsunami/event-search">NOAA’s tsunami database</a> and the earthquake record GN-0123 in <a href="https://github.com/7point1/GempaNusantara">Gempa Nusantara</a>.` },
     { id: 'next', body: () => `<h2>Where else did the water reach?</h2><p>Gledstein gave no wave height, and his letters alone cannot locate the earthquake offshore. A ship’s log or a daily register kept at another post could record the same morning from a different stretch of coast. Even a few words about when the sea arrived, or where it stayed calm, would help establish how far the waves travelled.</p>` },
-  ]);
+  ], buruLocator());
 }
 
 function khipuHTML() {
   return article(khipus, [
     { id: 'knots', body: ref => `<h2>How do you read a number from string?</h2><p>A khipu is a record made of cords. Shorter cords hang from a main cord, and on many khipus the positions of knots tell you which stand for hundreds, tens and ones. Someone can read the number 470 from a cord today even if the name of the thing being counted has been lost.${ref}</p>`,
       note: 'The <a href="https://www.khipufieldguide.com/">Khipu Field Guide</a> illustrates how knots are tied, how their positions are recorded, and how to read a catalogue diagram.' },
-    { id: 'objects', body: ref => `<p>Two khipus in Berlin’s Ethnological Museum are recorded as coming from Pachacámac, near Lima on the coast of Peru. One has 15 main hanging cords, the other 62. On the shorter one, two groups of seven cords sit side by side. On the longer one, two groups of seven sit in the same order. The interesting part is what happens when you line up the numbers inside them.${ref}</p>`,
+    { id: 'objects', body: ref => `<p>Two khipus in Berlin’s Ethnological Museum are recorded as coming from Pachacámac, near Lima on the coast of Peru. One has 15 main hanging cords, the other 62. On <a href="${guide('KH0132')}">the shorter one</a>, two groups of seven cords sit side by side. On <a href="${guide('KH0456')}">the longer one</a>, two groups of seven sit in the same order. The interesting part is what happens when you line up the numbers inside them.${ref}</p>`,
       note: `The museum lists separate objects, <a href="https://search.smb.museum/object/obj-39458">VA 42601 (short)</a> and <a href="https://search.smb.museum/object/obj-39416">VA 42559 (long)</a>. See the cord diagrams for <a href="${guide('KH0132')}">KH0132</a> and <a href="${guide('KH0456')}">KH0456</a>.` },
     { id: 'reader', wide: true, body: cordReader },
     { id: 'reading', body: ref => `<h2>What survives the breaks?</h2><p>Start at cord 7 on the long khipu. The two records agree on 620, then 470. Farther along, both give 474, 319, 453 and 492 in succession. Even beyond several breaks in the shorter khipu, both records end this stretch with 275. One broken cord still carries knots for six hundreds. Its partner reads 663. That is a possible fit, but the missing digits keep it out of the score.${ref}</p>`,

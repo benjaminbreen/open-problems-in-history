@@ -1,0 +1,117 @@
+{
+  "image": "/shared/maps/indonesia.webp",
+  "bounds": [
+    106,
+    -19,
+    144,
+    7
+  ],
+  "extent": [
+    114.5,
+    -13.4,
+    137,
+    1.95
+  ],
+  "labels": [
+    {
+      "name": "Borneo",
+      "lon": 114.5,
+      "lat": 0.1
+    },
+    {
+      "name": "Sulawesi",
+      "lon": 120.9,
+      "lat": -1.9
+    },
+    {
+      "name": "New Guinea",
+      "lon": 135.8,
+      "lat": -4
+    },
+    {
+      "name": "Banda Sea",
+      "lon": 129.7,
+      "lat": -6.6,
+      "kind": "water"
+    },
+    {
+      "name": "Timor Sea",
+      "lon": 125.5,
+      "lat": -12.3,
+      "kind": "water"
+    },
+    {
+      "name": "Australia",
+      "lon": 134,
+      "lat": -14.6,
+      "kind": "country"
+    }
+  ],
+  "overview": {
+    "name": "Australia",
+    "image": "/shared/maps/australia.webp",
+    "bounds": [
+      80,
+      -53,
+      178,
+      18
+    ],
+    "extent": [
+      111,
+      -44.5,
+      154.8,
+      2.2
+    ],
+    "labels": [
+      {
+        "name": "Australia",
+        "lon": 133,
+        "lat": -25,
+        "kind": "country"
+      },
+      {
+        "name": "New Guinea",
+        "lon": 143,
+        "lat": -5.5
+      },
+      {
+        "name": "Indian Ocean",
+        "lon": 103,
+        "lat": -26,
+        "kind": "water"
+      },
+      {
+        "name": "Tasman Sea",
+        "lon": 158,
+        "lat": -39,
+        "kind": "water"
+      },
+      {
+        "name": "Sydney Cove",
+        "lon": 151.21,
+        "lat": -33.86,
+        "kind": "city"
+      },
+      {
+        "name": "~3,000 km",
+        "lon": 145.5,
+        "lat": -23.7,
+        "kind": "distance"
+      }
+    ],
+    "locatorRoute": [
+      [
+        119.41,
+        -5.14
+      ],
+      [
+        134.801,
+        -11.95
+      ],
+      [
+        151.21,
+        -33.86
+      ]
+    ]
+  }
+}

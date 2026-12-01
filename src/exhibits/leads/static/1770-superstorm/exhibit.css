@@ -488,3 +488,26 @@ button.sg-mark:focus-visible { outline: 2px solid var(--ink); outline-offset: 2p
   }
   :root:not([data-theme="light"]) .storm-lead .src-quote mark { background: #5a4320; color: #f6ebd4; }
 }
+
+.storm-switch { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem 1.3rem; margin: .85rem 0 .35rem; font: .9rem/1.2 var(--atlas-sans, Arial, sans-serif); }
+.storm-switch [role="group"] { display: flex; }
+.storm-switch button, .storm-switch select { min-height: 40px; padding: .4rem .8rem; border: 1px solid var(--rule); color: var(--ink); background: var(--bg); font: inherit; cursor: pointer; }
+.storm-switch button + button { border-left: 0; }
+.storm-switch button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.storm-switch label { display: flex; gap: .45rem; align-items: center; }
+#storm-map .atlas-heading h3 { font: 500 clamp(1.35rem, 2.3vw, 1.8rem)/1.12 var(--serif); margin: 0; }
+#storm-map .atlas-key [hidden] { display: none; }
+#storm-map [data-marker="solid"] .atlas-symbol, #storm-map .sw-solid { fill: #9e302d; background: #9e302d; }
+#storm-map [data-marker="ring"] .atlas-symbol { fill: #fff9e8; stroke: #245f5d; stroke-width: 2; }
+#storm-map [data-marker="square"] .atlas-symbol { fill: #525e66; }
+#storm-map [data-marker="cross"] .atlas-symbol, #storm-map [data-marker="dash"] .atlas-symbol, #storm-map [data-marker="aggregate"] .atlas-symbol { fill: none; stroke: #554439; stroke-width: 2.6; }
+#storm-map [data-marker="aggregate"] .atlas-symbol { stroke: #862b25; }
+#storm-map [data-marker="triangle"] .atlas-symbol { fill: #a6691e; }
+#storm-map .sw-solid, #storm-map .sw-station, #storm-map .sw-ring { border-radius: 50%; }
+#storm-map .sw-ring { border: 2px solid #377b77; width: 10px; height: 10px; }
+#storm-map .sw-square { background: #616e77; }
+#storm-map .sw-station { background: #666d58; }
+#storm-map .sw-dash, #storm-map .sw-aggregate { height: 3px; width: 12px; border-bottom: 2px solid currentColor; }
+#storm-map .sw-aggregate { color: var(--atlas-red); height: 6px; border-inline: 2px solid; }
+#storm-map .sw-cross::after { content: "×"; font: bold 16px/8px Arial, sans-serif; }
+#storm-map .sw-triangle { background: #a6691e; clip-path: polygon(50% 0%,100% 100%,0% 100%); }

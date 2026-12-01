@@ -1,6 +1,7 @@
 import { notedPassages } from "../../lib/lead-notes.js";
 import { leadByline } from "../../render.js";
-import { WORLD_LAND_PATH, projectLonLat } from "../../lib/world-music-map-paths.js";
+import { atlasFigure, atlasCredits } from "../../lib/atlas-figure.js";
+import world from "../../../assets/shared/maps/world.json" with { type: "json" };
 
 export const prephonographMusicTitle = "World music before the phonograph";
 export const prephonographMusicDescription =
@@ -769,79 +770,26 @@ function decadeChartHTML() {
 
 function worldMapHTML() {
   const first = TWENTY_MELODIES[0];
-  // Two visual copy-travel arcs on the world map (Brazil -> Paris, Samoa -> London, Ghana -> London)
-  const arcPairs = [
-    [[-43.2, -22.9], [2.35, 48.85]],    // Brazil -> Paris (Rousseau 1767)
-    [[-171.75, -13.9], [-0.12, 51.5]],  // Samoa -> London (Smith 1888)
-    [[-1.25, 5.1], [-0.12, 51.5]],      // Ghana -> London (Engel 1866)
-    [[119.5, 32.2], [-0.12, 51.5]],     // China -> London (Barrow/Crotch/Smith)
-  ];
-
-  const arcsSvg = arcPairs
-    .map(([a, b]) => {
-      const [x1, y1] = projectLonLat(a[0], a[1]);
-      const [x2, y2] = projectLonLat(b[0], b[1]);
-      const mx = ((x1 + x2) / 2).toFixed(1);
-      const my = (Math.min(y1, y2) - 38).toFixed(1);
-      return `<path class="pm-map-arc" d="M${x1},${y1} Q${mx},${my} ${x2},${y2}"></path>`;
-    })
-    .join("");
-
-  const nodesSvg = TWENTY_MELODIES.map((m, idx) => {
-    const [x, y] = projectLonLat(m.lon, m.lat);
-    const sel = idx === 0 ? " is-selected" : "";
-    return `<g class="pm-map-node${sel}" tabindex="0" role="button" aria-pressed="${idx === 0}" aria-label="${m.place} (${m.yearDisplay}): ${m.title}" data-id="${m.id}" data-era="${m.era}" data-copied="${m.copied}">
-      <circle class="pm-dot-ring" cx="${x}" cy="${y}" r="10"></circle>
-      <circle class="pm-dot-core" cx="${x}" cy="${y}" r="5.5"></circle>
-      <title>${m.place} (${m.yearDisplay}) — ${m.title}</title>
-    </g>`;
-  }).join("");
-
-  // Graticule lines (equator, +/-30, +/-60 lat; every 60 deg lon)
-  const grat = [
-    ...[60, 30, 0, -30].map((lat) => {
-      const y = projectLonLat(0, lat)[1];
-      return `<line class="pm-map-graticule" x1="0" y1="${y}" x2="960" y2="${y}"></line>`;
-    }),
-    ...[-120, -60, 0, 60, 120].map((lon) => {
-      const x = projectLonLat(lon, 0)[0];
-      return `<line class="pm-map-graticule" x1="${x}" y1="0" x2="${x}" y2="440"></line>`;
-    }),
-  ].join("");
-
-  const mapPayload = JSON.stringify(
-    TWENTY_MELODIES.map(({ id, yearDisplay, place, regionGroup, title, summary, source, sourceLabel, sourceUrl, musicalNote, audio, img: im, imgAlt }) => ({
-      id, yearDisplay, place, regionGroup, title, summary, source, sourceLabel, sourceUrl, musicalNote, audio, img: im, imgAlt,
-    }))
-  ).replace(/</g, "\\u003c");
-
-  return `
-    <section class="pm-exhibit" id="world-map" aria-labelledby="world-map-title">
-      <div class="pm-exhibit-head">
-        <p class="pm-kicker">Interactive Map · 1585–1891</p>
-        <h3 id="world-map-title">Where the melodies were written down</h3>
-        <p class="pm-exhibit-intro">Click any dot to see the original printed score and play the melody. Red dots mark melodies that were later copied, altered, or mislabeled in European compilations; dashed arcs trace four of those routes back to London and Paris.</p>
-      </div>
-      <div class="pm-filter-bar" role="group" aria-label="Filter melodies on the map">
+  const items = TWENTY_MELODIES.map(({id, lon, lat, era, copied, yearDisplay, place, regionGroup, title, summary, source, sourceLabel, sourceUrl, musicalNote, audio, img, imgAlt}) => ({
+    id, lon, lat, era, copied, yearDisplay, name: place, mapName: place.split(/[,/]/)[0].trim(), regionGroup, title, summary, source, sourceLabel, sourceUrl, musicalNote, audio, img, imgAlt,
+    symbol: copied ? "primary" : "anchor",
+  }));
+  const mapPayload = JSON.stringify(items).replace(/</g,"\\u003c");
+  const filters = `<div class="atlas-filters" role="group" aria-label="Filter melodies on the map">
         <button type="button" class="pm-filter-btn is-active" data-filter="all" aria-pressed="true">All 20 (1585–1891)</button>
         <button type="button" class="pm-filter-btn" data-filter="early" aria-pressed="false">Before 1830 (7)</button>
         <button type="button" class="pm-filter-btn" data-filter="mid" aria-pressed="false">1830–1869 (8)</button>
         <button type="button" class="pm-filter-btn" data-filter="late" aria-pressed="false">1870–1891 (5)</button>
         <button type="button" class="pm-filter-btn" data-filter="copied" aria-pressed="false">Copied in later books (7)</button>
-      </div>
-      <div class="pm-map-frame">
-        <svg class="pm-map-svg" viewBox="0 0 960 440" role="img" aria-label="World map plotting twenty pre-phonograph non-Western musical notations from 1585 to 1891">
-          ${grat}
-          <path class="pm-map-land" d="${WORLD_LAND_PATH}"></path>
-          ${arcsSvg}
-          ${nodesSvg}
-        </svg>
-        <div class="pm-map-legend">
-          <span><i class="pm-leg-dot is-field"></i>Independent field or local print</span>
-          <span><i class="pm-leg-dot is-copy"></i>Later copied, altered, or mislabeled in Europe</span>
-        </div>
-      </div>
-
+      </div>`;
+  return `<section class="pm-exhibit" id="world-map" aria-labelledby="world-map-title">
+    ${atlasFigure({
+      title: "Where the melodies were written down", titleId: "world-map-title", period: "1585–1891",
+      region: world, places: items, controls: filters, inspectLabel: "Find a melody",
+      description: "Select a place to see the printed score and hear its melody.",
+      legend: [["anchor","Independent notation"],["primary","Later copied in Europe"],["route","Documented copying route"]],
+      credits: atlasCredits + " Four arcs trace the selected melodies’ publication histories to London or Paris. Place marks identify where the music was written down.",
+    })}
       <div class="pm-map-detail" aria-live="polite">
         <div>
           <p class="pm-detail-meta" data-detail-meta>${first.yearDisplay} · ${first.place} · ${first.regionGroup}</p>
@@ -1031,7 +979,7 @@ export function prephonographMusicHTML() {
       id: "missing-century",
       body: (ref) => `
         <h2>The missing century</h2>
-        <p>Before fieldworkers began carrying wax-cylinder phonographs in 1890, the only way to preserve a song from outside Europe was to listen and write it onto a five-line staff. In 1973 the musicologist Frank Harrison gathered the major early examples in <em>Time, Place and Music</em>—and stopped at 1800.${ref}</p>
+        <p>Before fieldworkers began carrying wax-cylinder phonographs in 1890, the only way to preserve a song from outside Europe was to listen and write it onto a five-line staff. In 1973 the musicologist <a href="https://en.wikipedia.org/wiki/Frank_Llewellyn_Harrison">Frank Harrison</a> gathered the major early examples in <em><a href="https://openlibrary.org/books/OL5088695M">Time, Place and Music</a></em>—and stopped at 1800.${ref}</p>
         <p>That left the busiest ninety years largely unindexed. Between 1800 and 1890, naval expeditions, diplomats, botanists, missionaries, and local writers published hundreds of melodies from Africa, Asia, Oceania, the Arctic, and the Americas inside ordinary travelogues and journals. Full-text search barely touches them because optical character recognition cannot read musical notation: a scanned page of sheet music turns into gibberish or blank space.</p>
         <div class="pm-stats">
           <div class="pm-stat"><span class="pm-stat-num">1,185,017</span><span class="pm-stat-label">Harvard music crops indexed locally (91 MB)</span></div>

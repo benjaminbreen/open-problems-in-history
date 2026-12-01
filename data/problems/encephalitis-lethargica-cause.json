@@ -1,0 +1,307 @@
+{
+  "id": "encephalitis-lethargica-cause",
+  "title": "What caused the encephalitis lethargica epidemic of 1916–1930?",
+  "short": "A sleeping-sickness epidemic left tens of thousands dead or with parkinsonism after 1916. Its cause was never identified, and the link to the 1918 influenza pandemic remains disputed.",
+  "region": "Global",
+  "field": "Disease",
+  "start": 1916,
+  "end": 1930,
+  "related": [
+    "russian-flu"
+  ],
+  "leads": [
+    "encephalitis-lethargica"
+  ],
+  "flags": [
+    "science",
+    "digitization"
+  ],
+  "needs": [
+    {
+      "who": "epidemiologists",
+      "ask": "Test the influenza, post-streptococcal, enteroviral and unknown-agent hypotheses against weekly and monthly case series from several countries, correcting for how each table selected its cities and diagnoses."
+    },
+    {
+      "who": "geneticists",
+      "ask": "Identify surviving formalin-fixed brain blocks from confirmed 1916–1930 cases and design shotgun sequencing with controls for contamination and degraded RNA and DNA."
+    },
+    {
+      "who": "archivists",
+      "ask": "Locate hospital case books, autopsy registers and pathology collections that hold encephalitis lethargica material, starting with Highlands Hospital, Queen Square and the Vienna clinic."
+    },
+    {
+      "who": "demographers",
+      "ask": "Extract deaths from encephalitis lethargica by age, year and place from national vital-statistics volumes, and test them against birth cohorts born before and after the 1918–1920 pandemic."
+    }
+  ],
+  "matters": "Encephalitis lethargica was reported in Europe from 1916–1917 and spread worldwide by the mid-1920s. Mortimer (2009) puts the reported total at about 65,000 cases by 1927, with roughly 30 per cent mortality in the acute illness and neuropsychiatric sequelae in about half of survivors. If it was a complication of the 1918 influenza virus, a pandemic can cause delayed neurological disease years later. If it was a separate agent, the 1918 pandemic's neurological record has to be read differently. Cases resembling the syndrome now are often explained by autoimmune encephalitis, and a historical cause would help decide whether they are related.",
+  "stuck": "No agent was isolated in the 1920s. The few modern searches of archival brain tissue (McCall et al. 2001; Lo et al. 2003) found no influenza genetic material, but the number of surviving blocks is small and their RNA is degraded, so a negative result is limited. Case definitions varied by country and year, and a diagnosis often rested on later parkinsonism. In a review of published cases, Rogers et al. (2024) found that the most widely used modern criteria, those of Howard and Lees, had a sensitivity of 28.5 per cent and a specificity of 96.9 per cent. Notification tables were compiled for other purposes and do not allow a straightforward comparison across places.",
+  "solved": "A pathogen, immune mechanism or toxin shown in several independently handled brain specimens from documented 1916–1930 cases, with negative controls, or a set of national case series whose timing, age pattern and geography exclude all but one of the proposed explanations when tested together.",
+  "approach": [
+    "Start from the long human literature: von Economo (1917) and Cruchet and colleagues; the Matheson Commission surveys (1929, 1932, 1939); Ravenholt and Foege (1982) for the influenza link; McCall et al. (2008) and Mortimer (2009) for critical reviews; Dale et al. (2004) for the autoimmune case; Dourmashkin et al. (2012) for enteroviruses; and Foley (2018) for the full history.",
+    "Compile weekly and monthly series for encephalitis lethargica and comparison diseases from US Public Health Reports, Registrar-General tables, Ministry of Health reports and the Swedish and other national series. Record how each table chose which cities and diseases to print, since a table that lists a city only when a rare disease was present can create false correlations between diseases.",
+    "Use age tables from national vital-statistics volumes to ask who died of encephalitis lethargica after the 1918–1920 pandemic. US Census Bureau Mortality Statistics report deaths from lethargic encephalitis by age in the late 1920s, including children born after the last pandemic wave, which bears on explanations that require infection in 1918–1920. The same method can be repeated for England and Wales and for Sweden, where Karlsson and Häggström Gunfridsson (2026) have recently examined the 1921 peak.",
+    "Read hospital case books and autopsy registers at Queen Square, Highlands Hospital and in Vienna against the published case definitions, so that the number of cases meeting von Economo's description can be compared with the number notified.",
+    "The science step depends on collaboration with pathology museums and brain collections. Archival blocks need an inventory, consent from the holding institutions, and sequencing with contamination controls. Digitization of weekly tables for 1919–1923, which the Tycho series omits, is the other gap."
+  ],
+  "existing": [
+    {
+      "year": 1917,
+      "authors": "Constantin von Economo",
+      "title": "Encephalitis lethargica",
+      "venue": "Wiener klinische Wochenschrift 30 (19): 581–585",
+      "url": "https://commons.wikimedia.org/wiki/File:Economo_encephalitis.jpg",
+      "note": "First description by von Economo of the sleepiness-with-eye-movement-palsy syndrome seen in Vienna from winter 1916–17; the Commons scan shows the opening page of the issue of 10 May 1917."
+    },
+    {
+      "year": 1929,
+      "authors": "Matheson Commission",
+      "title": "Epidemic Encephalitis: Etiology, Epidemiology, Treatment. Report of a Survey",
+      "venue": "New York: Columbia University Press (second report 1932, third report 1939)",
+      "url": "https://archive.org/details/epidemicencephal0000math",
+      "note": "Survey of cases, laboratory work and treatment in the United States and Europe, followed by two further reports; the main interwar compilation of clinical and epidemiological evidence."
+    },
+    {
+      "year": 1973,
+      "authors": "Oliver Sacks",
+      "title": "Awakenings",
+      "venue": "London: Duckworth",
+      "url": "https://openlibrary.org/works/OL1811911W",
+      "note": "Case histories of survivors with post-encephalitic parkinsonism treated with L-DOPA in 1969, which brought the epidemic to a wide readership."
+    },
+    {
+      "year": 1982,
+      "authors": "R. T. Ravenholt and W. H. Foege",
+      "title": "1918 influenza, encephalitis lethargica, parkinsonism",
+      "venue": "The Lancet 320 (8303): 860–864",
+      "url": "https://doi.org/10.1016/s0140-6736(82)90820-0",
+      "note": "Argued from the timing of the 1918 pandemic and later parkinsonism that encephalitis lethargica was a sequel of influenza."
+    },
+    {
+      "year": 2001,
+      "authors": "Sherman McCall, James M. Henry, Ann H. Reid and Jeffery K. Taubenberger",
+      "title": "Influenza RNA not Detected in Archival Brain Tissues from Acute Encephalitis Lethargica Cases or in Postencephalitic Parkinson Cases",
+      "venue": "Journal of Neuropathology & Experimental Neurology 60 (7): 696–704",
+      "url": "https://doi.org/10.1093/jnen/60.7.696",
+      "note": "Tested archival brain blocks from five acute cases and two postencephalitic cases for influenza RNA by PCR and found none."
+    },
+    {
+      "year": 2003,
+      "authors": "K. C. Lo, J. F. Geddes, R. S. Daniels and J. S. Oxford",
+      "title": "Lack of detection of influenza genes in archived formalin-fixed, paraffin wax-embedded brain samples of encephalitis lethargica patients from 1916 to 1920",
+      "venue": "Virchows Archiv 442 (6): 591–596",
+      "url": "https://doi.org/10.1007/s00428-003-0795-1",
+      "note": "A second PCR study of archived brain samples that also found no influenza genes."
+    },
+    {
+      "year": 2004,
+      "authors": "R. C. Dale and others",
+      "title": "Encephalitis lethargica syndrome: 20 new cases and evidence of basal ganglia autoimmunity",
+      "venue": "Brain 127 (1): 21–33",
+      "url": "https://doi.org/10.1093/brain/awh008",
+      "note": "Described modern patients with the syndrome, many with antibodies against basal ganglia and recent streptococcal infection, and proposed a post-streptococcal autoimmune mechanism."
+    },
+    {
+      "year": 2008,
+      "authors": "Sherman McCall, Joel A. Vilensky, Sid Gilman and Jeffery K. Taubenberger",
+      "title": "The relationship between encephalitis lethargica and influenza: a critical analysis",
+      "venue": "Journal of Neurovirology 14 (3): 177–185",
+      "url": "https://doi.org/10.1080/13550280801995445",
+      "note": "Found that epidemiology generally treats the two as coincidental and that the negative tissue studies are less decisive than assumed because of technical limits."
+    },
+    {
+      "year": 2009,
+      "authors": "P. P. Mortimer",
+      "title": "Was encephalitis lethargica a post-influenzal or some other phenomenon? Time to re-examine the problem",
+      "venue": "Epidemiology and Infection 137 (4): 449–455",
+      "url": "https://doi.org/10.1017/s0950268808001891",
+      "note": "Argued that the epidemiology favours a seasonal respiratory or gastrointestinal virus that rarely caused encephalitis, and that a link to the 1918 influenza strain remains hypothetical."
+    },
+    {
+      "year": 2012,
+      "authors": "Robert R. Dourmashkin, Gordon Dunn, Vincent Castano and Sherman A. McCall",
+      "title": "Evidence for an enterovirus as the cause of encephalitis lethargica",
+      "venue": "BMC Infectious Diseases 12: 136",
+      "url": "https://doi.org/10.1186/1471-2334-12-136",
+      "note": "Reported enterovirus-like particles and antigen in archived brain tissue, and argued that an enterovirus was the likely agent."
+    },
+    {
+      "year": 2017,
+      "authors": "Leslie A. Hoffman and Joel A. Vilensky",
+      "title": "Encephalitis lethargica: 100 years after the epidemic",
+      "venue": "Brain 140 (8): 2246–2251",
+      "url": "https://doi.org/10.1093/brain/awx177",
+      "note": "Centenary review of the clinical picture, the competing aetiologies and the question of whether the disease has recurred."
+    },
+    {
+      "year": 2018,
+      "authors": "Paul Foley",
+      "title": "Encephalitis Lethargica: The Mind and Brain Virus",
+      "venue": "New York: Springer",
+      "url": "https://doi.org/10.1007/978-1-4939-0384-9",
+      "note": "Book-length history of the epidemic, with chapters on its origins, neuropathology, psychiatry and causes."
+    },
+    {
+      "year": 2024,
+      "authors": "Jonathan P. Rogers, Tomas Mastellari, Alex J. Berry, Kieron Kumar and others",
+      "title": "Encephalitis lethargica: clinical features and aetiology",
+      "venue": "Brain Communications 6 (5): fcae347",
+      "url": "https://doi.org/10.1093/braincomms/fcae347",
+      "note": "Case-control study of National Hospital for Neurology and Neurosurgery records from 1918 to 1946, which found weak support for infectious or occupational exposures."
+    },
+    {
+      "year": 2026,
+      "authors": "Lena Karlsson and Erling Häggström Gunfridsson",
+      "title": "Encephalitis lethargica in Sweden, 1920–1930: national incidence and the 1921 outbreak in northern Sweden",
+      "venue": "Epidemiology and Infection 154: e114",
+      "url": "https://doi.org/10.1017/S0950268826102003",
+      "note": "Regional incidence and local disease records for Sweden, with influenza and mumps reported before the 1921 outbreak at Vilhelmina, read as consistent with a two-pathogen hypothesis."
+    }
+  ],
+  "archives": [
+    {
+      "repository": "Wellcome Collection, London",
+      "collection": "Matheson Commission reports (1929, 1932, 1939); Medical Officer of Health reports digitized as London's Pulse",
+      "url": "https://wellcomecollection.org/",
+      "digitized": "partial",
+      "note": "Holds the three Matheson Commission reports and the digitized London Medical Officer of Health reports, which record local notifications and hospital provision.",
+      "aliases": [
+        "Wellcome Collection",
+        "Matheson Commission",
+        "London's Pulse"
+      ],
+      "holdings": [
+        {
+          "name": "Epidemic encephalitis: report of a survey by the Matheson Commission",
+          "ref": "First report, 1929",
+          "url": "https://wellcomecollection.org/works/zs6qhajj",
+          "note": "Catalogue record for the first survey; the Internet Archive also has a scan of the 1929 volume.",
+          "match": [
+            "Matheson Commission reports"
+          ]
+        },
+        {
+          "name": "Epidemic encephalitis: second report by the Matheson Commission",
+          "ref": "Second report, 1932",
+          "url": "https://wellcomecollection.org/works/w52ha898",
+          "note": "Catalogue record for the second report."
+        },
+        {
+          "name": "Epidemic encephalitis: third report by the Matheson Commission",
+          "ref": "Third report, 1939",
+          "url": "https://wellcomecollection.org/works/t5jtejcj",
+          "note": "Catalogue record for the final report."
+        },
+        {
+          "name": "London's Pulse: Medical Officer of Health reports 1848-1972",
+          "url": "https://wellcomelibrary.org/moh/",
+          "note": "Full-text reports for London boroughs, searchable for encephalitis lethargica notifications and local hospital arrangements."
+        }
+      ]
+    },
+    {
+      "repository": "The National Archives, Kew, and The London Archives (formerly London Metropolitan Archives)",
+      "collection": "Hospital Records Database entry for Highlands Hospital, Winchmore Hill; Metropolitan Asylums Board and London County Council hospital committee records",
+      "url": "https://www.nationalarchives.gov.uk/hospital-records/hospitals/69/",
+      "digitized": "none",
+      "note": "The Metropolitan Asylums Board opened a 100-bed unit for children with sequelae at the Northern Hospital, later Highlands Hospital, in 1925. The database lists surviving record series and their locations; encephalitis case files have not been confirmed.",
+      "aliases": [
+        "Highlands Hospital",
+        "The National Archives",
+        "The London Archives"
+      ],
+      "holdings": [
+        {
+          "name": "Highlands Hospital entry, Hospital Records Database",
+          "url": "https://www.nationalarchives.gov.uk/hospital-records/hospitals/69/",
+          "note": "Gives the hospital's successive names (Northern Hospital 1903–1948, Highlands Hospital 1948 to about 1974) and the repositories holding its records.",
+          "match": [
+            "Highlands Hospital"
+          ]
+        },
+        {
+          "name": "The London Archives catalogue",
+          "url": "https://search.lma.gov.uk/",
+          "note": "Search for Metropolitan Asylums Board and London County Council Central Public Health Committee records, 1925–1934."
+        }
+      ]
+    },
+    {
+      "repository": "Queen Square Archive, UCL Queen Square Institute of Neurology and National Hospital for Neurology and Neurosurgery, London",
+      "collection": "National Hospital case notes, 1918–1946; films of patients with post-encephalitic parkinsonism by James Purdon Martin",
+      "url": "https://queensquare.org.uk/archives/",
+      "digitized": "partial",
+      "note": "The case notes were the source of the 2024 case-control study by Rogers and colleagues; access to patient records is restricted and arranged through the archive.",
+      "aliases": [
+        "Queen Square Archive",
+        "National Hospital for Neurology and Neurosurgery"
+      ],
+      "holdings": [
+        {
+          "name": "Patients with post-encephalitic Parkinson's disease at Highlands Hospital in the 1960s (film)",
+          "ref": "QSA/19620",
+          "url": "https://queensquare.org.uk/archives/record/QSA/19620",
+          "note": "Silent film made by Dr Purdon Martin at Highlands Hospital."
+        },
+        {
+          "name": "Film on balance and posture in post-encephalitic parkinsonism",
+          "ref": "QSA/19619",
+          "url": "https://queensquare.org.uk/archives/record/QSA/19619",
+          "note": "A companion film by Purdon Martin from the 1960s."
+        }
+      ]
+    },
+    {
+      "repository": "National Center for Health Statistics, Hyattsville, Maryland",
+      "collection": "Vital Statistics of the United States, 1890–1938: annual Mortality Statistics volumes, with deaths by cause and age (lethargic encephalitis was a separate cause)",
+      "url": "https://www.cdc.gov/nchs/products/vsus/vsus_1890_1938.htm",
+      "digitized": "full",
+      "note": "Scanned annual volumes with tables of deaths by cause and age for the US registration area; the registration area expanded during the 1920s, so counts need adjusting.",
+      "aliases": [
+        "US Census Bureau Mortality Statistics",
+        "Mortality Statistics"
+      ]
+    },
+    {
+      "repository": "Project Tycho, University of Pittsburgh",
+      "collection": "Weekly notifiable disease reports for US cities, including encephalitis lethargica for 1924–1932",
+      "url": "https://www.tycho.pitt.edu/",
+      "digitized": "full",
+      "note": "Machine-readable tables transcribed from Public Health Reports; the series for this disease omits the 1919–1923 peak and some large cities.",
+      "aliases": [
+        "Project Tycho",
+        "Public Health Reports"
+      ]
+    },
+    {
+      "repository": "Austrian National Library, Vienna (ANNO)",
+      "collection": "Wiener klinische Wochenschrift, 1917 onward, digitized full text",
+      "url": "https://anno.onb.ac.at/cgi-content/anno-plus?aid=wkw",
+      "digitized": "full",
+      "note": "Contains von Economo's 1917 article and contemporary Viennese discussion of the first cases.",
+      "aliases": [
+        "Wiener klinische Wochenschrift",
+        "ANNO"
+      ]
+    },
+    {
+      "repository": "National Museum of Health and Medicine, Silver Spring, Maryland",
+      "collection": "Pathology specimens and records of the former Armed Forces Institute of Pathology",
+      "url": "https://medicalmuseum.health.mil/",
+      "digitized": "partial",
+      "note": "The AFIP tissue blocks studied by McCall and colleagues in 2001 came from the institute's collections; the present location and condition of those blocks have not been confirmed.",
+      "aliases": [
+        "Armed Forces Institute of Pathology"
+      ]
+    }
+  ],
+  "provenance": {
+    "drafted_by": "Claude Sonnet 5.5",
+    "drafted_on": "2026-12-01",
+    "compiled_by": "Claude Sonnet 5.5",
+    "compiled_on": "2026-12-01",
+    "needs_on": "2026-12-01",
+    "suggested_by": "Claude Opus 5.5",
+    "reviewed_by": null
+  }
+}

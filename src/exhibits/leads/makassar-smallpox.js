@@ -1,6 +1,7 @@
 import { notedPassages } from "../../lib/lead-notes.js";
 import { leadByline } from "../../render.js";
-import { ARCHIPELAGO_LAND_PATH, AUSTRALIA_INSET_LAND_PATH } from "../../lib/makassar-map-paths.js";
+import { atlasFigure, atlasCredits } from "../../lib/atlas-figure.js";
+import indonesia from "../../../assets/shared/maps/indonesia.json" with { type: "json" };
 
 export const makassarSmallpoxTitle = "Was Makassar carrying smallpox in 1788?";
 export const makassarSmallpoxDescription = "Fifteen months after the First Fleet landed at Sydney Cove, smallpox devastated Aboriginal communities around the harbour. One leading theory blames sea-cucumber fishers sailing south from Makassar, in eastern Indonesia. A search of 4.79 million Dutch East India Company pages finds no smallpox in Makassar in 1788—or for six years before it—while turning up a forgotten 1782 outbreak there and a decade of epidemics sweeping the surrounding islands.";
@@ -127,7 +128,7 @@ const extracts = [
   },
 ];
 
-// Coordinates projected from Natural Earth 10m (lon 112E..138E -> x 0..760; lat 3N..14.5S -> y 0..490)
+// Report locations from the original archipelago exhibit, in longitude and latitude.
 const outbreakPlaces = [
   {
     id: "makassar",
@@ -136,11 +137,8 @@ const outbreakPlaces = [
     dateTag: "1782 only · clear 1783–92",
     role: "hub",
     windows: ["all", "sydney", "early"],
-    x: 216.6,
-    y: 227.9,
-    labelX: 202,
-    labelY: 224,
-    anchor: "end",
+    lon: 119.410,
+    lat: -5.139,
     years: "1782 outbreak · Clear 1783–1792",
     toll: "Four-foot grave placard (April 1782); 0 mentions 1783–92",
     status: "Image-verified (inv. 3623, scan 137)",
@@ -153,11 +151,8 @@ const outbreakPlaces = [
     dateTag: "Feb 1789",
     role: "outbreak",
     windows: ["all", "sydney"],
-    x: 122.5,
-    y: 137.2,
-    labelX: 110,
-    labelY: 135,
-    anchor: "end",
+    lon: 116.191,
+    lat: -1.900,
     years: "Feb 1789",
     toll: "Sultan Sleeman fled inland to Gapper",
     status: "Image-verified (inv. 3863, scan 815)",
@@ -170,11 +165,8 @@ const outbreakPlaces = [
     dateTag: "1791–92",
     role: "outbreak",
     windows: ["all"],
-    x: 449.6,
-    y: 61.9,
-    labelX: 463,
-    labelY: 58,
-    anchor: "start",
+    lon: 127.381,
+    lat: 0.789,
     years: "Nov 1791–1792",
     toll: "“Innumerable” dead; first outbreak in 27 years",
     status: "HTR text (inv. 3958, 3966–67, 8158)",
@@ -187,11 +179,8 @@ const outbreakPlaces = [
     dateTag: "1786–87",
     role: "outbreak",
     windows: ["all"],
-    x: 473.0,
-    y: 187.6,
-    labelX: 460,
-    labelY: 205,
-    anchor: "end",
+    lon: 128.182,
+    lat: -3.700,
     years: "Dec 1786–1787",
     toll: "3,573 dead; first outbreak since early 1700s",
     status: "Image-verified (inv. 3755, scan 100); year tally HTR (inv. 7942)",
@@ -204,11 +193,8 @@ const outbreakPlaces = [
     dateTag: "1784",
     role: "outbreak",
     windows: ["all"],
-    x: 523.2,
-    y: 210.8,
-    labelX: 536,
-    labelY: 209,
-    anchor: "start",
+    lon: 129.899,
+    lat: -4.529,
     years: "May 1784",
     toll: "“Again carrying off many people”",
     status: "HTR text (inv. 8262, scan 145)",
@@ -221,11 +207,8 @@ const outbreakPlaces = [
     dateTag: "1792",
     role: "outbreak",
     windows: ["all"],
-    x: 326.2,
-    y: 320.3,
-    labelX: 326,
-    labelY: 296,
-    anchor: "middle",
+    lon: 123.159,
+    lat: -8.439,
     years: "May–Jul 1792",
     toll: "~1,500 dead at Lamakera",
     status: "HTR text (inv. 8258, scans 769–780)",
@@ -238,11 +221,8 @@ const outbreakPlaces = [
     dateTag: "1786–87",
     role: "outbreak",
     windows: ["all"],
-    x: 338.5,
-    y: 368.8,
-    labelX: 324,
-    labelY: 373,
-    anchor: "end",
+    lon: 123.580,
+    lat: -10.171,
     years: "Feb 1786–Sep 1787",
     toll: ">1,000 dead near Kupang (1786); jumped to Rote & Savu (1787)",
     status: "Image-verified (inv. 3732, scan 552; inv. 3810, scan 432)",
@@ -255,11 +235,8 @@ const outbreakPlaces = [
     dateTag: "Spring 1789",
     role: "outbreak",
     windows: ["all", "sydney"],
-    x: 377.1,
-    y: 340.2,
-    labelX: 391,
-    labelY: 338,
-    anchor: "start",
+    lon: 124.901,
+    lat: -9.150,
     years: "Spring 1789",
     toll: "Inland resurgence; halted beeswax trade",
     status: "Image-verified (inv. 8307, scan 54)",
@@ -272,11 +249,8 @@ const outbreakPlaces = [
     dateTag: "Dec–Apr fishery",
     role: "destination",
     windows: ["all", "sydney", "early"],
-    x: 666.5,
-    y: 418.6,
-    labelX: 748,
-    labelY: 391,
-    anchor: "end",
+    lon: 134.801,
+    lat: -11.950,
     years: "Monsoon season, Dec–Apr",
     toll: "Seasonal sea-cucumber fishery · ~3,000 km from Sydney",
     status: "Named in VOC 3936 (1790) & 3858 (1789)",
@@ -291,18 +265,10 @@ const windowDescriptions = {
 };
 
 function archipelagoMap() {
-  const buttons = outbreakPlaces
-    .map(
-      (p, i) => `
-      <g class="map-node map-node-${p.role}${i === 0 ? " is-selected" : ""}" data-place="${p.id}" data-windows="${p.windows.join(" ")}" tabindex="0" role="button" aria-pressed="${i === 0 ? "true" : "false"}" aria-label="${p.name}: ${p.years}">
-        <circle class="node-halo" cx="${p.x}" cy="${p.y}" r="${p.role === "hub" ? 13 : 10}"/>
-        <circle class="node-dot" cx="${p.x}" cy="${p.y}" r="${p.role === "hub" ? 6.5 : 5.2}"/>
-        <text class="node-label" x="${p.labelX}" y="${p.labelY}" text-anchor="${p.anchor}">${p.short}</text>
-        <text class="node-date" x="${p.labelX}" y="${p.labelY + 12}" text-anchor="${p.anchor}">${p.dateTag}</text>
-      </g>`
-    )
-    .join("");
-
+  const places = outbreakPlaces.map(p=>({
+    id:p.id, name:p.name, mapName:p.short, lon:p.lon, lat:p.lat, windows:p.windows, info:p.dateTag,
+    symbol: p.role==="hub" ? "primary" : p.role==="destination" ? "anchor" : "related",
+  }));
   const fallbackCards = outbreakPlaces
     .map(
       (p, i) => `
@@ -315,87 +281,22 @@ function archipelagoMap() {
     )
     .join("");
 
-  return `<section class="sp-map-box" id="archipelago-map" aria-labelledby="map-title">
-    <div class="sp-map-head">
-      <div>
-        <p class="sp-eyebrow">Eastern Indonesia &amp; northern Australia · 1782–1792</p>
-        <h3 id="map-title">Where smallpox struck—and when</h3>
-      </div>
-      <div class="sp-map-legend" aria-label="Map legend">
-        <span><i class="swatch swatch-hub"></i>Makassar (1782 only; clear 1783–92)</span>
-        <span><i class="swatch swatch-outbreak"></i>VOC outbreak report</span>
-        <span><i class="swatch swatch-route"></i>Monsoon trepang run</span>
-      </div>
-    </div>
-    <div class="sp-map-filters" role="group" aria-label="Filter outbreaks by time window">
+  const controls=`<div class="atlas-filters" role="group" aria-label="Filter outbreaks by time window">
       <button type="button" class="map-filter-btn is-active" data-window="all" aria-pressed="true">All reports (1782–92)</button>
       <button type="button" class="map-filter-btn" data-window="sydney" aria-pressed="false">1788–89 Sydney window</button>
       <button type="button" class="map-filter-btn" data-window="early" aria-pressed="false">1782 Makassar outbreak</button>
     </div>
-    <p class="sp-map-intro" id="map-window-caption">${windowDescriptions.all}</p>
-    <div class="sp-map-grid">
-      <div class="sp-svg-wrap">
-        <svg viewBox="0 0 760 490" class="sp-svg" role="img" aria-labelledby="svg-archipelago-title">
-          <title id="svg-archipelago-title">Map of eastern Indonesia and northern Australia showing dated VOC smallpox reports from 1782 to 1792, the Macassan sea route to Marege, and an inset showing the ~3,000 km overland distance to Sydney Cove</title>
-          <defs>
-            <clipPath id="inset-clip"><rect x="14" y="364" width="154" height="112"/></clipPath>
-          </defs>
-          <rect class="sea-bg" x="0" y="0" width="760" height="490" rx="3"/>
-          <!-- Latitude grid lines -->
-          <g class="geo-grid">
-            <line x1="0" y1="84" x2="760" y2="84"/>
-            <line x1="0" y1="224" x2="760" y2="224"/>
-            <line x1="0" y1="364" x2="760" y2="364"/>
-          </g>
-          <!-- Real coastlines (Natural Earth 10m simplified) -->
-          <g class="landmasses">
-            <path d="${ARCHIPELAGO_LAND_PATH}"/>
-          </g>
-          <!-- Latitude labels rendered above land on right margin -->
-          <g class="geo-grid-labels">
-            <text x="750" y="79" text-anchor="end">0° Equator</text>
-            <text x="750" y="219" text-anchor="end">5° S</text>
-            <text x="750" y="359" text-anchor="end">10° S</text>
-          </g>
-          <!-- Geographic region & sea labels -->
-          <g class="geo-labels">
-            <text x="54" y="66">BORNEO</text>
-            <text x="276" y="138">SULAWESI</text>
-            <text x="694" y="176" text-anchor="middle">NEW GUINEA</text>
-            <text x="612" y="468" text-anchor="middle">NORTHERN AUSTRALIA</text>
-            <text class="sea-label" x="408" y="252">Banda Sea</text>
-            <text class="sea-label" x="466" y="412">Timor &amp; Arafura Seas</text>
-          </g>
-          <!-- Macassan monsoon sailing route across open Banda & Arafura Seas -->
-          <path class="trepang-route" d="M 218,233 C 232,272 280,274 420,286 C 530,296 600,355 661,414"/>
-          <text class="route-note" x="458" y="280" text-anchor="middle" transform="rotate(6 458 280)">Nov–Jan northwest monsoon run</text>
-          <!-- Interactive place nodes -->
-          ${buttons}
-          <!-- Continent-scale locator inset (bottom-left open Indian Ocean) -->
-          <g class="map-inset" aria-label="Continental scale inset showing the ~3,000 km overland distance from Arnhem Land to Sydney Cove">
-            <rect class="inset-frame" x="12" y="346" width="158" height="132" rx="2"/>
-            <text class="inset-title" x="19" y="359">SCALE TO SYDNEY COVE</text>
-            <line class="inset-rule" x1="12" y1="364" x2="170" y2="364"/>
-            <g clip-path="url(#inset-clip)">
-              <path class="inset-land" d="${AUSTRALIA_INSET_LAND_PATH}"/>
-              <rect class="inset-bbox" x="38.9" y="368.3" width="67.7" height="40.7"/>
-              <path class="inset-sea-leg" d="M 58.2,387.2 Q 79,391 98.3,403.0"/>
-              <path class="inset-land-leg" d="M 98.3,403.0 Q 124,424 141.1,453.9"/>
-              <circle class="inset-dot-hub" cx="58.2" cy="387.2" r="2.7"/>
-              <circle class="inset-dot-dest" cx="98.3" cy="403.0" r="2.5"/>
-              <circle class="inset-dot-sydney" cx="141.1" cy="453.9" r="3"/>
-              <text class="inset-label" x="136" y="468" text-anchor="end">Sydney</text>
-              <text class="inset-dist" x="103" y="437" text-anchor="end">~3,000 km</text>
-              <text class="inset-dist" x="103" y="446" text-anchor="end">overland</text>
-            </g>
-          </g>
-        </svg>
-      </div>
-      <div class="sp-map-sidebar" id="map-readout" aria-live="polite">
-        ${fallbackCards}
-        <p class="map-sidebar-hint">Select any circle on the map to inspect its source record.</p>
-      </div>
-    </div>
+    <p class="sp-map-intro" id="map-window-caption">${windowDescriptions.all}</p>`;
+  return `<section class="sp-map-box" id="archipelago-map" aria-labelledby="map-title">
+    ${atlasFigure({
+      title:"Where smallpox struck—and when",titleId:"map-title",period:"Eastern Indonesia · 1782–1792",
+      region:indonesia,places,controls,inspectLabel:"Find a source location",
+      description:"Eastern Indonesia and northern Australia. Select a location to read its archival record.",
+      legend:[["primary","Makassar"],["related","VOC report"],["anchor","Marege fishery"],["route","Monsoon sailing route"]],
+      credits:atlasCredits + " The dashed sea route represents the seasonal trepang voyage. The Australia view shows the roughly 3,000 km overland distance from Arnhem Land to Sydney Cove.",
+    })}
+    <div class="sp-map-sidebar" id="map-readout" aria-live="polite">${fallbackCards}</div>
+    <script type="application/json" id="sp-map-data">${JSON.stringify({places,captions:windowDescriptions}).replace(/</g,"\\u003c")}</script>
   </section>`;
 }
 
@@ -524,9 +425,9 @@ export function makassarSmallpoxHTML() {
       id: "sydney-1789",
       body: (ref) => `<h2>What happened in Sydney in 1789, and why historians still argue about it</h2>
         <p>In January 1788, eleven British ships (the First Fleet) anchored at Sydney Cove to build a penal colony on the land of the Gadigal and neighbouring Aboriginal peoples. Fifteen months later, in April 1789, smallpox broke out around the harbour. Within weeks, British officers were finding dead and dying people in rock shelters along the coves. Governor Arthur Phillip estimated that half the Aboriginal population around Port Jackson died. No British convict or marine caught it, except a single Native American sailor aboard HMS <i>Supply</i>.${ref}</p>
-        <p>Two main explanations compete for how the virus arrived. One points to the British settlement itself: First Fleet surgeons carried dried smallpox scabs sealed in glass bottles for inoculation, and historians such as Christopher Warren argue that this “variolous matter” was released around Sydney Cove, accidentally or deliberately. The other explanation, developed most fully by Judy Campbell in 2002, looks 3,000 kilometres north. Every year during the northwest monsoon, fishing fleets sailed from Makassar (on the Indonesian island of Sulawesi) down to Arnhem Land in northern Australia to harvest and dry sea cucumbers, called <i>trepang</i>, for the Chinese market. In Campbell’s version, an infected crew brought smallpox to northern Australia, and the virus then travelled along Aboriginal trade routes across the continent to hit Sydney in April 1789.</p>
+        <p>Two main explanations compete for how the virus arrived. One points to the British settlement itself: First Fleet surgeons carried dried smallpox scabs sealed in glass bottles for inoculation, and historians such as <a href="${warren}">Christopher Warren</a> argue that this “variolous matter” was released around Sydney Cove, accidentally or deliberately. The other explanation, developed most fully by <a href="${campbell}">Judy Campbell in 2002</a>, looks 3,000 kilometres north. Every year during the northwest monsoon, fishing fleets sailed from Makassar (on the Indonesian island of Sulawesi) down to Arnhem Land in northern Australia to harvest and dry sea cucumbers, called <i>trepang</i>, for the Chinese market. In Campbell’s version, an infected crew brought smallpox to northern Australia, and the virus then travelled along Aboriginal trade routes across the continent to hit Sydney in April 1789.</p>
         <p>Much turns on which version is right. If the First Fleet brought the epidemic, British colonization began with a biological catastrophe of its own making; if Macassan fishers brought it, an older Asian maritime network reshaped Australian history independently of the British landing. Yet for decades both sides argued without checking the Dutch East India Company’s own papers from Makassar.</p>`,
-      note: `Eyewitness British accounts include Watkin Tench, <i>A Complete Account of the Settlement at Port Jackson</i> (1793), ch. 4, and Governor Arthur Phillip’s dispatches to Lord Sydney. For the two rival theories, see Judy Campbell, <a href="${campbell}"><i>Invisible Invaders: Smallpox and Other Diseases in Aboriginal Australia, 1780–1880</i></a> (2002), and Christopher Warren, “Smallpox at Sydney Cove – who, when, why?”, <a href="${warren}"><i>Journal of Australian Studies</i> 38 (2014)</a>. In 2026, M. C. Nitschke et al. (<a href="${nitschke}"><i>Nature Human Behaviour</i> 10</a>) modelled continental transmission and found a northern route unlikely to reach Sydney, without using Indonesian archives.`,
+      note: `Eyewitness British accounts include Watkin Tench, <i><a href="https://www.gutenberg.org/ebooks/3534">A Complete Account of the Settlement at Port Jackson</a></i> (1793), ch. 4, and Governor Arthur Phillip’s dispatches to Lord Sydney. For the two rival theories, see Judy Campbell, <a href="${campbell}"><i>Invisible Invaders: Smallpox and Other Diseases in Aboriginal Australia, 1780–1880</i></a> (2002), and Christopher Warren, “Smallpox at Sydney Cove – who, when, why?”, <a href="${warren}"><i>Journal of Australian Studies</i> 38 (2014)</a>. In 2026, M. C. Nitschke et al. (<a href="${nitschke}"><i>Nature Human Behaviour</i> 10</a>) modelled continental transmission and found a northern route unlikely to reach Sydney, without using Indonesian archives.`,
     },
     {
       id: "sydney-view",
@@ -654,53 +555,5 @@ export function makassarSmallpoxHTML() {
       <a href="/p/sydney-smallpox">How did smallpox reach Aboriginal communities around Sydney in 1789? →</a>
     </footer>
   </article>
-  <script type="module">
-    const mapBox = document.querySelector("#archipelago-map");
-    if (mapBox) {
-      const nodes = [...mapBox.querySelectorAll(".map-node")];
-      const cards = [...mapBox.querySelectorAll(".map-detail-card")];
-      const filterBtns = [...mapBox.querySelectorAll(".map-filter-btn")];
-      const caption = mapBox.querySelector("#map-window-caption");
-      const captions = ${JSON.stringify(windowDescriptions)};
-
-      const select = (id) => {
-        for (const n of nodes) {
-          const on = n.dataset.place === id;
-          n.classList.toggle("is-selected", on);
-          n.setAttribute("aria-pressed", String(on));
-        }
-        for (const c of cards) c.hidden = c.dataset.detail !== id;
-      };
-
-      const setWindow = (win) => {
-        for (const b of filterBtns) {
-          const on = b.dataset.window === win;
-          b.classList.toggle("is-active", on);
-          b.setAttribute("aria-pressed", String(on));
-        }
-        if (caption && captions[win]) caption.textContent = captions[win];
-        for (const n of nodes) {
-          const wins = (n.dataset.windows || "").split(" ");
-          n.classList.toggle("is-dimmed", !wins.includes(win));
-        }
-        const active = nodes.find((n) => n.classList.contains("is-selected"));
-        if (active && active.classList.contains("is-dimmed")) {
-          select("makassar");
-        }
-      };
-
-      for (const n of nodes) {
-        n.addEventListener("click", () => select(n.dataset.place));
-        n.addEventListener("keydown", (e) => {
-          if (e.key === "Enter" || e.key === " ") {
-            e.preventDefault();
-            select(n.dataset.place);
-          }
-        });
-      }
-      for (const b of filterBtns) {
-        b.addEventListener("click", () => setWindow(b.dataset.window));
-      }
-    }
-  </script>`;
+`;
 }

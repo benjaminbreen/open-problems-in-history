@@ -22,7 +22,7 @@ const passages = [
   {
     id: "natchez",
     body: ref => `<h2>A letter about his pay</h2>
-      <p>Upriver from New Orleans, in what is now southwestern Mississippi, lay the Spanish-ruled town of Natchez. A letter written there on March 20, 1792, brought Wilkinson news of his Spanish pension. A thousand dollars would be due at the end of the year.${ref}</p>
+      <p>Upriver from New Orleans, in what is now southwestern Mississippi, lay the Spanish-ruled town of Natchez. <a href="${archive}/apply-wordbank#L235-L292">A letter written there on March 20, 1792</a>, brought Wilkinson news of his Spanish pension. A thousand dollars would be due at the end of the year.${ref}</p>
       <p>An intercepted letter could have exposed Wilkinson. Where a stranger would have seen only numbers, his copy of the dictionary supplied the word <i>pension</i>. Here is how researchers transcribed that part of the letter.</p>
       <div class="address-specimen"><code>269.[26]-</code><p>Open the dictionary to <b>page 269</b>. The single stroke means the <b>left column</b>. Count down to the <b>26th entry</b> to find <i>pension</i>.</p></div>
       <p>Both people needed copies with the same words in the same places. For names and many common words they also kept a separate numbered list. That is why some words in the manuscript appear as a single number and others take a pair.</p>`,
@@ -93,7 +93,7 @@ export function wilkinsonBHTML() {
     <header class="wilkinson-mast">
       <div><p class="river-label">The Mississippi River · 1792</p>
         <h1>Which dictionary did <em>Agent 13</em> use?</h1>
-        <p class="wilkinson-deck">In 1792, James Wilkinson was a U.S. Army officer and a paid spy for Spain. AI agents used a coded letter about his pay to test an old suspicion about the dictionary he and his Spanish contacts used to hide words in their mail.</p>
+        <p class="wilkinson-deck">In 1792, <a href="https://www.nps.gov/sara/learn/historyculture/james-wilkinson.htm">James Wilkinson</a> was a U.S. Army officer and a paid spy for Spain. AI agents used a coded letter about his pay to test an old suspicion about the dictionary he and his Spanish contacts used to hide words in their mail.</p>
       </div>
       <figure class="wilkinson-portrait"><a href="${portrait}"><img src="${original}/wilkinson-sharples.webp" width="420" height="564" alt="James Wilkinson in a blue officer’s coat, in a pastel portrait by James Sharples."></a><figcaption>James Wilkinson<br><a href="${portrait}">Portrait at Yale</a></figcaption></figure>
     </header>

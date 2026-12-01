@@ -476,3 +476,27 @@ if (document.readyState === "loading") {
 } else {
   initExhibits();
 }
+
+import { createAtlas } from "/shared/maps/atlas.js";
+import { stages, cataloguePlace } from "./lambesc.js";
+
+const lambesc = document.querySelector("#lambesc-map");
+if (lambesc) {
+  const figure = lambesc.querySelector("[data-atlas]");
+  const detail = JSON.parse(figure.dataset.region).detail;
+  const map = createAtlas(figure, [cataloguePlace]);
+  const buttons = [...lambesc.querySelectorAll("[data-stage]")];
+  const notes = [...lambesc.querySelectorAll("[data-stage-note]")];
+  function showStage(index) {
+    const stage = stages[index];
+    buttons.forEach((button, i) => button.setAttribute("aria-pressed", String(i === index)));
+    notes.forEach((note, i) => { note.hidden = i !== index; });
+    map.setScene({
+      extent: stage.extent, areas: stage.areas, sheet: index >= 2 ? detail : undefined,
+      visiblePlaces: stage.areas ? [] : [cataloguePlace.id],
+      primary: stage.areas ? undefined : cataloguePlace.id,
+    });
+  }
+  buttons.forEach((button, i) => button.addEventListener("click", () => showStage(i)));
+  showStage(0);
+}

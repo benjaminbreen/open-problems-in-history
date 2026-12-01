@@ -1,0 +1,236 @@
+{
+  "id": "street-behaviour-film",
+  "title": "How has behaviour in city streets changed since cameras first filmed it?",
+  "short": "Street films from the 1890s onward show ordinary pedestrians. Computer vision can measure walking speed, lingering and group size, but camera placement and variable film speeds complicate comparison.",
+  "region": "Global",
+  "field": "Demography",
+  "start": 1895,
+  "end": 2025,
+  "related": [
+    "silent-film-fragments",
+    "newsreel-identities"
+  ],
+  "leads": [],
+  "flags": [
+    "digitization"
+  ],
+  "needs": [
+    {
+      "who": "statisticians",
+      "ask": "Design comparisons that hold city, camera position and scene type fixed across eras, and give uncertainty for city-level changes based on small numbers of films."
+    },
+    {
+      "who": "archivists",
+      "ask": "Identify street films with known place, date, camera position and original frame rate, and locate the original negatives or prints behind digitized copies."
+    },
+    {
+      "who": "conservation-scientists",
+      "ask": "Estimate original camera and projection speeds from perforation, edge marks and film stock, so that walking speeds in silent films can be corrected."
+    }
+  ],
+  "matters": "Claims that city life has become faster, more solitary or more mobile are usually based on surveys or on a few decades of observation. Film is the only direct record of behaviour on streets before the 1970s. A measured long-run record would test arguments from Wirth and Simmel onward about urban anonymity and pace, and would show whether the decline in lingering found for 1980 to 2010 belongs to a longer trend or to a recent change.",
+  "stuck": "Filmmakers chose where to point the camera and which streets to film, and early operators often staged scenes or attracted crowds that looked back at the lens. Silent films were cranked by hand and projected at varying speeds, so a measured walking speed depends on an unknown frame rate. Few archives hold early street footage in a form that records exact place, date and speed, and later footage was shot with different cameras for different purposes.",
+  "solved": "A published comparison of pedestrian behaviour (walking speed, lingering, group size, solo and group movement) across at least three periods before 2000 and one after, matched by city and scene type, with a stated correction for frame rate and a sensitivity test for camera placement and scene selection.",
+  "approach": [
+    "Build on the one published matched comparison: Salazar-Miranda and co-authors (2025) measured Whyte's footage from 1979–80 against new recordings at the same four sites in New York, Boston and Philadelphia, and found faster walking and about half as much lingering. Earlier work by Hampton and colleagues (2010, 2015) on Whyte's sites supplies the human-coded baseline.",
+    "Assemble film from earlier periods whose place and date are documented, such as the Lumière actualités, the Mitchell and Kenyon films, Library of Congress paper prints and newsreel and amateur footage. Record city, camera position, scene type and, where known, camera speed for each film before measuring anything.",
+    "Apply person detection and tracking at fixed time intervals and have historians check a sample of the labels by hand. Treat each film, not each detected person, as the unit, because one crowded film can otherwise dominate a city. Report results for matched cities and scene types, and show where films are too few to support a comparison.",
+    "Handle frame rate explicitly. For silent films use a range of plausible speeds from the historical literature, and report walking speed as a range or as a relative measure. Lingering and group size depend less on speed and can serve as a check.",
+    "Same-site reshoots would be the strongest test, since they hold place and camera position fixed. Beyond that, independent annotation of historical scenes, and analysis restricted to unscripted footage, would show how far the results reflect behaviour and how far they reflect filming practice."
+  ],
+  "existing": [
+    {
+      "year": 1938,
+      "authors": "Louis Wirth",
+      "title": "Urbanism as a Way of Life",
+      "venue": "American Journal of Sociology 44 (1): 1–24",
+      "url": "https://doi.org/10.1086/217913",
+      "note": "Classic account of how city size, density and heterogeneity shape social relations, including the claim that urban contacts are brief and impersonal."
+    },
+    {
+      "year": 1961,
+      "authors": "Jane Jacobs",
+      "title": "The Death and Life of Great American Cities",
+      "venue": "New York: Random House",
+      "note": "Argues that watched, busy sidewalks are the basis of urban safety and sociability, an influence on later observational work."
+    },
+    {
+      "year": 1971,
+      "authors": "Jan Gehl",
+      "title": "Life Between Buildings",
+      "venue": "Copenhagen: Arkitektens Forlag (Danish original Livet mellem husene)",
+      "note": "Studies of how people use public space in Danish cities, based on systematic observation of walking, standing and sitting."
+    },
+    {
+      "year": 1976,
+      "authors": "Marc H. Bornstein and Helen G. Bornstein",
+      "title": "The pace of life",
+      "venue": "Nature 259 (5544): 557–559",
+      "url": "https://doi.org/10.1038/259557a0",
+      "note": "Measured pedestrian walking speed in cities and towns of different sizes and found faster walking in larger places."
+    },
+    {
+      "year": 1980,
+      "authors": "William H. Whyte",
+      "title": "The Social Life of Small Urban Spaces",
+      "venue": "Washington, DC: Conservation Foundation",
+      "note": "Report from the Street Life Project that used time-lapse film to study how people use plazas and sidewalks in New York, and the origin of the footage reanalysed in 2025."
+    },
+    {
+      "year": 1990,
+      "authors": "Kevin Brownlow",
+      "title": "Silent Films: What Was the Right Speed?",
+      "venue": "In Thomas Elsaesser and Adam Barker (eds.), Early Cinema: Space, Frame, Narrative. London: British Film Institute: 282–290",
+      "url": "https://doi.org/10.5040/9781838710170.0027",
+      "note": "Discusses the variable camera and projection speeds of silent film, which limits any speed measured from early footage."
+    },
+    {
+      "year": 1999,
+      "authors": "Robert V. Levine and Ara Norenzayan",
+      "title": "The Pace of Life in 31 Countries",
+      "venue": "Journal of Cross-Cultural Psychology 30 (2): 178–205",
+      "url": "https://doi.org/10.1177/0022022199030002003",
+      "note": "Compared walking speed, work speed and clock accuracy across 31 countries and related them to economic and cultural measures."
+    },
+    {
+      "year": 2004,
+      "authors": "Vanessa Toulmin, Simon Popple and Patrick Russell (eds.)",
+      "title": "The Lost World of Mitchell and Kenyon: Edwardian Britain on Film",
+      "venue": "London: British Film Institute",
+      "note": "Essays on the Mitchell and Kenyon films of about 1900–1913, many of which show crowds and street scenes in northern English towns."
+    },
+    {
+      "year": 2006,
+      "authors": "Vanessa Toulmin",
+      "title": "Electric Edwardians: The Story of the Mitchell and Kenyon Collection",
+      "venue": "London: British Film Institute",
+      "url": "https://doi.org/10.5040/9781838710033",
+      "note": "History of the company and its local-interest films, with discussion of how they were made and shown."
+    },
+    {
+      "year": 2010,
+      "authors": "Keith N. Hampton, Oren Livio and Lauren Sessions Goulet",
+      "title": "The Social Life of Wireless Urban Spaces: Internet Use, Social Networks, and the Public Realm",
+      "venue": "Journal of Communication 60 (4): 701–722",
+      "url": "https://doi.org/10.1111/j.1460-2466.2010.01510.x",
+      "note": "Observed behaviour in public spaces with wireless internet, using the method of Whyte's Street Life Project."
+    },
+    {
+      "year": 2015,
+      "authors": "Keith N. Hampton, Lauren Sessions Goulet and Garrett Albanesius",
+      "title": "Change in the social life of urban public spaces: The rise of mobile phones and women, and the decline of aloneness over 30 years",
+      "venue": "Urban Studies 52 (8): 1489–1504",
+      "url": "https://doi.org/10.1177/0042098014534905",
+      "note": "Compared coded footage from Whyte's sites in 1979–80 with 2008–10 and reported more women and mobile phone use and fewer people alone."
+    },
+    {
+      "year": 2019,
+      "authors": "Taylor Arnold and Lauren Tilton",
+      "title": "Distant viewing: analyzing large visual corpora",
+      "venue": "Digital Scholarship in the Humanities 34 (Supplement 1): i3–i16",
+      "url": "https://doi.org/10.1093/llc/fqz013",
+      "note": "Proposes methods for analysing moving and still images at scale by extracting and interpreting features such as people and objects."
+    },
+    {
+      "year": 2023,
+      "authors": "Taylor Arnold and Lauren Tilton",
+      "title": "Distant Viewing: Computational Exploration of Digital Images",
+      "venue": "Cambridge, MA: MIT Press",
+      "url": "https://doi.org/10.7551/mitpress/14046.001.0001",
+      "note": "Book-length treatment of computer-vision methods for the humanities, with attention to interpretive choices in annotating images."
+    },
+    {
+      "year": 2025,
+      "authors": "Arianna Salazar-Miranda, Zhuangyuan Fan, Michael Baick, Keith N. Hampton, Fabio Duarte, Becky P. Y. Loo, Edward Glaeser and Carlo Ratti",
+      "title": "Exploring the social life of urban spaces through AI",
+      "venue": "Proceedings of the National Academy of Sciences 122 (30): e2424662122",
+      "url": "https://doi.org/10.1073/pnas.2424662122",
+      "note": "Applied computer vision to Whyte's footage from 1979–80 and new footage from 2008–10 at four sites, finding about 15 percent faster walking and halved lingering, with the share of solo walkers stable near two thirds."
+    }
+  ],
+  "archives": [
+    {
+      "repository": "BFI National Archive, London",
+      "collection": "Mitchell and Kenyon collection: about 800 non-fiction negatives, c. 1900–1913, filmed in northern England and elsewhere",
+      "url": "https://www.bfi.org.uk/archive-collections/archive-content-sales/collection-highlights",
+      "digitized": "partial",
+      "note": "Restored street scenes, factory gate films and local events, many available free on BFI Player; the BFI also holds the original nitrate negatives.",
+      "aliases": [
+        "BFI Mitchell and Kenyon collection",
+        "Mitchell and Kenyon",
+        "BFI National Archive"
+      ]
+    },
+    {
+      "repository": "Institut Lumière, Lyon",
+      "collection": "Catalogue Lumière: the Lumière brothers' films, including street views (vues) filmed in Lyon, Paris and other cities from 1895",
+      "url": "https://catalogue-lumiere.com/",
+      "digitized": "full",
+      "note": "Online catalogue of the Lumière films with dates and places, a basis for placing early scenes.",
+      "aliases": [
+        "Institut Lumière",
+        "Lumière catalogue",
+        "Lumière actualités"
+      ]
+    },
+    {
+      "repository": "Library of Congress, Washington, DC",
+      "collection": "Paper Print Collection (copyright deposits on paper roll, 1894–1912) and Early Motion Pictures collections",
+      "url": "https://www.loc.gov/",
+      "digitized": "partial",
+      "note": "Early American street and actuality films preserved as paper prints; the collection pages refuse automated requests, so search by hand.",
+      "aliases": [
+        "Library of Congress paper prints",
+        "Library of Congress"
+      ]
+    },
+    {
+      "repository": "Prelinger Archives, Internet Archive, San Francisco",
+      "collection": "Prelinger Archives: ephemeral, industrial and amateur films, 1900s–1980s; also digitized copies of early street films",
+      "url": "https://archive.org/details/prelinger",
+      "digitized": "full",
+      "note": "Free downloads of many mid-century street and amateur films, with uneven metadata on place and date.",
+      "aliases": [
+        "Prelinger Archives"
+      ],
+      "holdings": [
+        {
+          "name": "A Trip Down Market Street (Miles Brothers, 1906)",
+          "ref": "TripDownMarketStreetrBeforeTheFire",
+          "url": "https://archive.org/details/TripDownMarketStreetrBeforeTheFire",
+          "note": "Digitized copy of a camera ride along Market Street, San Francisco, with pedestrians and vehicles at several speeds."
+        }
+      ]
+    },
+    {
+      "repository": "EYE Filmmuseum, Amsterdam",
+      "collection": "Dutch and international newsreels, amateur films and early street views",
+      "url": "https://www.eyefilm.nl/en/collection",
+      "digitized": "partial",
+      "note": "Holds early Dutch city films and newsreels, useful for non-British and non-American comparisons.",
+      "aliases": [
+        "EYE Filmmuseum"
+      ]
+    },
+    {
+      "repository": "Project for Public Spaces, New York",
+      "collection": "William H. Whyte, Street Life Project film and video of New York plazas and sidewalks, 1970s–80s, and the film The Social Life of Small Urban Spaces (1980)",
+      "url": "https://www.pps.org/",
+      "digitized": "partial",
+      "note": "Main custodian of Whyte's film work, produced with the Municipal Art Society; a restoration was reported in 2025, and access to raw footage should be arranged with PPS.",
+      "aliases": [
+        "Project for Public Spaces",
+        "Whyte's Street Life Project"
+      ]
+    }
+  ],
+  "provenance": {
+    "drafted_by": "Claude Sonnet 5.5",
+    "drafted_on": "2026-12-01",
+    "compiled_by": "Claude Sonnet 5.5",
+    "compiled_on": "2026-12-01",
+    "needs_on": "2026-12-01",
+    "suggested_by": "Claude Opus 5.5",
+    "reviewed_by": null
+  }
+}

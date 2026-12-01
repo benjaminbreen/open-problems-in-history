@@ -1,0 +1,254 @@
+{
+  "id": "music-transcriptions",
+  "title": "How faithfully did travellers' transcriptions record music before the phonograph?",
+  "short": "Before 1890 travellers and missionaries printed melodies from China, Brazil, Africa and the Pacific in staff notation. Which record what was sung, and which were rewritten or copied?",
+  "region": "Global",
+  "field": "Material & visual",
+  "start": 1585,
+  "end": 1891,
+  "related": [
+    "wax-cylinder-voices",
+    "gregorian-chant"
+  ],
+  "leads": [
+    "prephonograph-music"
+  ],
+  "flags": [
+    "digitization"
+  ],
+  "needs": [
+    {
+      "who": "musicologists",
+      "ask": "Compare printed transcriptions of the same tune with early cylinder recordings, and say which features (pitch, rhythm, ornament, text setting) the European staff could and could not record."
+    },
+    {
+      "who": "archivists",
+      "ask": "Locate manuscript sources behind printed melodies, such as Amiot's drafts at the Bibliothèque nationale de France, and unfolded copies of plates that were digitized folded or omitted."
+    },
+    {
+      "who": "philologists",
+      "ask": "Read the texts and romanizations under each melody in Tupi, Chinese, Arabic, Tongan and other languages, and judge whether the transcriber understood the words he set."
+    }
+  ],
+  "matters": "These notations are the only record of how most non-European music sounded to listeners before 1890, and the early cylinder collections and later ethnomusicology were built partly in reaction to them. Whether they can be trusted bears on histories of exoticism in European composition, on claims about the age of particular songs, and on descendant communities looking for the earliest written trace of a repertoire. The same melodies were also reprinted across books, so the number of independent witnesses is smaller than the number of printed pages.",
+  "stuck": "A transcription cannot be tested against what was actually performed. Where a cylinder exists for the same song, it usually dates from decades or centuries later, and the song may have changed. Transcribers worked by ear or with a helper, adapted the tune to European scales and bar lines, and often did not say so. Printed melodies were also copied from book to book, sometimes with errors or mixed with other sources, and no catalogue covers the many notations scattered through travel narratives, periodicals and appendices.",
+  "solved": "A catalogue of notated non-European melodies before 1891 that distinguishes independent field transcriptions from copies, with each independent item compared with a later recording or independent notation of the same piece, and with the kinds of distortion found stated as measured differences.",
+  "approach": [
+    "Start from the existing anthologies and studies: Harrison (1973) for notations to about 1800, Bloechl (2008) and Tomlinson (2007) on Indigenous American song, Zon (2007) on British representations of non-Western music and Liebersohn (2019) on the transition to recording. Use them as controls so that new finds are checked against what is already catalogued.",
+    "Search digitized travel books for staff notation by page image rather than by OCR, since engraved or woodcut staves often vanish from text exports. Verify every candidate against the scan, record the edition and plate, and check alternative scans for folded or omitted plates.",
+    "Trace copying by transcribing each melody into a symbolic form and comparing interval sequences. The same method can separate independent transcriptions from reprints, as in the Léry chants that reappear in Rousseau's 1768 dictionary, and can test for adaptation in later printings.",
+    "Pair melodies with later recordings where the same song can be identified. Barrow's 1804 \"Moo-lee-chwa\" and later versions of \"Mo Li Hua\" are one case, and the Berlin and Library of Congress cylinder collections hold others. Measure differences in pitch inventory, rhythm and ornament instead of judging by ear.",
+    "Digitization remains the main limit. Fuller work needs scans of unfolded plates, the manuscript sources behind printed airs, and access to cylinder collections in Berlin, Washington and London, with community consultation where the music is still in use."
+  ],
+  "existing": [
+    {
+      "year": 1585,
+      "authors": "Jean de Léry",
+      "title": "Histoire d'un voyage faict en la terre du Bresil",
+      "venue": "Geneva: Antoine Chuppin (third edition; first published La Rochelle, 1578)",
+      "url": "https://archive.org/details/histoiredunvoyag00lryj",
+      "note": "Account by a Huguenot who visited Guanabara Bay in 1557–58. The 1585 edition, linked here, prints Tupinambá chants in notation, among the earliest European notations of Indigenous American song."
+    },
+    {
+      "year": 1736,
+      "authors": "Jean-Baptiste Du Halde",
+      "title": "Description géographique, historique, chronologique, politique et physique de l'empire de la Chine, vol. 3",
+      "venue": "Paris: P. G. Le Mercier",
+      "url": "https://archive.org/details/descriptiongog03duha",
+      "note": "Jesuit compilation that includes a plate of Chinese airs in European notation, later reused in other European works."
+    },
+    {
+      "year": 1779,
+      "authors": "Joseph-Marie Amiot",
+      "title": "Mémoire sur la musique des Chinois, tant anciens que modernes",
+      "venue": "Paris: Nyon l'aîné",
+      "url": "https://archive.org/details/bub_gb_OI1YAAAAcAAJ",
+      "note": "Jesuit treatise from Beijing on Chinese theory and practice, with musical examples; the author's related manuscripts show airs in both Chinese and European notation."
+    },
+    {
+      "year": 1804,
+      "authors": "John Barrow",
+      "title": "Travels in China",
+      "venue": "London: T. Cadell and W. Davies",
+      "url": "https://archive.org/details/travelsinchinaco00barr",
+      "note": "Account of the Macartney embassy that prints Chinese songs in notation, including \"Moo-lee-chwa\", the earliest widely cited European notation of the tune now known as \"Mo Li Hua\"."
+    },
+    {
+      "year": 1909,
+      "authors": "Otto Abraham and Erich M. von Hornbostel",
+      "title": "Vorschläge für die Transkription exotischer Melodien",
+      "venue": "Sammelbände der Internationalen Musikgesellschaft 11: 1–25",
+      "note": "Proposed explicit conventions for transcribing recorded non-European music, written in the Berlin Phonogramm-Archiv as a response to the limits of earlier notations."
+    },
+    {
+      "year": 1973,
+      "authors": "Frank Ll. Harrison",
+      "title": "Time, Place and Music: An Anthology of Ethnomusicological Observation c. 1550 to c. 1800",
+      "venue": "Amsterdam: Frits Knuf",
+      "note": "Anthology of early European writing and notation on non-European music, the standard reference for the period before 1800."
+    },
+    {
+      "year": 1983,
+      "authors": "Bruno Nettl",
+      "title": "The Study of Ethnomusicology: Twenty-Nine Issues and Concepts",
+      "venue": "Urbana: University of Illinois Press",
+      "note": "Standard discussion of method in ethnomusicology, including the history and limits of notation as a way of recording music."
+    },
+    {
+      "year": 1992,
+      "authors": "Ter Ellingson",
+      "title": "Transcription",
+      "venue": "In Helen Myers (ed.), Ethnomusicology: An Introduction. New York: W. W. Norton",
+      "note": "Overview of the history and theory of ethnomusicological transcription, including the problem of fitting non-European music to Western staff notation."
+    },
+    {
+      "year": 1994,
+      "authors": "Otto Abraham and Erich M. von Hornbostel (trans. George List and Eve List)",
+      "title": "Suggested Methods for the Transcription of Exotic Music",
+      "venue": "Ethnomusicology 38 (3): 425–456",
+      "url": "https://doi.org/10.2307/852110",
+      "note": "English translation of the 1909 proposals, which makes the Berlin conventions available to readers of English."
+    },
+    {
+      "year": 2003,
+      "authors": "Kofi Agawu",
+      "title": "Representing African Music: Postcolonial Notes, Queries, Positions",
+      "venue": "New York: Routledge",
+      "note": "Argues that European and later ethnomusicological descriptions of African music have rested on assumptions about difference that notation reinforces."
+    },
+    {
+      "year": 2007,
+      "authors": "Gary Tomlinson",
+      "title": "The Singing of the New World: Indigenous Voice in the Era of European Contact",
+      "venue": "Cambridge: Cambridge University Press",
+      "note": "Reads European accounts and notations of Indigenous song in the Americas, including Léry's, for what they show about both listener and singer."
+    },
+    {
+      "year": 2007,
+      "authors": "Bennett Zon",
+      "title": "Representing Non-Western Music in Nineteenth-Century Britain",
+      "venue": "Rochester, NY: University of Rochester Press",
+      "note": "Studies how British writers, collectors and composers notated and described non-Western music in the nineteenth century."
+    },
+    {
+      "year": 2008,
+      "authors": "Olivia A. Bloechl",
+      "title": "Native American Song at the Frontiers of Early Modern Music",
+      "venue": "Cambridge: Cambridge University Press",
+      "note": "Examines how European observers heard, notated and used Native American song between the sixteenth and eighteenth centuries."
+    },
+    {
+      "year": 2019,
+      "authors": "Harry Liebersohn",
+      "title": "Music and the New Global Culture: From the Great Exhibitions to the Jazz Age",
+      "venue": "Chicago: University of Chicago Press",
+      "url": "https://doi.org/10.7208/chicago/9780226649306.001.0001",
+      "note": "History of how nineteenth-century exhibitions, travel and early recording changed European listening to world music."
+    }
+  ],
+  "archives": [
+    {
+      "repository": "Internet Archive, San Francisco",
+      "collection": "Digitized copies of travel narratives and music treatises, 1578–1890, many from Google Books and university libraries",
+      "url": "https://archive.org/",
+      "digitized": "full",
+      "note": "Free page images for most of the books named here; check each scan for folded plates and compare editions, since some octavo reprints omit plates.",
+      "aliases": [
+        "Internet Archive"
+      ],
+      "holdings": [
+        {
+          "name": "John Barrow, Travels in China (1804)",
+          "ref": "travelsinchinaco00barr",
+          "url": "https://archive.org/details/travelsinchinaco00barr",
+          "note": "Chinese songs in notation, including the boatmen's song and \"Moo-lee-chwa\".",
+          "match": [
+            "Barrow's 1804 \"Moo-lee-chwa\""
+          ]
+        },
+        {
+          "name": "Jean de Léry, Histoire d'un voyage (later edition)",
+          "ref": "histoiredunvoyag00lryj",
+          "url": "https://archive.org/details/histoiredunvoyag00lryj",
+          "note": "Tupinambá chants in movable-type notation.",
+          "match": [
+            "Léry chants"
+          ]
+        },
+        {
+          "name": "Joseph-Marie Amiot, Mémoire sur la musique des Chinois (1779)",
+          "ref": "bub_gb_OI1YAAAAcAAJ",
+          "url": "https://archive.org/details/bub_gb_OI1YAAAAcAAJ",
+          "note": "Chinese tuning and ritual music with European and Chinese notation."
+        },
+        {
+          "name": "William Mariner, An Account of the Natives of the Tonga Islands, vol. 2 (1817)",
+          "ref": "anaccountnative02martgoog",
+          "url": "https://archive.org/details/anaccountnative02martgoog",
+          "note": "Tongan songs with words, notated in London from Mariner's recollection."
+        }
+      ]
+    },
+    {
+      "repository": "Bibliothèque nationale de France, Paris",
+      "collection": "Manuscripts of Joseph-Marie Amiot on Chinese music, digitized on Gallica (ark btv1b105513595)",
+      "url": "https://gallica.bnf.fr/ark:/12148/btv1b105513595",
+      "digitized": "full",
+      "note": "Manuscript copy of Amiot's text with Chinese gongche and European notation for the same air, useful for comparing the two systems on one page.",
+      "aliases": [
+        "Bibliothèque nationale de France",
+        "Gallica"
+      ]
+    },
+    {
+      "repository": "Berlin Phonogramm-Archiv, Ethnologisches Museum, Staatliche Museen zu Berlin",
+      "collection": "Historical cylinder collections from 1900 onward, including recordings used by Abraham and Hornbostel",
+      "url": "https://www.smb.museum/en/museums-institutions/ethnologisches-museum/collection-research/research/berlin-phonogramm-archiv/",
+      "digitized": "partial",
+      "note": "Largest early archive of ethnographic cylinders, and a source of recordings of songs that earlier travellers had notated.",
+      "aliases": [
+        "Berlin Phonogramm-Archiv"
+      ]
+    },
+    {
+      "repository": "American Folklife Center, Library of Congress, Washington, DC",
+      "collection": "Federal Cylinder Project and Archive of Folk Culture cylinder collections, 1890 onward, including early Native American recordings",
+      "url": "https://www.loc.gov/",
+      "digitized": "partial",
+      "note": "Holds some of the earliest ethnographic field recordings in the Americas; the site refuses automated requests, so check the catalogue by hand.",
+      "aliases": [
+        "Library of Congress American Folklife Center",
+        "American Folklife Center"
+      ]
+    },
+    {
+      "repository": "British Library Sound Archive, London",
+      "collection": "World and traditional music, including early ethnographic cylinder collections",
+      "url": "https://www.bl.uk/subjects/world-and-traditional-music",
+      "digitized": "partial",
+      "note": "Cylinder and disc collections from the 1890s onward, including expedition recordings from the Pacific and Asia.",
+      "aliases": [
+        "British Library Sound Archive"
+      ]
+    },
+    {
+      "repository": "RISM (Répertoire International des Sources Musicales), Frankfurt",
+      "collection": "Series A/I printed music and A/II manuscripts; online catalogue of musical sources",
+      "url": "https://rism.info/",
+      "digitized": "partial",
+      "note": "International index of musical sources, useful for locating manuscript copies and printed anthologies that reused travellers' melodies.",
+      "aliases": [
+        "RISM"
+      ]
+    }
+  ],
+  "provenance": {
+    "drafted_by": "Claude Sonnet 5.5",
+    "drafted_on": "2026-12-01",
+    "compiled_by": "Claude Sonnet 5.5",
+    "compiled_on": "2026-12-01",
+    "needs_on": "2026-12-01",
+    "suggested_by": "Claude Opus 5.5",
+    "reviewed_by": null
+  }
+}

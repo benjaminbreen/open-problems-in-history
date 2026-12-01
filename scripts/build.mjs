@@ -20,6 +20,12 @@ import { makassarSmallpoxTitle, makassarSmallpoxDescription, makassarSmallpoxHTM
 import { phantomTitle, phantomDescription, phantomHTML } from "../src/exhibits/leads/phantom-disasters.js";
 import { ceresTitle, ceresDescription, ceresHTML } from "../src/exhibits/leads/ceres-1893.js";
 import { prephonographMusicTitle, prephonographMusicDescription, prephonographMusicHTML } from "../src/exhibits/leads/prephonograph-music.js";
+import { jamesDuboisTitle, jamesDuboisDescription, jamesDuboisHTML } from "../src/exhibits/leads/james-dubois.js";
+import { elTitle, elDescription, elHTML } from "../src/exhibits/leads/encephalitis-lethargica.js";
+import { opiumTitle, opiumDescription, opiumHTML } from "../src/exhibits/leads/opium-eating.js";
+import { psalmanazarTitle, psalmanazarDescription, psalmanazarHTML } from "../src/exhibits/leads/psalmanazar.js";
+import { forcedSalesTitle, forcedSalesDescription, forcedSalesHTML } from "../src/exhibits/leads/forced-sales.js";
+import { archivalFilmsTitle, archivalFilmsDescription, archivalFilmsHTML } from "../src/exhibits/leads/archival-films.js";
 import { grantDescription, grantHTML, grantTitle, langleyDescription, langleyHTML, langleyTitle, leadsDescription, leadsHTML } from "../src/exhibits/leads/index.js";
 import { wilkinsonDescription, wilkinsonHTML, wilkinsonTitle } from "../src/exhibits/leads/wilkinson.js";
 import { wilkinsonBDescription, wilkinsonBHTML, wilkinsonBTitle } from "../src/exhibits/leads/wilkinson-b.js";
@@ -69,7 +75,7 @@ for (const f of fs.readdirSync(dir).filter((f) => f.endsWith(".json")).sort()) {
   problems.push(p);
 }
 const byId = new Map(problems.map((p) => [p.id, p]));
-const leadTitles = new Map([...[...archiveLeads, ...leadStubs].map(lead => [lead.slug, lead.title]), ["prephonograph-music", prephonographMusicTitle], ["ceres-1893", ceresTitle], ["phantom-disasters", phantomTitle], ["makassar-smallpox", makassarSmallpoxTitle], ["1770-superstorm", superstormTitle], ["dodo-journal", dodoTitle], ["grant-cylinder", grantTitle], ["wilkinson-dictionary", wilkinsonTitle], ["langley-kite", langleyTitle]]);
+const leadTitles = new Map([...[...archiveLeads, ...leadStubs].map(lead => [lead.slug, lead.title]), ["archival-films", archivalFilmsTitle], ["forced-sales", forcedSalesTitle], ["opium-eating", opiumTitle], ["psalmanazar", psalmanazarTitle], ["encephalitis-lethargica", elTitle], ["james-dubois", jamesDuboisTitle], ["prephonograph-music", prephonographMusicTitle], ["ceres-1893", ceresTitle], ["phantom-disasters", phantomTitle], ["makassar-smallpox", makassarSmallpoxTitle], ["1770-superstorm", superstormTitle], ["dodo-journal", dodoTitle], ["grant-cylinder", grantTitle], ["wilkinson-dictionary", wilkinsonTitle], ["langley-kite", langleyTitle]]);
 for (const [slug] of leadTitles) {
   const post = staging.get("/leads/" + slug) ?? sourceRecord("/leads/" + slug);
   if (post.metadata?.title) leadTitles.set(slug, post.metadata.title);
@@ -202,6 +208,23 @@ const ver = crypto.createHash("sha1").update([
   OUT + "/data/research-potential.json",
   "src/lib/potential.js",
   "src/exhibits/leads/static/grant-cylinder/grant-player.js",
+  "assets/shared/maps/atlas.css",
+  "assets/shared/maps/atlas.js",
+  "assets/shared/maps/markers.js",
+  "src/exhibits/leads/static/1770-superstorm/storm.js",
+  "src/exhibits/leads/static/1770-superstorm/observations.js",
+  "src/exhibits/leads/static/1770-superstorm/exhibit.css",
+  "src/exhibits/leads/static/phantom-disasters/phantom.js",
+  "src/exhibits/leads/static/phantom-disasters/lambesc.js",
+  "src/exhibits/leads/static/phantom-disasters/exhibit.css",
+  "src/exhibits/leads/static/buru-tsunami/map.js",
+  "src/exhibits/leads/static/buru-tsunami/places.js",
+  "src/exhibits/leads/static/archive-exhibits.css",
+  "src/exhibits/leads/static/prephonograph-music/music-player.js",
+  "src/exhibits/leads/static/makassar-smallpox/map.js",
+  "src/exhibits/leads/static/psalmanazar/exhibit.css",
+  "src/exhibits/leads/static/psalmanazar/exhibit.js",
+  "src/exhibits/leads/static/psalmanazar/hypotheses.js",
 ].map((f) => fs.readFileSync(f)).join("")).digest("hex").slice(0, 8);
 const template = fs.readFileSync("src/template.html", "utf8")
   .replace('href="/style.css"', `href="/style.css?v=${ver}"`).replace('src="/app.js"', `src="/app.js?v=${ver}"`);
@@ -297,14 +320,67 @@ for (const lead of archiveLeads) {
     title: `${lead.title} · ${SITE}`,
     description: lead.description,
     head: social({ title: lead.title, description: lead.description, url: `${URL}/${slugPath}`, image: `${URL}/og/${lead.slug}.jpg`, type: "article" })
-      + '<link rel="stylesheet" href="/leads/archive-exhibits.css">\n',
+      + `<link rel="stylesheet" href="/leads/archive-exhibits.css?v=${ver}">\n`
+      + (lead.slug === "buru-tsunami"
+        ? `<link rel="stylesheet" href="/shared/maps/atlas.css?v=${ver}">\n<script type="module" src="/leads/buru-tsunami/map.js?v=${ver}"></script>\n` : ""),
     main: lead.html(),
   }));
 }
+writeOut("leads/archival-films/index.html", page({
+  title: `${archivalFilmsTitle} · ${SITE}`,
+  description: archivalFilmsDescription,
+  head: social({ title: archivalFilmsTitle, description: archivalFilmsDescription, url: `${URL}/leads/archival-films`, image: `${URL}/og/archival-films.jpg`, type: "article" })
+    + `<link rel="stylesheet" href="/shared/maps/atlas.css?v=${ver}">\n`
+    + `<link rel="stylesheet" href="/leads/archival-films/exhibit.css?v=${ver}">\n`
+    + `<script src="/leads/archival-films/exhibit.js?v=${ver}" type="module"></script>\n`,
+  main: archivalFilmsHTML(),
+}));
+writeOut("leads/forced-sales/index.html", page({
+  title: `${forcedSalesTitle} · ${SITE}`,
+  description: forcedSalesDescription,
+  head: social({ title: forcedSalesTitle, description: forcedSalesDescription, url: `${URL}/leads/forced-sales`, image: `${URL}/og/forced-sales.jpg`, type: "article" })
+    + `<link rel="stylesheet" href="/leads/forced-sales/exhibit.css?v=${ver}">\n`
+    + `<script src="/leads/forced-sales/exhibit.js?v=${ver}" type="module"></script>\n`,
+  main: forcedSalesHTML(),
+}));
+writeOut("leads/opium-eating/index.html", page({
+  title: `${opiumTitle} · ${SITE}`,
+  description: opiumDescription,
+  head: social({ title: opiumTitle, description: opiumDescription, url: `${URL}/leads/opium-eating`, image: `${URL}/og/opium-eating.jpg`, type: "article" })
+    + `<link rel="stylesheet" href="/leads/opium-eating/exhibit.css?v=${ver}">\n`
+    + `<script src="/leads/opium-eating/exhibit.js?v=${ver}" type="module"></script>\n`,
+  main: opiumHTML(),
+}));
+writeOut("leads/psalmanazar/index.html", page({
+  title: `${psalmanazarTitle} · ${SITE}`,
+  description: psalmanazarDescription,
+  head: social({ title: psalmanazarTitle, description: psalmanazarDescription, url: `${URL}/leads/psalmanazar`, image: `${URL}/og/psalmanazar.jpg`, type: "article" })
+    + `<link rel="stylesheet" href="/shared/maps/atlas.css?v=${ver}">\n`
+    + `<link rel="stylesheet" href="/leads/psalmanazar/exhibit.css?v=${ver}">\n`
+    + `<script src="/leads/psalmanazar/exhibit.js?v=${ver}" type="module"></script>\n`,
+  main: psalmanazarHTML(),
+}));
+writeOut("leads/encephalitis-lethargica/index.html", page({
+  title: `${elTitle} · ${SITE}`,
+  description: elDescription,
+  head: social({ title: elTitle, description: elDescription, url: `${URL}/leads/encephalitis-lethargica`, image: `${URL}/og/encephalitis-lethargica.jpg`, type: "article" })
+    + `<link rel="stylesheet" href="/leads/encephalitis-lethargica/exhibit.css?v=${ver}">\n`
+    + `<script src="/leads/encephalitis-lethargica/exhibit.js?v=${ver}" type="module"></script>\n`,
+  main: elHTML(),
+}));
+writeOut("leads/james-dubois/index.html", page({
+  title: `${jamesDuboisTitle} · ${SITE}`,
+  description: jamesDuboisDescription,
+  head: social({ title: jamesDuboisTitle, description: jamesDuboisDescription, url: `${URL}/leads/james-dubois`, image: `${URL}/og/james-dubois.jpg`, type: "article" })
+    + `<link rel="stylesheet" href="/leads/james-dubois/exhibit.css?v=${ver}">\n`
+    + `<script src="/leads/james-dubois/exhibit.js?v=${ver}" type="module"></script>\n`,
+  main: jamesDuboisHTML(),
+}));
 writeOut("leads/prephonograph-music/index.html", page({
   title: `${prephonographMusicTitle} · ${SITE}`,
   description: prephonographMusicDescription,
   head: social({ title: prephonographMusicTitle, description: prephonographMusicDescription, url: `${URL}/leads/prephonograph-music`, image: `${URL}/og/prephonograph-music.jpg`, type: "article" })
+    + `<link rel="stylesheet" href="/shared/maps/atlas.css?v=${ver}">\n`
     + `<link rel="stylesheet" href="/leads/prephonograph-music/exhibit.css?v=${ver}">\n`
     + `<script src="/leads/prephonograph-music/music-player.js?v=${ver}" type="module"></script>\n`,
   main: prephonographMusicHTML(),
@@ -321,6 +397,7 @@ writeOut("leads/phantom-disasters/index.html", page({
   title: `${phantomTitle} · ${SITE}`,
   description: phantomDescription,
   head: social({ title: phantomTitle, description: phantomDescription, url: `${URL}/leads/phantom-disasters`, image: `${URL}/og/phantom-disasters.jpg`, type: "article" })
+    + `<link rel="stylesheet" href="/shared/maps/atlas.css?v=${ver}">\n`
     + `<link rel="stylesheet" href="/leads/phantom-disasters/exhibit.css?v=${ver}">\n`
     + `<script src="/leads/phantom-disasters/phantom.js?v=${ver}" type="module"></script>\n`,
   main: phantomHTML(),
@@ -329,13 +406,16 @@ writeOut("leads/makassar-smallpox/index.html", page({
   title: `${makassarSmallpoxTitle} · ${SITE}`,
   description: makassarSmallpoxDescription,
   head: social({ title: makassarSmallpoxTitle, description: makassarSmallpoxDescription, url: `${URL}/leads/makassar-smallpox`, image: `${URL}/og/makassar-smallpox.jpg`, type: "article" })
-    + `<link rel="stylesheet" href="/leads/makassar-smallpox/exhibit.css?v=${ver}">\n`,
+    + `<link rel="stylesheet" href="/shared/maps/atlas.css?v=${ver}">\n`
+    + `<link rel="stylesheet" href="/leads/makassar-smallpox/exhibit.css?v=${ver}">\n`
+    + `<script src="/leads/makassar-smallpox/map.js?v=${ver}" type="module"></script>\n`,
   main: makassarSmallpoxHTML(),
 }));
 writeOut("leads/1770-superstorm/index.html", page({
   title: `${superstormTitle} · ${SITE}`,
   description: superstormDescription,
   head: social({ title: superstormTitle, description: superstormDescription, url: `${URL}/leads/1770-superstorm`, image: `${URL}/og/1770-superstorm.jpg`, type: "article" })
+    + `<link rel="stylesheet" href="/shared/maps/atlas.css?v=${ver}">\n`
     + `<link rel="stylesheet" href="/leads/1770-superstorm/exhibit.css?v=${ver}">\n`
     + `<script src="/leads/1770-superstorm/storm.js?v=${ver}" type="module"></script>\n`,
   main: superstormHTML(),
@@ -450,6 +530,12 @@ ${NEEDS.map((n) => `<url><loc>${URL}/for/${n.slug}</loc></url>`).join("\n")}
 <url><loc>${URL}/leads/heerlen-c</loc></url>
 <url><loc>${URL}/leads/grant-cylinder</loc></url>
 ${[...archiveLeads, ...leadStubs].map(lead => `<url><loc>${URL}/leads/${lead.slug}</loc></url>`).join("\n")}
+<url><loc>${URL}/leads/archival-films</loc></url>
+<url><loc>${URL}/leads/forced-sales</loc></url>
+<url><loc>${URL}/leads/opium-eating</loc></url>
+<url><loc>${URL}/leads/psalmanazar</loc></url>
+<url><loc>${URL}/leads/encephalitis-lethargica</loc></url>
+<url><loc>${URL}/leads/james-dubois</loc></url>
 <url><loc>${URL}/leads/prephonograph-music</loc></url>
 <url><loc>${URL}/leads/ceres-1893</loc></url>
 <url><loc>${URL}/leads/phantom-disasters</loc></url>

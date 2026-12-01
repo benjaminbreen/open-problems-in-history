@@ -90,3 +90,17 @@ section.source-exhibit { display: block; padding: clamp(.85rem, 3vw, 2rem); marg
   .cord-table { font-size: .73rem; }
   .cord-table tr > th:first-child { width: 3rem; }
 }
+
+.archive-mast-pair { grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); align-items: start; gap: 1rem clamp(1rem, 3vw, 2.25rem); }
+.archive-mast-pair > div:first-child { grid-column: 1 / -1; }
+.archive-mast-pair .archive-deck { max-width: 65ch; }
+.archive-mast-pair > figure { width: 100%; }
+.archive-mast-pair > figure img { width: 100%; max-height: 22rem; object-fit: contain; }
+#buru-locator .atlas { width: 100%; }
+#buru-locator .atlas-head { flex-wrap: wrap; padding-top: 0; }
+#buru-locator .atlas-heading h3 { font-size: 1.45rem; }
+#buru-locator .atlas-plot { height: clamp(205px, 22vw, 270px); }
+@media (max-width: 690px) {
+  .archive-mast-pair { grid-template-columns: minmax(0, 1fr); }
+  .archive-mast-pair > figure img { max-height: 16rem; }
+}

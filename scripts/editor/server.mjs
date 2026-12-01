@@ -110,6 +110,19 @@ function version(route) {
         .map((f) => dir + "/" + f),
     );
     sources.push("src/exhibits/leads/static/" + route.split("/")[2] + "/index.html");
+    const atlasRegion = {
+      "/leads/psalmanazar": "southern-france",
+      "/leads/buru-tsunami": "buru",
+      "/leads/1770-superstorm": "world",
+      "/leads/phantom-disasters": "alps-provence",
+      "/leads/prephonograph-music": "world",
+      "/leads/makassar-smallpox": "indonesia",
+    }[route];
+    if (atlasRegion) sources.push("src/lib/atlas-figure.js", `assets/shared/maps/${atlasRegion}.json`);
+    if (route === "/leads/buru-tsunami") sources.push("assets/shared/maps/indonesia.json", "src/exhibits/leads/static/buru-tsunami/places.js");
+    if (route === "/leads/1770-superstorm") sources.push("src/exhibits/leads/static/1770-superstorm/observations.js");
+    if (route === "/leads/phantom-disasters") sources.push("assets/shared/maps/pays-aix.json", "assets/shared/maps/southern-france.json", "src/exhibits/leads/static/phantom-disasters/lambesc.js");
+    if (route === "/leads/psalmanazar") sources.push("src/exhibits/leads/static/psalmanazar/hypotheses.js");
   }
   const dig = createHash("sha256");
   for (const file of sources) if (fs.existsSync(file)) dig.update(file).update(fs.readFileSync(file));

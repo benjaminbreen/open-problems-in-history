@@ -1,3 +1,5 @@
+import { createAtlas } from "/shared/maps/atlas.js";
+
 // Interactive controller for the Pre-Phonograph World Music exhibit:
 // 1. Single-active audio playback (starting one player pauses any other)
 // 2. Interactive Natural Earth world map (click markers, era & copied-lineage filters)
@@ -22,9 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // 2. Interactive World Map
   const mapSection = document.querySelector("#world-map");
   if (mapSection) {
-    const nodes = [...mapSection.querySelectorAll(".pm-map-node")];
     const filterBtns = [...mapSection.querySelectorAll(".pm-filter-btn")];
-    const arcs = [...mapSection.querySelectorAll(".pm-map-arc")];
     const dataEl = document.querySelector("#pm-map-data");
     const items = dataEl ? JSON.parse(dataEl.textContent || "[]") : [];
     const byId = new Map(items.map((it) => [it.id, it]));
@@ -40,12 +40,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const selectNode = (id) => {
       const item = byId.get(id);
       if (!item) return;
-      for (const n of nodes) {
-        const on = n.dataset.id === id;
-        n.classList.toggle("is-selected", on);
-        n.setAttribute("aria-pressed", String(on));
-      }
-      if (dMeta) dMeta.textContent = `${item.yearDisplay} · ${item.place} · ${item.regionGroup}`;
+      active = id;
+      if (dMeta) dMeta.textContent = `${item.yearDisplay} · ${item.name} · ${item.regionGroup}`;
       if (dTitle) dTitle.textContent = item.title;
       if (dDesc) dDesc.textContent = item.summary;
       if (dCite) dCite.textContent = `${item.source} · ${item.musicalNote}`;
@@ -65,43 +61,29 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     };
 
-    const setFilter = (filter) => {
-      for (const b of filterBtns) {
-        const on = b.dataset.filter === filter;
-        b.classList.toggle("is-active", on);
-        b.setAttribute("aria-pressed", String(on));
+    let active = items[0].id;
+    const map = createAtlas(mapSection.querySelector("[data-atlas]"), items, {
+      describe: item => item.yearDisplay+" · "+item.title,
+      onActivate: selectNode,
+    });
+    const routes = [
+      ["lery_1585_tupinamba_composite",[2.35,48.85]],
+      ["wilkes_1845_samoa_war",[-0.12,51.5]],
+      ["bowdich_1819_fantee_dirge",[-0.12,51.5]],
+      ["barrow_1804_mooliwa",[-0.12,51.5]],
+    ].map(([from,to]) => ({from,to,style:"arc"}));
+    function setFilter(filter) {
+      for (const button of filterBtns) {
+        const on = button.dataset.filter === filter;
+        button.classList.toggle("is-active",on);
+        button.setAttribute("aria-pressed", String(on));
       }
-      let firstVisible = null;
-      for (const n of nodes) {
-        const era = n.dataset.era || "";
-        const copied = n.dataset.copied === "true";
-        const show =
-          filter === "all" ||
-          (filter === "copied" ? copied : era === filter);
-        n.classList.toggle("is-dimmed", !show);
-        if (show && !firstVisible) firstVisible = n.dataset.id;
-      }
-      for (const arc of arcs) {
-        arc.style.opacity = filter === "copied" || filter === "all" ? ".72" : ".12";
-      }
-      const active = nodes.find((n) => n.classList.contains("is-selected"));
-      if (active && active.classList.contains("is-dimmed") && firstVisible) {
-        selectNode(firstVisible);
-      }
-    };
-
-    for (const n of nodes) {
-      n.addEventListener("click", () => selectNode(n.dataset.id));
-      n.addEventListener("keydown", (e) => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          selectNode(n.dataset.id);
-        }
-      });
+      const matches = items.filter(item => filter === "all" || (filter === "copied" ? item.copied : item.era === filter)).map(item => item.id);
+      if(!matches.includes(active)) selectNode(matches[0]);
+      map.setScene({active,matches,routes,dimRoutes:filter!=="all" && filter!=="copied"});
     }
-    for (const b of filterBtns) {
-      b.addEventListener("click", () => setFilter(b.dataset.filter));
-    }
+    for(const button of filterBtns) button.addEventListener("click",()=>setFilter(button.dataset.filter));
+    setFilter("all");
   }
 
   // 3. 20-Melody Gallery Region Filter

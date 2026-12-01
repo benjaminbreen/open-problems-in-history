@@ -1,0 +1,135 @@
+{
+  "image": "/shared/maps/southern-france.webp",
+  "bounds": [
+    -2.65,
+    41.5,
+    9.0,
+    47.05
+  ],
+  "extent": [
+    -0.85,
+    42.72,
+    6.8,
+    46.05
+  ],
+  "labels": [
+    {
+      "name": "Gascony",
+      "lon": 0.1,
+      "lat": 43.44
+    },
+    {
+      "name": "Languedoc",
+      "lon": 2.38,
+      "lat": 44.32
+    },
+    {
+      "name": "Provence",
+      "lon": 6.1,
+      "lat": 43.75
+    },
+    {
+      "name": "Dauphiné",
+      "lon": 5.67,
+      "lat": 45.18
+    },
+    {
+      "name": "Massif Central",
+      "lon": 2.74,
+      "lat": 45.25,
+      "kind": "terrain"
+    },
+    {
+      "name": "Pyrenees",
+      "lon": 0.84,
+      "lat": 42.73,
+      "kind": "terrain"
+    },
+    {
+      "name": "Mediterranean Sea",
+      "lon": 4.72,
+      "lat": 42.84,
+      "kind": "water",
+      "compact": [
+        5.03,
+        42.34
+      ]
+    },
+    {
+      "name": "Alps",
+      "lon": 6.53,
+      "lat": 45.22,
+      "kind": "terrain"
+    },
+    {
+      "name": "Bay of Biscay",
+      "lon": -1.88,
+      "lat": 44.83,
+      "kind": "water"
+    }
+  ],
+  "overview": {
+    "name": "France",
+    "image": "/shared/maps/france.webp",
+    "bounds": [
+      -17,
+      33,
+      22,
+      58
+    ],
+    "extent": [
+      -5.6,
+      41.05,
+      9.95,
+      51.5
+    ],
+    "outline": "France",
+    "labels": [
+      {
+        "name": "France",
+        "lon": 2.55,
+        "lat": 47.03,
+        "kind": "country"
+      },
+      {
+        "name": "Paris",
+        "lon": 2.35,
+        "lat": 48.86,
+        "kind": "city"
+      },
+      {
+        "name": "Spain",
+        "lon": -2.4,
+        "lat": 41.8,
+        "kind": "country"
+      },
+      {
+        "name": "Italy",
+        "lon": 11.1,
+        "lat": 44.25,
+        "kind": "country"
+      },
+      {
+        "name": "English Channel",
+        "lon": -1.35,
+        "lat": 50.05,
+        "kind": "water"
+      },
+      {
+        "name": "Corsica",
+        "lon": 9.03,
+        "lat": 42.15
+      },
+      {
+        "name": "Atlantic Ocean",
+        "lon": -8.25,
+        "lat": 46.6,
+        "kind": "water"
+      }
+    ],
+    "title": "France",
+    "namedPlaces": [
+      "lyon"
+    ]
+  }
+}

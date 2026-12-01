@@ -1,0 +1,250 @@
+{
+  "id": "cannabis-southeast-asia",
+  "title": "How did cannabis smoking spread through maritime Southeast Asia before 1800?",
+  "short": "In 1676 the Dutch council on Ternate ordered plantings of gingie, a herb smoked with tobacco, destroyed. When and by what routes cannabis smoking reached the islands is unclear.",
+  "region": "Indian Ocean",
+  "field": "Science & knowledge",
+  "start": 1550,
+  "end": 1800,
+  "related": [
+    "addiction-memoirs",
+    "marege-voyages"
+  ],
+  "leads": [],
+  "flags": [
+    "digitization",
+    "science"
+  ],
+  "needs": [
+    {
+      "who": "archivists",
+      "ask": "Identify which VOC and Indonesian regional series (Ternate, Ambon, Makassar, Banda) hold placards, trials and cargo lists mentioning gingie, bangi or ganja, and which are searchable."
+    },
+    {
+      "who": "philologists",
+      "ask": "Search Malay, Javanese, Makassarese and Portuguese texts before 1800 for ganja, bangi and gingie, and decide whether each means cannabis, hemp fibre or something else."
+    },
+    {
+      "who": "geneticists",
+      "ask": "Test whether historical herbarium and seed-bank cannabis from island Southeast Asia groups genetically with South Asian, local or other stock, building on published whole-genome work."
+    }
+  ],
+  "matters": "Histories of colonial cannabis control concentrate on the nineteenth century, in Egypt, British India and Brazil, although Portuguese Goa already taxed the sale of bhang in the sixteenth century. Dutch measures in the Moluccas would add a seventeenth-century case and show how Europeans tied smoked intoxicants to violence and political influence. The question also bears on how Indian Ocean trade carried plants and habits beyond spices and textiles. Genetic reconstructions of cannabis movement need dated historical anchors, and Southeast Asia has few.",
+  "stuck": "Cannabis was never a Company monopoly like opium or cloves, so it appears in the printed VOC series rarely and in passing. The words are unstable. Gingie, ginje, bangi, ganja and kennip each cover different plants and preparations, and a chapter headed 'Ganja sativa' in Rumphius describes a fibre plant, not cannabis. The relevant VOC papers are handwritten and enormous, and only recent text recognition makes them searchable. Malay and Javanese sources rarely mention the plant, and smoked use leaves little archaeological trace.",
+  "solved": "A dated list of independent attestations before 1800, each checked to confirm that the term refers to psychoactive cannabis, which shows the earliest secure evidence of smoked use in each part of island Southeast Asia and whether it arrived from South Asia, from the Malay world or by some other route. A source from before 1676 naming smoked cannabis in the islands, or two independent sources from one place and decade, would test any proposed date.",
+  "approach": [
+    "Start from the printed and edited base: Rumphius's Herbarium Amboinense (Book VIII, chapter 34, 'Cannabis Indica', Malay Ginji, translated with notes by Beekman), Garcia da Orta on bangue, and the accounts of Reid (1985) on tobacco smoking, Andaya (1993) on Ternate and Warf (2014) and Duvall (2019) on cannabis movement across the Indian Ocean.",
+    "Run full-text searches of the GLOBALISE transcriptions of the VOC Overgekomen brieven en papieren (Nationaal Archief 1.04.02) for gingie, ginje, bangi, bangij, bangie, ganja, gansja and kennip. Separate cargo entries from references to use, regulation and politics, for example the Ternate council resolution of 4 February 1676 (inv. 1318) and a January 1678 reference to the sultan being fed 'sorcery or gingie, a sleeping herb' (inv. 1336).",
+    "Check every hit against the manuscript image, since handwriting recognition confuses short words, and decide what each term denotes. Hemp fibre, bhang drinks, smoked ganja and opium preparations were all described with overlapping vocabulary.",
+    "Compare the Dutch evidence with Portuguese, English and Malay sources and with Indonesian regional archives (Ternate, Ambon, Makassar residencies), and with Indian Ocean cargo lists from Bengal, Surat, Aceh and Malabar. The aim is to see whether use in the Moluccas is documented before or after the cargoes that carried the plant, and which ports came first.",
+    "For the scientific side, work with archaeobotanists and geneticists to look for charred seeds, pollen or pipe residues at VOC-era sites, and to test dated herbarium specimens against the genomic structure of cultivated cannabis. Without such evidence the documentary dates remain minimum dates."
+  ],
+  "existing": [
+    {
+      "year": 1563,
+      "authors": "Garcia da Orta (trans. Clements Markham, 1913)",
+      "title": "Colloquies on the Simples and Drugs of India",
+      "venue": "Goa, 1563; English translation London: Henry Sotheran, 1913",
+      "url": "https://archive.org/details/colloquiesonsimp00orta",
+      "note": "Portuguese physician's dialogues on Indian materia medica, including bangue (cannabis) preparations; the main sixteenth-century European source for cannabis in the Indian Ocean."
+    },
+    {
+      "year": 1747,
+      "authors": "Georgius Everhardus Rumphius",
+      "title": "Herbarium Amboinense, vol. 5 (Book VIII, ch. 34, Cannabis Indica / De Indische Kennip)",
+      "venue": "Amsterdam: Changuion, Uytwerf and Catuffe",
+      "url": "https://archive.org/details/mobot31753000819455",
+      "note": "Describes Ginji in the Moluccas, its cultivation from Javanese seed, its use smoked with tobacco and the maddening effects Rumphius observed, with parallel Latin and Dutch text."
+    },
+    {
+      "year": 1985,
+      "authors": "Anthony Reid",
+      "title": "From Betel-Chewing to Tobacco-Smoking in Indonesia",
+      "venue": "Journal of Asian Studies 44 (3): 529–547",
+      "url": "https://doi.org/10.2307/2056266",
+      "note": "Traces how tobacco smoking spread through the archipelago after c. 1600, the usual vehicle for smoked cannabis in the early sources."
+    },
+    {
+      "year": 1993,
+      "authors": "Leonard Y. Andaya",
+      "title": "The World of Maluku: Eastern Indonesia in the Early Modern Period",
+      "venue": "Honolulu: University of Hawai'i Press",
+      "url": "https://doi.org/10.1515/9780824890599",
+      "note": "Standard political history of Ternate and Tidore, including the reign of Sultan Amsterdam (Kaicili Sibori) and the war of 1679–81."
+    },
+    {
+      "year": 2003,
+      "authors": "James H. Mills",
+      "title": "Cannabis Britannica: Empire, Trade, and Prohibition 1800–1928",
+      "venue": "Oxford: Oxford University Press",
+      "url": "https://doi.org/10.1093/oso/9780199249381.001.0001",
+      "note": "Study of ganja and bhang under British rule in India; the standard account of the later colonial regime that earlier cases are compared with."
+    },
+    {
+      "year": 2003,
+      "authors": "Mark D. Merlin",
+      "title": "Archaeological Evidence for the Tradition of Psychoactive Plant Use in the Old World",
+      "venue": "Economic Botany 57 (3): 295–323",
+      "url": "https://doi.org/10.1663/0013-0001(2003)057[0295:AEFTTO]2.0.CO;2",
+      "note": "Surveys archaeological evidence for the use of psychoactive plants in the Old World, including cannabis."
+    },
+    {
+      "year": 2011,
+      "authors": "E. M. Beekman (trans. and ed.), Georgius Everhardus Rumphius",
+      "title": "The Ambonese Herbal",
+      "venue": "New Haven: Yale University Press and National Tropical Botanical Garden; 6 vols.",
+      "url": "https://yalebooks.yale.edu/9780300153705/the-ambonese-herbal-volume-1",
+      "note": "English translation of Rumphius with botanical and historical annotation, the usual route into his cannabis chapter."
+    },
+    {
+      "year": 2013,
+      "authors": "Robert C. Clarke and Mark D. Merlin",
+      "title": "Cannabis: Evolution and Ethnobotany",
+      "venue": "Berkeley: University of California Press",
+      "url": "https://doi.org/10.1525/9780520954571",
+      "note": "Comprehensive survey of cannabis botany, domestication and use, including its movement through Asia."
+    },
+    {
+      "year": 2014,
+      "authors": "Barney Warf",
+      "title": "High Points: An Historical Geography of Cannabis",
+      "venue": "Geographical Review 104 (4): 414–438",
+      "url": "https://doi.org/10.1111/j.1931-0846.2014.12038.x",
+      "note": "Reviews the global diffusion of cannabis and the geography of its regulation."
+    },
+    {
+      "year": 2019,
+      "authors": "Chris S. Duvall",
+      "title": "The African Roots of Marijuana",
+      "venue": "Durham, NC: Duke University Press",
+      "url": "https://doi.org/10.1215/9781478004530",
+      "note": "Argues that cannabis reached and spread through Africa along Indian Ocean routes, and shows how arrival dates depend on word histories and sparse sources."
+    },
+    {
+      "year": 2019,
+      "authors": "Benjamin Breen",
+      "title": "The Age of Intoxication: Origins of the Global Drug Trade",
+      "venue": "Philadelphia: University of Pennsylvania Press",
+      "url": "https://www.pennpress.org/9780812224986/the-age-of-intoxication/",
+      "note": "Study of early modern drug trades, including Indian Ocean ones, and of how intoxicants were classed as medicine, commodity and danger."
+    },
+    {
+      "year": 2019,
+      "authors": "John M. McPartland, William Hegman and Tengwen Long",
+      "title": "Cannabis in Asia: its center of origin and early cultivation, based on a synthesis of subfossil pollen and archaeobotanical studies",
+      "venue": "Vegetation History and Archaeobotany 28 (6): 691–702",
+      "url": "https://doi.org/10.1007/s00334-019-00731-8",
+      "note": "Synthesizes pollen and archaeobotanical records to place early cannabis cultivation in Asia."
+    },
+    {
+      "year": 2021,
+      "authors": "Guangpeng Ren and others",
+      "title": "Large-scale whole-genome resequencing unravels the domestication history of Cannabis sativa",
+      "venue": "Science Advances 7 (29): eabg2286",
+      "url": "https://doi.org/10.1126/sciadv.abg2286",
+      "note": "Resequenced a large panel of cannabis accessions to reconstruct domestication, giving a genetic frame for later movement of landraces."
+    }
+  ],
+  "archives": [
+    {
+      "repository": "Nationaal Archief, The Hague",
+      "collection": "Archief van de Verenigde Oost-Indische Compagnie (VOC), 1.04.02: Overgekomen brieven en papieren (letters and papers received from Asia), 1609–1795",
+      "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02",
+      "digitized": "full",
+      "note": "The Ternate, Ambon, Makassar and Batavia correspondence is digitized page by page and free to view; volumes are cited by inventory number and scan number.",
+      "aliases": [
+        "Nationaal Archief",
+        "Dutch National Archives",
+        "VOC archive",
+        "Overgekomen brieven en papieren"
+      ],
+      "holdings": [
+        {
+          "name": "Ternate letters and resolutions of 1676–77: council resolution of 4 February 1676",
+          "ref": "NL-HaNA 1.04.02, inv. 1318, scans 1656–1657",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1318/file/NL-HaNA_1.04.02_1318_1656",
+          "note": "The Ternate council records that a herb called gingie is widely planted among Muslims and Mardijkers, is judged as strong as opium and is smoked mixed with tobacco.",
+          "match": [
+            "4 February 1676",
+            "Ternate council resolution"
+          ]
+        },
+        {
+          "name": "Ternate daily register, January 1678",
+          "ref": "NL-HaNA 1.04.02, inv. 1336, scan 0093",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1336/file/NL-HaNA_1.04.02_1336_0093",
+          "note": "The governor tells Sultan Amsterdam that courtiers fed him with 'sorcery or gingie, a kind of sleeping herb'.",
+          "match": [
+            "January 1678"
+          ]
+        },
+        {
+          "name": "Ternate dispatches of 1679",
+          "ref": "NL-HaNA 1.04.02, inv. 1334 and 1347",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1347",
+          "note": "Letters from the council in the first year of the war with the sultan; references to bangi or hemp blossom in them have still to be checked against the images."
+        }
+      ]
+    },
+    {
+      "repository": "GLOBALISE project, Huygens Institute, Amsterdam",
+      "collection": "Handwritten text recognition transcriptions of the VOC Overgekomen brieven en papieren, about 4.8 million pages",
+      "url": "https://globalise.huygens.knaw.nl/",
+      "digitized": "full",
+      "note": "Searchable machine transcriptions of the Nationaal Archief scans. They contain many recognition errors, so every hit must be checked on the page image.",
+      "aliases": [
+        "GLOBALISE"
+      ]
+    },
+    {
+      "repository": "Arsip Nasional Republik Indonesia (ANRI), Jakarta",
+      "collection": "Regional VOC and early colonial records, including the inventories for Ternate (K.44, 1667–1899), Residensi Ambon (1605–1890) and Makassar",
+      "url": "",
+      "digitized": "partial",
+      "note": "Holds local copies and enclosures that did not travel to the Netherlands; printed inventories are available, but the catalogue site was not reachable by automated requests when checked.",
+      "aliases": [
+        "ANRI",
+        "Arsip Nasional"
+      ]
+    },
+    {
+      "repository": "Leiden University Libraries, Leiden",
+      "collection": "Copies and manuscripts of Rumphius's Ambonese Herbal, including BPL 1924 (copy of the Amboinsch Kruidboek, Books I–IX)",
+      "url": "https://digitalcollections.universiteitleiden.nl/",
+      "digitized": "partial",
+      "note": "Manuscript witnesses for Rumphius's text, which reached print only in 1741–50 and may differ from his draft on cannabis.",
+      "aliases": [
+        "Leiden University Libraries"
+      ]
+    },
+    {
+      "repository": "Internet Archive and Biodiversity Heritage Library (Missouri Botanical Garden copy)",
+      "collection": "Rumphius, Herbarium Amboinense, vols. 1–6 (1741–1750)",
+      "url": "https://archive.org/details/mobot31753000819455",
+      "digitized": "full",
+      "note": "Full scans with OCR of the printed Herbarium, including volume 5 with the cannabis chapter and plate.",
+      "aliases": [
+        "Herbarium Amboinense"
+      ]
+    },
+    {
+      "repository": "British Library, India Office Records, London",
+      "collection": "Bengal and Bombay revenue and excise proceedings; ganja and bhang papers",
+      "url": "https://searcharchives.bl.uk/",
+      "digitized": "partial",
+      "note": "Source of the Indian trade and regulation evidence that Mills and others use; the catalogue is open, and some volumes are digitized through Qatar Digital Library and Findmypast.",
+      "aliases": [
+        "India Office Records"
+      ]
+    }
+  ],
+  "provenance": {
+    "drafted_by": "Claude Sonnet 5.5",
+    "drafted_on": "2026-12-01",
+    "compiled_by": "Claude Sonnet 5.5",
+    "compiled_on": "2026-12-01",
+    "needs_on": "2026-12-01",
+    "suggested_by": "Claude Opus 5.5",
+    "reviewed_by": null
+  }
+}

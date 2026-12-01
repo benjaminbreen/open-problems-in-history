@@ -1,0 +1,10 @@
+{
+  "image": "/shared/maps/buru.webp",
+  "bounds": [124.95, -4.75, 129.45, -2.1],
+  "extent": [125.8, -3.98, 128.38, -2.97],
+  "labels": [
+    {"name": "Buru", "lon": 126.48, "lat": -3.5, "kind": "country"},
+    {"name": "Seram", "lon": 128.46, "lat": -3.08},
+    {"name": "Banda Sea", "lon": 127.34, "lat": -3.92, "kind": "water"}
+  ]
+}

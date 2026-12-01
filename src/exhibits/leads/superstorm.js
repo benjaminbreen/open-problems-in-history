@@ -1,6 +1,10 @@
 import { notedPassages } from "../../lib/lead-notes.js";
 import { leadByline } from "../../render.js";
 
+import { atlasFigure, atlasCredits } from "../../lib/atlas-figure.js";
+import world from "../../../assets/shared/maps/world.json" with { type: "json" };
+import { PLACES, NIGHT_IDS, CELLS, mapMarker } from "./static/1770-superstorm/observations.js";
+
 export const superstormTitle = "The missing half of the 1770 superstorm";
 export const superstormDescription = "In September 1770, blood-red auroras burned over Japan, China, and Captain Cook’s ship off Timor for nine nights—an extreme solar storm now used to stress-test modern power grids. Searching 18th-century European academy journals, observatory logs, and newspapers recovers eight overlooked sightings, finds a date error still live in NASA’s historical catalog, and uses a single star in southern France to explain why Europe saw a far weaker sky.";
 
@@ -34,6 +38,20 @@ function stormExplorer() {
   return `<section class="storm-widget" id="storm-explorer" aria-labelledby="explorer-title">
     <p class="storm-eyebrow">Exhibit 1 · 9–20 September 1770</p>
     <h3 id="explorer-title">Watch the storm night by night</h3>
+    <div class="storm-switch">
+      <div role="group" aria-label="View observations"><button type="button" data-storm-view aria-controls="storm-map" aria-pressed="true">Map</button><button type="button" data-storm-view aria-controls="storm-table" aria-pressed="false">Table</button></div>
+      <label for="storm-night">Night <select id="storm-night">${NIGHT_IDS.map(n => `<option value="${n}"${n === "17" ? " selected" : ""}>September ${n}</option>`).join("")}<option value="all">All twelve nights</option></select></label>
+    </div>
+    <div id="storm-map">${atlasFigure({
+      title: "Where observers kept watch", region: { ...world, zoomLevels: [1, 2.4, 5.5, 13, 30] },
+      description: "Auroras and weather reports for the selected night. Select a place to read its record.",
+      places: PLACES, initialPlaces: PLACES.filter(p => CELLS[p.id]?.["17"]).map(p => ({ ...p, marker: mapMarker(p.id, CELLS[p.id]["17"][0]) })),
+      inspectLabel: "Read an observation",
+      legend: [["solid", "Aurora"], ["ring", "Clear, no aurora"], ["square", "Cloud or rain"], ["dash", "Monthly record"], ["triangle", "Date uncertain"], ["cross", "Misdated entry"], ["aggregate", "Regional count"], ["station", "Observer"]],
+      credits: `Positions follow the <a href="${media}/1770-sept-observations.csv">article’s observation table</a>. The ship’s position is approximate. The bracket groups reports from China and Japan. ${atlasCredits}`,
+    })}</div>
+    <noscript><p><a href="#night-table">Read the night-by-night table.</a></p></noscript>
+    <div id="storm-table" hidden>
     <p class="storm-widget-intro">Each row is a place where someone kept a record, and each column is a night. Rows are ordered by <strong>magnetic latitude</strong>, which measures distance from Earth’s magnetic pole rather than the geographic one; in 1770 that pole sat near northwest Greenland. Auroras ring the magnetic pole, so the lower a row sits, the stronger a storm must be to reach it. Choose a night to read what each observer wrote.</p>
     <div class="storm-legend" aria-label="Key">
       <span class="leg-item"><i class="sg-mark sg-new"></i>Aurora, newly found</span>
@@ -47,6 +65,7 @@ function stormExplorer() {
     <div class="storm-grid-wrap">
       <button type="button" class="storm-all-btn" id="storm-all-btn" aria-pressed="false">Summary of all twelve nights</button>
       <div class="storm-grid-scroll"><table class="storm-grid" id="storm-grid"></table></div>
+    </div>
     </div>
     <div class="storm-readout" id="storm-readout" aria-live="polite">
       <div class="storm-readout-head">
@@ -328,7 +347,7 @@ export function superstormHTML() {
       id: "why-matters",
       body: ref => `<h2>1770 and the modern power grid</h2>
       <p>When most people hear “extreme solar storm,” they think of the <strong>Carrington Event of September 1859</strong>, when a giant eruption on the Sun set telegraph offices on fire and lit up skies as far south as Cuba and Hawaii. For modern electrical engineers, a Carrington-class storm is already a nightmare scenario: rapidly shifting magnetic currents in Earth’s upper atmosphere can induce surges strong enough to damage high-voltage transformers and knock out regional power grids.</p>
-      <p>Over the past decade, however, space-weather historians led by Hisashi Hayakawa have pointed to an even more unsettling benchmark: <strong>September 10–19, 1770</strong>. Using 110 Chinese and Japanese chronicles alongside the ship’s logs of Captain James Cook’s <i>HMS Endeavour</i> off Timor, they reconstructed a barrage of solar eruptions that kept blood-red auroras burning near the tropics for <strong>nine consecutive nights</strong>—far longer than the two-day Carrington storm. Because a multi-day storm pounds electrical infrastructure repeatedly without giving grids time to recover, the September 1770 “nine-night storm” is now used as an extreme worst-case stress test.${ref}</p>
+      <p>Over the past decade, however, space-weather historians led by Hisashi Hayakawa have pointed to an even more unsettling benchmark: <strong>September 10–19, 1770</strong>. Using 110 Chinese and Japanese chronicles alongside the ship’s logs of <a href="https://australian.museum/about/history/exhibitions/trailblazers/james-cook/">Captain James Cook</a>’s <i>HMS Endeavour</i> off Timor, <a href="${hayakawa2017}">they reconstructed a barrage of solar eruptions</a> that kept blood-red auroras burning near the tropics for <strong>nine consecutive nights</strong>—far longer than the two-day Carrington storm. Because a multi-day storm pounds electrical infrastructure repeatedly without giving grids time to recover, the September 1770 “nine-night storm” is now used as an extreme worst-case stress test.${ref}</p>
       <p>Yet a glaring puzzle sat right in the middle of the map. East Asia was saturated with eyewitness accounts—and <i>HMS Endeavour</i> saw red southern lights on the same night, the earliest known case of both hemispheres at once—while <strong>Europe and the Americas looked strangely quiet</strong>. A February 2026 review noted that European reports remained “sparse and geographically confined, primarily to Germany and France,” relying on a handful of 19th-century catalog lines in NASA’s Space Physics Data Facility (SPDF). Had Europe simply been cloudy, had historians missed the sources, or did the storm itself behave very differently on the other side of the world?</p>`,
       note: `Foundational baseline papers: Hisashi Hayakawa et al., “Long-lasting extreme magnetic storm activities in 1770 found in historical documents,” <a href="${hayakawa2017}"><i>ApJL</i> 850:L31 (2017)</a>; D. M. Willis, F. R. Stephenson &amp; J. R. Singh, “Auroral observations on AD 1770 September 16: the earliest known conjugate sightings,” <a href="${willis1996}"><i>QJRAS</i> 37 (1996), 733–742</a>; and H. Yuan, Z. Yin, Z. Xu et al., “Multi-day extreme geomagnetic storm in September 1770,” <a href="${yuan2026}"><i>Frontiers in Astronomy and Space Sciences</i> (2026)</a>.`,
     },
@@ -377,7 +396,7 @@ export function superstormHTML() {
       body: ref => `<h2 id="specialist-data">Data and next steps</h2>
       <p>For space-weather modelers and historians wishing to ingest these records into geomagnetic reconstructions (e.g., testing UT-localized substorm / ring-current models against the 1770 GUFM1 dipole), the complete structured dataset—39 rows covering every newly recovered observation, NASA SPDF comparison flag, clear-sky control, overcast control, and verified dry well—is available as a single CSV file:</p>
       <p class="storm-download"><a class="storm-dl-btn" href="${media}/1770-sept-observations.csv" download>Download structured dataset (CSV · 39 records) ↓</a></p>
-      <h3>Night-by-night table</h3>
+      <h3 id="night-table">Night-by-night table</h3>
       <p>The same information as Exhibit 1, as a table: every sighting, north and south, alongside the recorded weather.${ref}</p>`,
       note: `All geomagnetic latitudes in the CSV and tables are computed in the 1770 GUFM1 dipole frame (north geomagnetic pole at 79.8°N, 303.4°E, matching <a href="${hayakawa2017}">Hayakawa et al. 2017</a>, Fig. 2). Controls reproduce published values within 0.5°: Dongtinghu +19.3° MLAT, <i>HMS Endeavour</i> off Timor −20.7° MLAT.`,
     },

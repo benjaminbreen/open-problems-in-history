@@ -1,0 +1,253 @@
+{
+  "id": "marege-voyages",
+  "title": "When did trepang fishers from Makassar begin sailing to northern Australia?",
+  "short": "Fishers from Makassar harvested sea cucumbers on the Arnhem Land coast, called Marege, until 1907. Written, archaeological and oral evidence disagree on when the voyages began.",
+  "region": "Indian Ocean",
+  "field": "Chronology",
+  "start": 1600,
+  "end": 1907,
+  "related": [
+    "sydney-smallpox",
+    "cannabis-southeast-asia"
+  ],
+  "leads": [
+    "makassar-smallpox"
+  ],
+  "flags": [
+    "digitization",
+    "science"
+  ],
+  "needs": [
+    {
+      "who": "archivists",
+      "ask": "Find Makassar passes and Ambon, Ternate and Banda court papers before 1790 that name Marege or its fishers, and report which are digitized or survive only in Indonesian archives."
+    },
+    {
+      "who": "archaeologists",
+      "ask": "Re-date hearth charcoal, pottery and rock-art contact imagery from Arnhem Land and Groote Eylandt, working with Yolŋu and Anindilyakwa custodians on which sites may be sampled."
+    },
+    {
+      "who": "philologists",
+      "ask": "Compare Makassarese and Bugis vocabulary with Yolŋu Matha and neighbouring languages to separate trepang-era loanwords from earlier ones, and read Bugis and Makassarese sources on Marege."
+    }
+  ],
+  "matters": "The start date decides how long Yolŋu and other Aboriginal communities had contact with Muslim traders from Sulawesi before Europeans arrived. It affects estimates of how many voyages there were, who took part, and how far the trepang trade to China reshaped Aboriginal economies. It also bears on arguments that smallpox reached northern Australia, and possibly Sydney in 1789, by way of Sulawesi, since the dates of the voyages limit when the disease could have travelled.",
+  "stuck": "Written evidence is late and thin. The earliest Dutch mention Macknight cited of trepang and wax on the 'Southland' dates from 1754, and in later work he argued that regular voyages began about 1780. Archaeological dates from hearths on the coast are older, but they come from few sites, and Macknight and later critics questioned the charcoal. Rock art, oral history and loanwords suggest earlier contact but are hard to date. No single source type fixes both the first voyage and the point at which voyages became a regular industry.",
+  "solved": "A published chronology that separates first contact, occasional voyages and the regular annual fishery, with each date tied to an identified source: a dated document naming Marege or its fishers, a radiocarbon sequence from a secure context, or a dated image. The chronology should state which events are independently attested and which rest on a single record.",
+  "approach": [
+    "Begin with the existing scholarship. Macknight's 1976 book dated the start between 1650 and 1750, and he later argued for about 1780 on the strength of Knaap and Sutherland's Makassar trade data and the Flinders encounter with Pobassoo in 1803. The radiocarbon and rock-art evidence is brought together in Wesley and others (2014), Taçon and others (2010) and the 2023 review by Urwin and colleagues of 49 radiocarbon dates.",
+    "Run full-text searches of the GLOBALISE transcriptions of the VOC papers (Nationaal Archief 1.04.02) for Marege, Maregé and Maregge, trepang spellings (tripang, trepang, zeekomkommer) and the Makassarese and Bugis names for coasts and reefs. Read each hit on the page image. Court depositions from Ternate, Ambon and Banda matter because they record what fishers themselves said about where they had been.",
+    "One example is the deposition taken at Castle Oranje, Ternate, on 14 October 1790 (inv. 3936, scans 0167–0168), in which eight men from Makassar said they had sailed to Marege and been wrecked there. A record of this kind can fix a voyage at a particular date but cannot show that the voyage was the first. It also helps to read similar depositions from the 1720s to the 1780s together.",
+    "Compare Dutch material with Indonesian regional records (Makassar, Ambon and Ternate residencies at ANRI) and with Makassarese and Bugis sources, including passes and diaries. Where a source names a captain or vessel, search other series for the same person to build a sequence.",
+    "On the archaeological side, new dating of excavated hearths, pottery and rock-art imagery needs sample selection and interpretation agreed with Yolŋu, Anindilyakwa and other custodians. Oral histories held at Yirrkala and elsewhere belong to their communities, and any use of them depends on the communities' decisions."
+  ],
+  "existing": [
+    {
+      "year": 1814,
+      "authors": "Matthew Flinders",
+      "title": "A Voyage to Terra Australis, vol. 2",
+      "venue": "London: G. and W. Nicol",
+      "url": "https://archive.org/details/voyageTerraAustv2Flin",
+      "note": "Flinders's account of meeting Pobassoo and praus from Makassar off Arnhem Land in February 1803, an early European eyewitness description of the fishery."
+    },
+    {
+      "year": 1969,
+      "authors": "Campbell C. Macknight",
+      "title": "The Macassans: a study of the early trepang industry along the Northern Territory coast",
+      "venue": "PhD thesis, Australian National University",
+      "url": "https://openresearch-repository.anu.edu.au/items/993171cb-385e-4153-82ac-279cc2ea8798",
+      "note": "Doctoral study of the early trepang industry along the Northern Territory coast."
+    },
+    {
+      "year": 1972,
+      "authors": "Campbell C. Macknight",
+      "title": "Macassans and Aborigines",
+      "venue": "Oceania 42 (4): 283–321",
+      "url": "https://doi.org/10.1002/j.1834-4461.1972.tb01183.x",
+      "note": "Article on contact between the trepang fishers and Aboriginal people in northern Australia."
+    },
+    {
+      "year": 1976,
+      "authors": "Campbell C. Macknight",
+      "title": "The Voyage to Marege': Macassan Trepangers in Northern Australia",
+      "venue": "Melbourne: Melbourne University Press",
+      "url": "https://library.museum.wa.gov.au/fullRecord.jsp?recno=3147",
+      "note": "Standard account of the industry. It placed the start between 1650 and 1750 and attributed older radiocarbon dates to error."
+    },
+    {
+      "year": 1985,
+      "authors": "Noel G. Butlin",
+      "title": "Macassans and Aboriginal smallpox: the '1789' and '1829' epidemics",
+      "venue": "Historical Studies 21 (84): 315–335",
+      "url": "https://doi.org/10.1080/10314618508595710",
+      "note": "Argued that smallpox reached Aboriginal Australia from Macassan visitors, a claim that depends on the dates of the voyages."
+    },
+    {
+      "year": 1986,
+      "authors": "Campbell C. Macknight",
+      "title": "Macassans and the Aboriginal past",
+      "venue": "Archaeology in Oceania 21 (1): 69–75",
+      "url": "https://doi.org/10.1002/j.1834-4453.1986.tb00126.x",
+      "note": "Reviewed the archaeological and historical evidence for the industry and the problems of fitting them together."
+    },
+    {
+      "year": 1996,
+      "authors": "S. Mitchell",
+      "title": "Dugongs and dugouts, sharptacks and shellbacks: Macassan contact and Aboriginal marine hunting",
+      "venue": "Bulletin of the Indo-Pacific Prehistory Association 15",
+      "url": "https://doi.org/10.7152/bippa.v15i0.11547",
+      "note": "Discusses Macassan contact and Aboriginal marine economy from archaeological evidence."
+    },
+    {
+      "year": 2004,
+      "authors": "Gerrit Knaap and Heather Sutherland",
+      "title": "Monsoon Traders: Ships, Skippers and Commodities in Eighteenth-Century Makassar",
+      "venue": "Leiden: KITLV Press",
+      "url": "https://doi.org/10.1163/9789004486911",
+      "note": "Records of Makassar shipping and trade, including trepang exports, which Macknight later used to argue for a late start to the Arnhem Land fishery."
+    },
+    {
+      "year": 2010,
+      "authors": "Paul S. C. Taçon, Sally K. May, Stewart J. Fallon and Meg Travers",
+      "title": "A minimum age for early depictions of Southeast Asian praus in the rock art of Arnhem Land, northern Australia",
+      "venue": "Australian Archaeology 71 (1): 1–10",
+      "url": "https://doi.org/10.1080/03122417.2010.11689379",
+      "note": "Dated a beeswax figure over a prau painting at a Wellington Range site, giving a minimum age for the painting of before AD 1664."
+    },
+    {
+      "year": 2011,
+      "authors": "F. Theden-Ringl, J. Fenner, D. Wesley and R. Lamilami",
+      "title": "Buried on foreign shores: isotope analysis of the origin of human remains recovered from a Macassan trepang processing site",
+      "venue": "Australian Archaeology 73 (1): 41–48",
+      "url": "https://doi.org/10.1080/03122417.2011.11961922",
+      "note": "Analysed burials at Anuru Bay and reported that one individual died before about 1730."
+    },
+    {
+      "year": 2013,
+      "authors": "Marshall Clark and Sally K. May (eds.)",
+      "title": "Macassan History and Heritage: Journeys, Encounters and Influences",
+      "venue": "Canberra: ANU E Press",
+      "url": "https://press.anu.edu.au/publications/macassan-history-and-heritage",
+      "note": "Collected essays; the chapters by Macknight, on dating, and by Taçon and May, on rock art, set out differing readings of the early evidence."
+    },
+    {
+      "year": 2013,
+      "authors": "Campbell C. Macknight",
+      "title": "Studying trepangers",
+      "venue": "In Clark and May (eds.), Macassan History and Heritage, ch. 2",
+      "url": "https://doi.org/10.22459/mhh.06.2013.02",
+      "note": "Restates the case for a start about 1780, noting a 1710 Makassar pass for a trepang collector in Buton and a 1754 Dutch report of trepang and wax on the 'Southland'."
+    },
+    {
+      "year": 2013,
+      "authors": "Christopher Warren",
+      "title": "Smallpox at Sydney Cove: who, when, why?",
+      "venue": "Journal of Australian Studies 38 (1): 68–86",
+      "url": "https://doi.org/10.1080/14443058.2013.849750",
+      "note": "Disputes the Macassan origin of the 1789 epidemic and argues for introduction by the First Fleet."
+    },
+    {
+      "year": 2014,
+      "authors": "D. Wesley, T. Jones, S. O'Connor and J. Fenner",
+      "title": "Earthenware of Malara, Anuru Bay: a reassessment of potsherds from a Macassan trepang processing site",
+      "venue": "Australian Archaeology 79 (1): 14–25",
+      "url": "https://doi.org/10.1080/03122417.2014.11682015",
+      "note": "Re-examined pottery from the best-dated trepang processing site in Arnhem Land."
+    },
+    {
+      "year": 2023,
+      "authors": "Chris Urwin and others",
+      "title": "Re-assessing regional chronologies for island southeast Asian voyaging to Aboriginal Australia",
+      "venue": "Archaeology in Oceania 58 (3): 245–274",
+      "url": "https://doi.org/10.1002/arco.5301",
+      "note": "Reviewed 49 radiocarbon dates from contact sites and rock art and found tentative support for pre-Macassan encounters as well as the later industry, with Yanyuwa oral traditions."
+    }
+  ],
+  "archives": [
+    {
+      "repository": "Nationaal Archief, The Hague",
+      "collection": "Archief van de Verenigde Oost-Indische Compagnie (VOC), 1.04.02: Overgekomen brieven en papieren, 1609–1795",
+      "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02",
+      "digitized": "full",
+      "note": "Letters, resolutions and enclosures from Makassar, Ternate, Ambon and Banda, digitized page by page and free to view; cited by inventory and scan number.",
+      "aliases": [
+        "Nationaal Archief",
+        "Dutch National Archives",
+        "VOC papers",
+        "VOC archive"
+      ],
+      "holdings": [
+        {
+          "name": "Ternate Council of Justice, deposition of 14 October 1790",
+          "ref": "NL-HaNA 1.04.02, inv. 3936, scans 0167–0168",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/3936/file/NL-HaNA_1.04.02_3936_0167",
+          "note": "Eight men from Makassar state that they sailed to Marege, that their vessel was wrecked and that Bugis captors sold them at Ambon to the Company.",
+          "match": [
+            "14 October 1790",
+            "1790 Ternate court record"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "GLOBALISE project, Huygens Institute, Amsterdam",
+      "collection": "Handwritten text recognition transcriptions of the VOC Overgekomen brieven en papieren, about 4.8 million pages",
+      "url": "https://globalise.huygens.knaw.nl/",
+      "digitized": "full",
+      "note": "Searchable machine transcriptions linked to the Nationaal Archief scans; recognition errors are common, so hits must be checked on the image.",
+      "aliases": [
+        "GLOBALISE"
+      ]
+    },
+    {
+      "repository": "Arsip Nasional Republik Indonesia (ANRI), Jakarta",
+      "collection": "Regional records of the Makassar, Ambon and Ternate residencies and the Makassar kingdoms, including Ternate inventory K.44 and the Residensi Ambon inventory",
+      "url": "",
+      "digitized": "partial",
+      "note": "Holds local registers, passes and court papers that never went to the Netherlands; published inventories exist, but the website did not respond to automated requests when checked.",
+      "aliases": [
+        "ANRI",
+        "Arsip Nasional"
+      ]
+    },
+    {
+      "repository": "National Library of Australia, Canberra (Trove)",
+      "collection": "Digitized books, maps and newspapers, including colonial-period reports of Macassan fleets",
+      "url": "https://trove.nla.gov.au/",
+      "digitized": "partial",
+      "note": "Open access to printed nineteenth-century accounts of the fishery; manuscript holdings must be searched in the library's catalogue.",
+      "aliases": [
+        "National Library of Australia"
+      ]
+    },
+    {
+      "repository": "Northern Territory Library, Territory Stories, Darwin",
+      "collection": "Digitized Northern Territory publications, reports and photographs",
+      "url": "https://territorystories.nt.gov.au/",
+      "digitized": "partial",
+      "note": "Open collection of Northern Territory material; useful for settlement-era reports on trepang fleets at Port Essington and elsewhere.",
+      "aliases": [
+        "Territory Stories"
+      ]
+    },
+    {
+      "repository": "Buku-Larrnggay Mulka Centre, Yirrkala",
+      "collection": "The Mulka Archive: recordings and documentation of Yolŋu cultural and historical knowledge",
+      "url": "https://yirrkala.com/the-mulka-archive/",
+      "digitized": "partial",
+      "note": "Community-controlled archive; access and use of material on Macassan history are decided by Yolŋu custodians.",
+      "aliases": [
+        "Mulka Archive"
+      ]
+    }
+  ],
+  "provenance": {
+    "drafted_by": "Claude Sonnet 5.5",
+    "drafted_on": "2026-12-01",
+    "compiled_by": "Claude Sonnet 5.5",
+    "compiled_on": "2026-12-01",
+    "needs_on": "2026-12-01",
+    "suggested_by": "Claude Opus 5.5",
+    "reviewed_by": null
+  }
+}

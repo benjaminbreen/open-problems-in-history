@@ -613,3 +613,9 @@
 @media (max-width: 520px) {
   .chain-grid, .co-report-strip { grid-template-columns: 1fr; }
 }
+
+#lambesc-map { margin: .8rem 0 1.5rem; }
+#lambesc-map .atlas-head { flex-wrap: wrap; }
+#lambesc-map .atlas-heading h3 { font-size: clamp(1.5rem, 3vw, 2.15rem); }
+#lambesc-map .atlas-plot { height: clamp(260px, 36vw, 400px); }
+#lambesc-map .lambesc-notes p { max-width: 78ch; margin: .65rem 0; font: 1.05rem/1.45 var(--serif); }

@@ -1,0 +1,267 @@
+{
+  "id": "newsreel-identities",
+  "title": "Which well-known people appear in newsreel footage their biographers have not used?",
+  "short": "National newsreel archives catalogue footage in their own languages and often name the people shown. Some names have not reached English-language biographies, and some labels may be wrong.",
+  "region": "Global",
+  "field": "Material & visual",
+  "start": 1910,
+  "end": 1965,
+  "related": [
+    "silent-film-fragments",
+    "street-behaviour-film"
+  ],
+  "leads": [
+    "archival-films"
+  ],
+  "flags": [
+    "digitization"
+  ],
+  "needs": [
+    {
+      "who": "archivists",
+      "ask": "Explain how each archive's shot-list descriptions were written and revised, and say which entries rest on contemporary captions, later viewing notes or outside research."
+    },
+    {
+      "who": "philologists",
+      "ask": "Read catalogue entries in Russian, French, Italian and German, resolve name variants and transliterations, and flag entries where the wording suggests an uncertain identification."
+    },
+    {
+      "who": "statisticians",
+      "ask": "Design a scheme for rating identification confidence and test how often catalogue names and face comparisons agree on footage where the people are independently known."
+    }
+  ],
+  "matters": "Moving images are rarely used in biographies of writers, scientists and political figures from the first half of the twentieth century. Footage can fix a person's presence at a dated event, show gesture, bearing and companions, and correct accounts that rely on memoirs. Where footage is said not to exist, researchers do not look for it. Archives hold millions of newsreel items catalogued by event, so a person who was only part of a crowd or a delegation may be missed in an index that lists the principal subject.",
+  "stuck": "Newsreel catalogues are written in the language of the holding archive, follow different conventions, and are often searchable only on the archive's own site. Entries record what a cataloguer saw or knew, sometimes decades after the film was shot. A name in a shot list may be a later guess, and a mislabelled companion filed under a famous person's name is as likely as an unnoticed appearance. Faces in 35 mm and 16 mm news film are small, grainy and often turned away. There is no agreed standard for what counts as an identification, and no baseline of each person's known footage against which a new candidate can be compared.",
+  "solved": "For a defined set of people, a published register of every newsreel appearance found, each with the archive record, the shot-level time code, the type of evidence (catalogue name, caption, dated event, independent photograph, face comparison) and a stated confidence. The register also lists the footage already known for each person, so that new appearances can be separated from ones already in circulation.",
+  "approach": [
+    "Choose people with well-documented movements and published photographic baselines, such as writers, scientists and delegates to dated congresses. Build a baseline for each from the known footage, the biographical record of where the person was on given dates, and dated photographs.",
+    "Search the archives' own catalogues in their own languages, with name variants. Examples of entries that make such claims already exist: the Net-Film catalogue entry for the 1934 funeral of Eduard Bagritsky names Isaac Babel among the writers in the honour guard; the Net-Film entry for the Fourth Congress of the Comintern (1922) names the American delegate Claude McKay; and the INA mediaclip record for Jean-Paul Sartre à Berlin describes Sartre walking with Simone de Beauvoir. These are catalogue statements and not verified identifications.",
+    "For each candidate, separate the kinds of evidence: the catalogue text, the dating of the event against the person's known whereabouts, any caption or intertitle, and visual comparison with dated photographs. Record the strength of each independently, since a catalogue name and a face match that agree are not independent if the matcher was told the name.",
+    "Test face comparison on footage where the people are independently known before using it for discovery, and report how often it errs on small, blurred or profile faces. Work such as Zhai et al. (2024) on historical film and Lisena et al. (2022) on video archives gives starting points, and Arnold and Tilton (2019, 2023) set out how the interpretive steps in such pipelines can be documented.",
+    "Publish candidates with their evidence and status, and send them to the holding archives so that catalogue entries can be corrected or confirmed. The work needs digitization at higher quality than many public previews and access to the archives' original shot lists."
+  ],
+  "existing": [
+    {
+      "year": 1971,
+      "authors": "Nicholas Pronay",
+      "title": "British Newsreels in the 1930s: 1. Audience and Producers",
+      "venue": "History 56 (188): 411–417",
+      "url": "https://doi.org/10.1111/j.1468-229x.1971.tb02124.x",
+      "note": "Early historian's study of who produced and watched British newsreels, and of the limits on using them as evidence."
+    },
+    {
+      "year": 1972,
+      "authors": "Raymond Fielding",
+      "title": "The American Newsreel, 1911–1967",
+      "venue": "Norman: University of Oklahoma Press",
+      "url": "https://books.google.com/books/about/The_American_newsreel_1911_1967.html?id=b3O1AAAAIAAJ",
+      "note": "Standard history of the American newsreel companies and their output; a second edition appeared in 2006 (McFarland)."
+    },
+    {
+      "year": 1976,
+      "authors": "Nicholas Pronay",
+      "title": "The newsreels: the illusion of actuality",
+      "venue": "In Paul Smith (ed.), The Historian and Film. Cambridge: Cambridge University Press: 95–120",
+      "url": "https://doi.org/10.1017/cbo9780511896910.007",
+      "note": "Argues that newsreels were shaped by their producers and the conventions of the form, which bears on how far a reel can be taken as a record of who was present."
+    },
+    {
+      "year": 1979,
+      "authors": "Anthony Aldgate",
+      "title": "Cinema and History: British Newsreels and the Spanish Civil War",
+      "venue": "London: Scolar Press",
+      "url": "https://books.google.com/books/about/Cinema_and_History.html?id=dnsJAQAAIAAJ",
+      "note": "Case study of how British newsreel companies selected, edited and captioned footage of one conflict."
+    },
+    {
+      "year": 2001,
+      "authors": "Nicholas Hiley and Luke McKernan",
+      "title": "Reconstructing the news: British newsreel documentation and the British Universities Newsreel Database",
+      "venue": "Film History 13 (2): 185–199",
+      "url": "https://doi.org/10.2979/fil.2001.13.2.185",
+      "note": "Describes how production documents were used to build a database of British newsreel stories and what the surviving paperwork can and cannot show."
+    },
+    {
+      "year": 2008,
+      "authors": "Luke McKernan",
+      "title": "Newsreel",
+      "venue": "In The International Encyclopedia of Communication. Oxford: Wiley-Blackwell",
+      "url": "https://doi.org/10.1002/9781405186407.wbiecn040",
+      "note": "Concise international overview of newsreel history, production and survival."
+    },
+    {
+      "year": 2019,
+      "authors": "Taylor Arnold and Lauren Tilton",
+      "title": "Distant viewing: analyzing large visual corpora",
+      "venue": "Digital Scholarship in the Humanities 34 (Supplement 1): i3–i16",
+      "url": "https://doi.org/10.1093/llc/fqz013",
+      "note": "Proposes a framework in which extracting metadata from images is treated as an interpretive step that should be stated explicitly."
+    },
+    {
+      "year": 2020,
+      "authors": "Melvin Wevers and Thomas Smits",
+      "title": "The visual digital turn: Using neural networks to study historical images",
+      "venue": "Digital Scholarship in the Humanities 35 (1): 194–207",
+      "url": "https://doi.org/10.1093/llc/fqy085",
+      "note": "Uses neural networks to classify images in a century of Dutch newspapers and discusses what such methods add to historical research."
+    },
+    {
+      "year": 2022,
+      "authors": "Pasquale Lisena, Jorma Laaksonen and Raphaël Troncy",
+      "title": "Understanding videos with face recognition: a complete pipeline and applications",
+      "venue": "Multimedia Systems 28 (6): 2147–2159",
+      "url": "https://doi.org/10.1007/s00530-022-00959-x",
+      "note": "Presents a pipeline for recognizing faces in video collections and examples of its use on audiovisual archives."
+    },
+    {
+      "year": 2023,
+      "authors": "Taylor Arnold and Lauren Tilton",
+      "title": "Distant Viewing: Computational Exploration of Digital Images",
+      "venue": "Cambridge, Mass.: MIT Press",
+      "url": "https://doi.org/10.7551/mitpress/14046.001.0001",
+      "note": "Book-length statement of the distant viewing method, with applications to film and television."
+    },
+    {
+      "year": 2024,
+      "authors": "Lujun Zhai, Suxia Cui, Yonghui Wang, Song Wang, Jun Zhou and Greg Wilsbacher",
+      "title": "Historical Blurry Video-Based Face Recognition",
+      "venue": "Journal of Imaging 10 (9): 236",
+      "url": "https://doi.org/10.3390/jimaging10090236",
+      "note": "Proposes a neural network for face recognition in blurry historical film, tested on identifying one well-known person in archival footage."
+    }
+  ],
+  "archives": [
+    {
+      "repository": "Russian State Archive of Film and Photo Documents (RGAKFD), Krasnogorsk",
+      "collection": "Soviet newsreel and documentary film, including footage from the 1920s to 1960s catalogued with shot-by-shot descriptions in Russian",
+      "url": "http://rgakfd.ru/",
+      "digitized": "partial",
+      "note": "The archive's footage is licensed and previewed through the Net-Film service, whose catalogue entries carry the shot lists and are searchable by name in Russian.",
+      "aliases": [
+        "RGAKFD",
+        "Russian State Archive of Film and Photo Documents",
+        "Net-Film",
+        "net-film.ru"
+      ],
+      "holdings": [
+        {
+          "name": "Funeral of Bagritsky (1934), catalogue no. 56091",
+          "ref": "Net-Film 56091",
+          "url": "https://www.net-film.ru/film-56091/",
+          "note": "Entry of 3 minutes 24 seconds; the shot list names Isaac Babel among writers in the honour guard.",
+          "match": [
+            "1934 funeral of Eduard Bagritsky"
+          ]
+        },
+        {
+          "name": "Fourth Congress of the Comintern (1922), catalogue no. 193087",
+          "ref": "Net-Film 193087",
+          "url": "https://www.net-film.ru/film-193087/",
+          "note": "Entry whose shot list names delegates, including the American delegate Claude McKay.",
+          "match": [
+            "Fourth Congress of the Comintern (1922)"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "Institut national de l'audiovisuel (INA), Bry-sur-Marne and Paris",
+      "collection": "Les Actualités Françaises newsreel and other French newsreel and television collections, with records searchable by name",
+      "url": "https://www.ina.fr/",
+      "digitized": "partial",
+      "note": "Public site and the mediaclip licensing portal give descriptive records and previews; descriptions often list the people shown.",
+      "aliases": [
+        "INA",
+        "Institut national de l'audiovisuel",
+        "mediaclip"
+      ],
+      "holdings": [
+        {
+          "name": "Jean Paul Sartre à Berlin (Les Actualités Françaises)",
+          "ref": "AFE00000053",
+          "url": "https://mediaclip.ina.fr/fr/afe00000053-jean-paul-sartre-a-berlin.html",
+          "note": "Item whose catalogue description says Sartre walks the streets of Berlin with Simone de Beauvoir and a French soldier.",
+          "match": [
+            "Jean-Paul Sartre à Berlin"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "Archivio Storico Luce (Istituto Luce - Cinecittà), Rome",
+      "collection": "Giornale Luce and other Italian newsreels from 1927, with a searchable catalogue in Italian",
+      "url": "https://patrimonio.archivioluce.com/",
+      "digitized": "partial",
+      "note": "Catalogue of newsreels, documentaries and photographs; many items stream free and carry short descriptions naming people and events.",
+      "aliases": [
+        "Archivio Luce",
+        "Archivio Storico Luce",
+        "Istituto Luce"
+      ]
+    },
+    {
+      "repository": "British Pathé, London",
+      "collection": "Pathé newsreels and cinemagazines from the 1910s onward, with searchable descriptions",
+      "url": "https://www.britishpathe.com/",
+      "digitized": "full",
+      "note": "Large free online collection of British newsreel stories; descriptions vary in detail and in how reliably they name individuals.",
+      "aliases": [
+        "British Pathé",
+        "British Pathe"
+      ]
+    },
+    {
+      "repository": "News on Screen (formerly the British Universities Newsreel Database), Learning on Screen, London",
+      "collection": "Records of British cinema newsreel stories, 1910 to about 1979, with production documents",
+      "url": "https://learningonscreen.ac.uk/",
+      "digitized": "partial",
+      "note": "Reference database of British newsreel stories and paperwork; sources report it as no longer updated and its availability may have changed, so check access with the holder.",
+      "aliases": [
+        "News on Screen",
+        "British Universities Newsreel Database"
+      ]
+    },
+    {
+      "repository": "Bundesarchiv, Filmothek, Berlin",
+      "collection": "German newsreels and documentary film held in the Federal Archives film holdings",
+      "url": "https://www.bundesarchiv.de/en/federal-archives/",
+      "digitized": "partial",
+      "note": "German newsreel holdings are searched through the Bundesarchiv's Filmothek portal; check the portal for current access conditions.",
+      "aliases": [
+        "Bundesarchiv",
+        "Bundesarchiv Filmothek"
+      ]
+    },
+    {
+      "repository": "Library of Congress, Moving Image Research Center, Washington, D.C.",
+      "collection": "American newsreel and news film collections",
+      "url": "https://www.loc.gov/research-centers/moving-image/about-this-research-center/",
+      "digitized": "partial",
+      "note": "Research center for the library's moving-image holdings; some collections are online and others are viewed on request.",
+      "aliases": [
+        "Library of Congress"
+      ]
+    },
+    {
+      "repository": "European Film Gateway and EUscreen",
+      "collection": "Aggregated catalogue records and clips from European film archives and broadcasters",
+      "url": "https://www.europeanfilmgateway.eu/",
+      "digitized": "partial",
+      "note": "Cross-archive portals that let a name search reach records held in several countries, with descriptions in the original languages.",
+      "aliases": [
+        "European Film Gateway",
+        "EFG",
+        "EUscreen"
+      ]
+    }
+  ],
+  "provenance": {
+    "drafted_by": "Claude Sonnet 5.5",
+    "drafted_on": "2026-12-01",
+    "compiled_by": "Claude Sonnet 5.5",
+    "compiled_on": "2026-12-01",
+    "needs_on": "2026-12-01",
+    "suggested_by": "Claude Opus 5.5",
+    "reviewed_by": null
+  }
+}

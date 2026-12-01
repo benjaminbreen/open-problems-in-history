@@ -1,0 +1,288 @@
+{
+  "id": "psalmanazar-origins",
+  "title": "What were the real name and birthplace of the impostor George Psalmanazar?",
+  "short": "Psalmanazar passed as a native of Formosa in London from 1703, then wrote his life without naming himself. His real name and birthplace, probably in southern France, remain unknown.",
+  "region": "Europe",
+  "field": "Texts & authorship",
+  "start": 1679,
+  "end": 1763,
+  "related": [],
+  "leads": [
+    "psalmanazar"
+  ],
+  "flags": [
+    "digitization"
+  ],
+  "needs": [
+    {
+      "who": "archivists",
+      "ask": "Search parish registers, notarial acts and Franciscan convent records of candidate towns in Languedoc and Gascony for a boy born about 1679 to 1684 who left home."
+    },
+    {
+      "who": "philologists",
+      "ask": "Assess whether the French, Occitan and Latin of Psalmanazar's writings and of reports of his speech at Sluys point to a particular region of southern France."
+    },
+    {
+      "who": "demographers",
+      "ask": "Estimate how many boys born c. 1679–84 in each candidate parish could fit the Memoirs, and design record-linkage tests that would exclude or support a candidate."
+    }
+  ],
+  "matters": "Psalmanazar's Historical and Geographical Description of Formosa (1704) was taken seriously by clergy and scholars before it was exposed, and it shows how a fabricated ethnography could pass through European networks of Jesuit, Dutch and travel writing. His later career as a hack writer for the Universal History and his reputation for piety among acquaintances such as Samuel Johnson make him a test case for how forgers were judged and forgiven. Without his name, his Memoirs cannot be checked against any independent record of his family, schooling or travels.",
+  "stuck": "The Memoirs (1764) were written to be published after his death in 1763 and deliberately withhold his name and birthplace, saying only that he was born in the south of France. The one specific claim of origin is a letter of October 1838 in the Gentleman's Magazine, signed J. R. of Cork and attributed to James Roche, who reported finding traces of Psalmanazar at Castres on a visit in the 1790s but gave no family name. No follow-up letter naming a family has been located, and no baptismal, school or notarial record has yet been tied to him. The Memoirs' own account of his boyhood is a late and self-serving source.",
+  "solved": "Two independent contemporary documents, such as a baptismal entry and a school or convent record, that name one individual and match the Memoirs on birth date, region and schooling, together with evidence that this individual left home as a boy and is not otherwise recorded afterwards.",
+  "approach": [
+    "Start from the existing scholarship. Foley (1968), Swiderski (1991), Keevak (2004) and Breen (2013) discuss his sources and reception, and Stewart (1989) and Stagl (1995) treat the Description as ethnography. The identity question appears to have had less systematic attention than the hoax itself, so a survey of every statement in the Memoirs about his childhood is still needed.",
+    "Extract from the Memoirs each datable or locatable clue: the Franciscan schoolmaster who became superior of a convent in an episcopal city some distance away, the ages and journeys, the languages he knew and the places he passed through. Treat each as a constraint with a stated reliability, and score candidate towns against all of them without privileging any one.",
+    "Examine Roche's 1838 letter and his later writings to establish what he saw at Castres and when, and whether any family name or local tradition was recorded. Local Tarn publications of the nineteenth century should be searched for any independent mention.",
+    "A pilot constraint model, published as a lead on this site, compares several southern French towns, including Castres, against the Memoirs' clues, and does not settle the question. Its value is in showing which archival searches would separate the candidates.",
+    "The decisive step is archival and partly depends on digitization: parish registers, notarial minutes and religious-house records of the shortlisted towns, searched with the help of local archivists, plus Dutch and German military records for his time at Sluys in 1703."
+  ],
+  "existing": [
+    {
+      "year": 1704,
+      "authors": "George Psalmanazar",
+      "title": "An Historical and Geographical Description of Formosa, an Island subject to the Emperor of Japan",
+      "venue": "London (English edition, translated by Oswald)",
+      "url": "https://archive.org/details/bim_eighteenth-century_an-historical-and-geogra_psalmanazar-george_1704",
+      "note": "The forged ethnography, with its invented Formosan alphabet, religion and customs, and the preface that first presented him as a native."
+    },
+    {
+      "year": 1706,
+      "authors": "Isaac d'Amalvy",
+      "title": "Éclaircissemens nécessaires pour bien entendre ce que ... dit être arrivé à l'Écluse en Flandres, par rapport à la conversion de Mr. George Psalmanaazaar",
+      "venue": "Printed with the French edition of the Description (1705); Internet Archive copy",
+      "url": "https://archive.org/details/psamanazar-description-de-formose-1705-fr",
+      "note": "Account by the Walloon pastor at Sluys, who knew him in 1703 as the supposed Japanese before his claimed conversion and reports his command of several European languages."
+    },
+    {
+      "year": 1764,
+      "authors": "George Psalmanazar",
+      "title": "Memoirs of ****, Commonly Known by the Name of George Psalmanazar; a Reputed Native of Formosa",
+      "venue": "London",
+      "url": "https://archive.org/details/bim_eighteenth-century_memoirs-of-commonl_psalmanazar-george_1764",
+      "note": "His posthumous confession, which withholds his name and places his birth and schooling only in the south of France."
+    },
+    {
+      "year": 1838,
+      "authors": "J. R. (identified as James Roche), Cork",
+      "title": "Letter on Montaigne and French etymology and dialects (running head: Etymology and ancient Dialects)",
+      "venue": "The Gentleman's Magazine, new series 10 (October 1838): 380",
+      "url": "https://archive.org/details/sim_gentlemans-magazine_1838-10_10",
+      "note": "Passing remark that on a journey through Languedoc the writer found at Castres some traces of Psalmanazar, with no name or detail."
+    },
+    {
+      "year": 1968,
+      "authors": "Frederic J. Foley, S.J.",
+      "title": "The Great Formosan Impostor",
+      "venue": "St. Louis: Jesuit Historical Institute (Sources and Studies for the History of the Far East 1); reissued in Taipei",
+      "url": "https://findit.library.nd.edu/Record/004928869",
+      "note": "First scholarly biography of the impostor, with a bibliography."
+    },
+    {
+      "year": 1982,
+      "authors": "Sir Robert Birley",
+      "title": "George Psalmanazar",
+      "venue": "Huguenot Society Journal 23 (6): 376–389",
+      "url": "https://doi.org/10.3828/huguenot.1982.23.06.376",
+      "note": "Article on his life published in the journal of the Huguenot Society."
+    },
+    {
+      "year": 1989,
+      "authors": "Susan Stewart",
+      "title": "Antipodal Expectations: Notes on the Formosan \"Ethnography\" of George Psalmanazar",
+      "venue": "In G. W. Stocking Jr. (ed.), Romantic Motives. Madison: University of Wisconsin Press",
+      "url": "https://doi.org/10.2307/jj.36132623.5",
+      "note": "Reads the Description as a work of ethnography and asks what its readers expected of a native informant."
+    },
+    {
+      "year": 1991,
+      "authors": "Richard M. Swiderski",
+      "title": "The False Formosan: George Psalmanazar and the Eighteenth-Century Experiment of Identity",
+      "venue": "Mellen Research University Press",
+      "url": "https://edwinmellen.com/book/Richard-Swiderski/3385",
+      "note": "Book-length study of the impostor's life and writings in the context of eighteenth-century ideas of identity."
+    },
+    {
+      "year": 1995,
+      "authors": "Justin Stagl",
+      "title": "The Man Who Called Himself George Psalmanazar, or: The Problems of the Authenticity of Ethnographic Description",
+      "venue": "In A History of Curiosity: The Theory of Travel, 1550–1800. Chur: Harwood Academic (Routledge reissue 2012): 179–216",
+      "url": "https://doi.org/10.4324/9780203066041-10",
+      "note": "Treats the case as a problem for the history of ethnographic method and the testing of travellers' reports."
+    },
+    {
+      "year": 1998,
+      "authors": "Georg Stauth",
+      "title": "Contextualizing a Vision: Psalmanaazaar, Formosa and Anthropology",
+      "venue": "Asian Journal of Social Science 26 (2): 85–101",
+      "url": "https://doi.org/10.1163/030382498X00175",
+      "note": "Places the Description in the history of European images of Asia and of anthropology."
+    },
+    {
+      "year": 2004,
+      "authors": "Michael Keevak",
+      "title": "The Pretended Asian: George Psalmanazar's Eighteenth-Century Formosan Hoax",
+      "venue": "Detroit: Wayne State University Press",
+      "url": "https://archive.org/details/pretendedasiange0000keev",
+      "note": "Study of the hoax, its sources and its readers."
+    },
+    {
+      "year": 2005,
+      "authors": "John Shufelt",
+      "title": "The trickster as an instrument of enlightenment: George Psalmanazar and the writings of Jonathan Swift",
+      "venue": "History of European Ideas 31 (2): 147–171",
+      "url": "https://doi.org/10.1016/j.histeuroideas.2003.11.004",
+      "note": "Connects Psalmanazar to Swift's satire and to debates about credulity in the early Enlightenment."
+    },
+    {
+      "year": 2013,
+      "authors": "Benjamin Breen",
+      "title": "No Man Is an Island: Early Modern Globalization, Knowledge Networks, and George Psalmanazar's Formosa",
+      "venue": "Journal of Early Modern History 17 (4): 391–417",
+      "url": "https://doi.org/10.1163/15700658-12342371",
+      "note": "Argues that the Description drew on Jesuit, Dutch and other circulating sources and reflects how information moved in early modern global networks."
+    },
+    {
+      "year": 2020,
+      "authors": "Hung-yi Chien",
+      "title": "The Psalmanazar Affair and the Birth of Taiwan Studies in Europe: a Reassessment of the Historic Hoax",
+      "venue": "International Journal of Taiwan Studies 3 (1): 112–136",
+      "url": "https://doi.org/10.1163/24688800-00301008",
+      "note": "Reassesses the hoax from the standpoint of the history of Taiwan studies in Europe."
+    }
+  ],
+  "archives": [
+    {
+      "repository": "Archives départementales du Tarn, Albi",
+      "collection": "Parish registers of Castres (Catholic, c. 1670s–1690s, series GG); Cordeliers d'Albi (series H); Collège de Castres (series D); printed Inventaire sommaire (1873–78)",
+      "url": "https://archives.tarn.fr/",
+      "digitized": "partial",
+      "note": "Holds the registers and religious-house records most relevant to the Castres hypothesis; series letters come from the printed inventory, and exact shelfmarks should be confirmed in the current online finding aids, which block automated access.",
+      "aliases": [
+        "Archives départementales du Tarn",
+        "AD Tarn"
+      ],
+      "holdings": [
+        {
+          "name": "Parish registers of Castres, Catholic parishes, 1670s–1690s",
+          "ref": "Series GG",
+          "note": "Baptisms in the years of his likely birth; coverage of individual parishes has gaps and should be checked.",
+          "match": [
+            "Castres parish registers"
+          ]
+        },
+        {
+          "name": "Cordeliers d'Albi (Franciscan convent)",
+          "ref": "Series H",
+          "note": "Records of the convent in the archiepiscopal city that may correspond to the one in the Memoirs, useful for tracing a superior transferred from another house.",
+          "match": [
+            "Cordeliers d'Albi"
+          ]
+        },
+        {
+          "name": "Collège de Castres",
+          "ref": "Series D",
+          "note": "School records, relevant to his account of early schooling.",
+          "match": [
+            "Collège de Castres"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "Lambeth Palace Library, London",
+      "collection": "Tenison papers, MS 954: Formosan alphabet and related miscellany, 1703–04",
+      "url": "https://archives.lambethpalacelibrary.org.uk/",
+      "digitized": "partial",
+      "note": "Papers of Archbishop Thomas Tenison, one of his early patrons, include items on the supposed Formosan script; some are on the library's image site, which sits behind an access check.",
+      "aliases": [
+        "Lambeth Palace Library",
+        "Lambeth"
+      ],
+      "holdings": [
+        {
+          "name": "Table of letters of the supposed Formosan alphabet, 1704",
+          "ref": "MS 954.025",
+          "url": "https://images.lambethpalacelibrary.org.uk/luna/servlet/detail/LPLIBLPL~17~17~25635~105798",
+          "note": "Shows how the invented script was presented to English readers.",
+          "match": [
+            "Formosan alphabet"
+          ]
+        },
+        {
+          "name": "Miscellany item dated 2 October 1703",
+          "ref": "MS 954.027e",
+          "url": "https://images.lambethpalacelibrary.org.uk/luna/servlet/detail/LPLIBLPL~17~17~25750~105803",
+          "note": "Undescribed item in the same group, dated to the months before the Description appeared.",
+          "match": [
+            "MS 954"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "Internet Archive, San Francisco",
+      "collection": "Digitized editions of Psalmanazar's works and periodicals",
+      "url": "https://archive.org/details/memoirsofcommonl00psal",
+      "digitized": "full",
+      "note": "Full text of the 1704 and 1705 Description, the 1764 and 1765 Memoirs, the French edition with d'Amalvy, and the Gentleman's Magazine for 1838.",
+      "aliases": [
+        "Internet Archive"
+      ],
+      "holdings": [
+        {
+          "name": "Memoirs of **** (1764 edition)",
+          "url": "https://archive.org/details/bim_eighteenth-century_memoirs-of-commonl_psalmanazar-george_1764",
+          "note": "Primary source for every claim about his early life.",
+          "match": [
+            "Memoirs"
+          ]
+        },
+        {
+          "name": "Description de l'isle Formosa, 1705, with d'Amalvy's Éclaircissemens (1706)",
+          "url": "https://archive.org/details/psamanazar-description-de-formose-1705-fr",
+          "note": "French edition bound with the Sluys pastor's account.",
+          "match": [
+            "Éclaircissemens"
+          ]
+        },
+        {
+          "name": "The Gentleman's Magazine, October 1838",
+          "url": "https://archive.org/details/sim_gentlemans-magazine_1838-10_10",
+          "note": "Contains the letter reporting traces of Psalmanazar at Castres, on page 380.",
+          "match": [
+            "Roche"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "Hertfordshire Archives and Local Studies, Hertford",
+      "collection": "Sarah Cowper's miscellany begun in 1700 (reference D/EP F44), reported to include material on Psalmanazar",
+      "url": "https://www.hertfordshire.gov.uk/archives",
+      "digitized": "none",
+      "note": "A contemporary London diarist's commonplace book that may record how he was discussed in 1703–04; reported in a catalogue description and not checked here.",
+      "aliases": [
+        "Hertfordshire Archives"
+      ]
+    },
+    {
+      "repository": "Landeshauptarchiv Schwerin (Mecklenburg state archives)",
+      "collection": "Mecklenburg military records, including muster lists for troops in the Low Countries in 1703",
+      "note": "Records of Mecklenburg troops in Dutch service may identify the regiment he joined at Sluys in 1703 and give a name and age; the link to his regiment is unconfirmed.",
+      "aliases": [
+        "Landeshauptarchiv Schwerin"
+      ],
+      "digitized": "none"
+    }
+  ],
+  "provenance": {
+    "drafted_by": "Claude Sonnet 5.5",
+    "drafted_on": "2026-12-01",
+    "compiled_by": "Claude Sonnet 5.5",
+    "compiled_on": "2026-12-01",
+    "needs_on": "2026-12-01",
+    "suggested_by": "Claude Opus 5.5",
+    "reviewed_by": null
+  }
+}

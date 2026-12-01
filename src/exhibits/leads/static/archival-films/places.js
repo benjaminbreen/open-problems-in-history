@@ -1,0 +1,38 @@
+export const places = [
+  {
+    id: "berlin",
+    name: "Berlin",
+    lon: 13.405,
+    lat: 52.52,
+    symbol: "primary",
+    section: "#beauvoir",
+    info: "December 2, 1948 · Simone de Beauvoir and Jean-Paul Sartre walking through postwar ruins and visiting the Hebbel-Theater (INA AFE00000053, filed under Sartre alone).",
+  },
+  {
+    id: "moscow",
+    name: "Moscow",
+    lon: 37.6173,
+    lat: 55.7558,
+    symbol: "primary",
+    section: "#mckay",
+    info: "Three RGAKFD 35mm reels: Claude McKay and Max Eastman at the Fourth Comintern Congress (Nov.–Dec. 1922, film-193087), Isaac Babel at Eduard Bagritsky’s funeral (Feb. 18, 1934, film-56091), and Simone de Beauvoir with Sartre at the Bolshoi and Mossovet Theatres (Nov. 1955, film-10247).",
+  },
+  {
+    id: "washington",
+    name: "Washington, D.C.",
+    lon: -77.0369,
+    lat: 38.9072,
+    symbol: "primary",
+    section: "#dubois",
+    info: "June 23, 1960 · W. E. B. Du Bois and Shirley Graham Du Bois at the Soviet Embassy for his International Lenin Peace Prize ceremony (RGAKFD film-37590 in 2K and sound newsreel film-10909).",
+  },
+  {
+    id: "paris",
+    name: "Paris",
+    lon: 2.3522,
+    lat: 48.8566,
+    symbol: "anchor",
+    section: "#dubois",
+    info: "April 28, 1949 (offline vault lead) · Unstreamed French newsreel catalogued at INA (AFE00003928) showing W. E. B. Du Bois delivering his World Peace Congress speech at Salle Pleyel.",
+  },
+];

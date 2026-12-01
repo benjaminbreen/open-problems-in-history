@@ -1,0 +1,36 @@
+{
+  "image": "/shared/maps/world.webp",
+  "bounds": [
+    -180,
+    -76,
+    180,
+    84
+  ],
+  "extent": [
+    -180,
+    -76,
+    180,
+    84
+  ],
+  "world": true,
+  "labels": [
+    {
+      "name": "Pacific Ocean",
+      "lon": -130,
+      "lat": 1,
+      "kind": "water"
+    },
+    {
+      "name": "Atlantic Ocean",
+      "lon": -32,
+      "lat": 12,
+      "kind": "water"
+    },
+    {
+      "name": "Indian Ocean",
+      "lon": 77,
+      "lat": -23,
+      "kind": "water"
+    }
+  ]
+}

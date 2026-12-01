@@ -1,0 +1,289 @@
+{
+  "id": "mkultra-subprojects",
+  "title": "Who ran the MKULTRA subprojects that remain unattributed?",
+  "short": "The CIA's MKULTRA program ran about 149 numbered subprojects. Many surviving files name only an institution, or no researcher, so who did the work remains partly unknown.",
+  "region": "Global",
+  "field": "Science & knowledge",
+  "start": 1953,
+  "end": 1973,
+  "related": [
+    "addiction-memoirs"
+  ],
+  "leads": [],
+  "flags": [
+    "digitization"
+  ],
+  "needs": [
+    {
+      "who": "archivists",
+      "ask": "Compile a register of the numbered subprojects with file identifiers, dates, funding conduits and published attributions, and advise on mandatory declassification review of redacted names now public."
+    },
+    {
+      "who": "computational-linguists",
+      "ask": "Build entity matching across OCR of redacted CIA files, grant acknowledgements, university budgets and period newspapers, with error rates reported for each proposed match."
+    },
+    {
+      "who": "economists",
+      "ask": "Reconstruct the funding conduits and payment schedules in the financial records, and test whether amounts, dates and payees identify the same grant in university and foundation accounts."
+    }
+  ],
+  "matters": "MKULTRA is the main evidence for how Cold War intelligence agencies funded research in psychology, psychiatry, pharmacology and the social sciences, often through foundations that concealed the sponsor. Which individuals and institutions took part, and whether they knew the source of the money, bears on research ethics, on the history of informed consent and on claims about what the program did and did not do. Public debate often rests on a handful of well-known cases, while the surviving record covers many more.",
+  "stuck": "CIA Director Richard Helms ordered the program's files destroyed in 1973. In 1977 roughly 20,000 financial documents, which had been stored separately, were found and released with the names of institutions and researchers redacted. At the August 1977 Senate hearing the CIA counted 149 subprojects and described work at dozens of universities, hospitals and prisons without naming most of them. Marks (1979) and later researchers identified many participants from interviews, grant acknowledgements and publications, but the identifications are scattered across books and articles, vary in strength and are rarely checked against one another. No published register gathers these identifications, so how many subprojects still lack a named researcher has not been established, and the answer depends on what counts as an attribution.",
+  "solved": "A public register of all numbered subprojects that gives, for each, the participating institution and individual researchers where they can be named, the document or publication supporting each attribution, a stated degree of confidence, and whether the record shows the researcher knew the CIA was the sponsor.",
+  "approach": [
+    "Begin with what has been published. The 1977 hearing record, Marks (1979), Price (2007, 2016), Kinzer (2019) and the 2024 National Security Archive and ProQuest collection name many participants. Record each attribution with its source, so that agreement and disagreement among them can be seen.",
+    "For each subproject, extract from the CIA files the dates, amounts, equipment, stated aims and any institution named in the 1977 notification register. Search these details against grant acknowledgements in journal articles, university budgets, annual reports and period newspapers, treating each match as a claim with a grade of evidence.",
+    "Keep three questions apart: who performed the work, who received the money, and who knew the CIA was the source. The CIA's own labels for witting and unwitting participants, and inferences from the length of a redaction, are not sufficient evidence for any of these.",
+    "Newspaper, grant and university records can now be searched together with the OCR of the declassified files, which makes it practical to test every subproject rather than a few famous ones. Each proposed attribution should be reviewed by a historian before publication, since some published identifications rest on weaker evidence than their wording suggests.",
+    "Where a name is now public through other sources, a mandatory declassification review request may allow the redaction in the CIA file to be lifted, which would give a firm documentary anchor."
+  ],
+  "existing": [
+    {
+      "year": 1977,
+      "authors": "U.S. Senate, Select Committee on Intelligence, and Subcommittee on Health and Scientific Research of the Committee on Human Resources",
+      "title": "Project MKULTRA, the CIA's Program of Research in Behavioral Modification",
+      "venue": "Joint hearing, 95th Congress, 1st session, 3 August 1977. Washington, DC: U.S. Government Printing Office",
+      "url": "https://www.intelligence.senate.gov/sites/default/files/hearings/95mkultra.pdf",
+      "note": "Hearing record in which the CIA described the 149 subprojects and the discovery of the financial documents, with institutions and researchers largely unnamed."
+    },
+    {
+      "year": 1979,
+      "authors": "John Marks",
+      "title": "The Search for the \"Manchurian Candidate\": The CIA and Mind Control",
+      "venue": "New York: Times Books (W. W. Norton edition 1991)",
+      "url": "https://openlibrary.org/works/OL4097029W",
+      "note": "First book-length account, built on Freedom of Information Act releases and interviews, which identified many researchers whose names were redacted."
+    },
+    {
+      "year": 1985,
+      "authors": "Martin A. Lee and Bruce Shlain",
+      "title": "Acid Dreams: The CIA, LSD, and the Sixties Rebellion",
+      "venue": "New York: Grove Press",
+      "url": "https://openlibrary.org/works/OL3353966W",
+      "note": "Social history of LSD that traces the CIA's drug research programs and the people who moved between them and the counterculture."
+    },
+    {
+      "year": 1988,
+      "authors": "Anne Collins",
+      "title": "In the Sleep Room: The Story of the CIA Brainwashing Experiments in Canada",
+      "venue": "Toronto: Lester and Orpen Dennys",
+      "url": "https://openlibrary.org/works/OL4820443W",
+      "note": "Account of Ewen Cameron's work at the Allan Memorial Institute, Montreal, and of patients who later sued."
+    },
+    {
+      "year": 2006,
+      "authors": "Alfred W. McCoy",
+      "title": "A Question of Torture: CIA Interrogation, from the Cold War to the War on Terror",
+      "venue": "New York: Metropolitan Books",
+      "url": "https://openlibrary.org/works/OL4479152W",
+      "note": "Argues that CIA-funded research on sensory deprivation and stress, including work at universities, shaped later interrogation doctrine."
+    },
+    {
+      "year": 2007,
+      "authors": "David H. Price",
+      "title": "Buying a piece of anthropology, Part 1: Human Ecology and unwitting anthropological research for the CIA",
+      "venue": "Anthropology Today 23 (3): 8–13",
+      "url": "https://doi.org/10.1111/j.1467-8322.2007.00510.x",
+      "note": "Documents anthropologists who received money from the Human Ecology Fund without, on the evidence, knowing the CIA was its source."
+    },
+    {
+      "year": 2007,
+      "authors": "David H. Price",
+      "title": "Buying a piece of anthropology, Part 2: The CIA and our tortured past",
+      "venue": "Anthropology Today 23 (5): 17–22",
+      "url": "https://doi.org/10.1111/j.1467-8322.2007.00537.x",
+      "note": "Continues the account of CIA funding fronts and their effect on social-science research."
+    },
+    {
+      "year": 2009,
+      "authors": "H. P. Albarelli Jr.",
+      "title": "A Terrible Mistake: The Murder of Frank Olson and the CIA's Secret Cold War Experiments",
+      "venue": "Walterville, OR: Trine Day",
+      "url": "https://openlibrary.org/works/OL9772660W",
+      "note": "Detailed account of the 1953 death of Frank Olson and of related experiments; its conclusions about the death are disputed."
+    },
+    {
+      "year": 2011,
+      "authors": "Rebecca Lemov",
+      "title": "Brainwashing's Avatar: The Curious Career of Dr. Ewen Cameron",
+      "venue": "Grey Room 45: 61–87",
+      "url": "https://doi.org/10.1162/grey_a_00050",
+      "note": "Places Cameron's CIA-funded research in the wider history of brainwashing and psychiatric technique."
+    },
+    {
+      "year": 2016,
+      "authors": "David H. Price",
+      "title": "Cold War Anthropology: The CIA, the Pentagon, and the Growth of Dual Use Anthropology",
+      "venue": "Durham, NC: Duke University Press",
+      "url": "https://doi.org/10.1215/9780822374381",
+      "note": "Chapters on CIA funding fronts and unwitting collaborators examine individual grantees and the foundations that passed the money on."
+    },
+    {
+      "year": 2019,
+      "authors": "Stephen Kinzer",
+      "title": "Poisoner in Chief: Sidney Gottlieb and the CIA Search for Mind Control",
+      "venue": "New York: Henry Holt",
+      "url": "https://openlibrary.org/works/OL20128058W",
+      "note": "Biography of the official who ran MKULTRA, with accounts of several subprojects and their participants."
+    },
+    {
+      "year": 2024,
+      "authors": "National Security Archive and ProQuest",
+      "title": "CIA and the Behavioral Sciences: Mind Control, Drug Experiments and MKULTRA",
+      "venue": "Digital document collection of more than 1,200 records",
+      "url": "https://nsarchive.gwu.edu/briefing-book/dnsa-intelligence/2024-12-23/cia-behavior-control-experiments-focus-new-scholarly",
+      "note": "Collection built largely from the Freedom of Information Act records assembled by Marks, many with his handwritten annotations."
+    }
+  ],
+  "archives": [
+    {
+      "repository": "CIA Freedom of Information Act Electronic Reading Room, Washington, DC",
+      "collection": "MKULTRA collection: numbered subproject files, financial records and 1977 notification documents",
+      "url": "https://www.cia.gov/readingroom/collection/mkultra",
+      "digitized": "full",
+      "note": "Scanned release of the surviving financial and administrative files; names of many institutions and researchers remain redacted, and the site requires JavaScript.",
+      "aliases": [
+        "CIA Reading Room",
+        "CIA FOIA Reading Room",
+        "CIA's Freedom of Information Act Reading Room"
+      ],
+      "holdings": [
+        {
+          "name": "MKULTRA collection page",
+          "url": "https://www.cia.gov/readingroom/collection/mkultra",
+          "note": "Entry point to the digitized subproject files and associated documents.",
+          "match": [
+            "MKULTRA collection"
+          ]
+        },
+        {
+          "name": "CIA Reading Room search for MKULTRA",
+          "url": "https://www.cia.gov/readingroom/search/site/mkultra",
+          "note": "Full-text search across released documents, including files outside the main collection.",
+          "match": [
+            "CIA search of MKULTRA"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "The Black Vault, Internet",
+      "collection": "CIA MKULTRA collection: 1990s-2000s CD-ROM release converted to text-searchable PDF files",
+      "url": "https://theblackvault.com/documentarchive/cia-mkultra-collection",
+      "digitized": "full",
+      "note": "Private mirror of the CD-ROM release with an index; the site says some pages of the original release are missing, so comparison with the CIA's own copy is advisable.",
+      "aliases": [
+        "The Black Vault",
+        "Black Vault"
+      ]
+    },
+    {
+      "repository": "National Security Archive, George Washington University, Washington, DC",
+      "collection": "John Marks papers and FOIA documents; ProQuest collection CIA and the Behavioral Sciences: Mind Control, Drug Experiments and MKULTRA",
+      "url": "https://nsarchive.gwu.edu/briefing-book/dnsa-intelligence/2024-12-23/cia-behavior-control-experiments-focus-new-scholarly",
+      "digitized": "partial",
+      "note": "Marks donated his FOIA documents and research papers; the 2024 ProQuest collection of more than 1,200 records is subscription-based.",
+      "aliases": [
+        "National Security Archive"
+      ],
+      "holdings": [
+        {
+          "name": "CIA and the Behavioral Sciences: Mind Control, Drug Experiments and MKULTRA (ProQuest)",
+          "url": "https://nsarchive.gwu.edu/briefing-book/dnsa-intelligence/2024-12-23/cia-behavior-control-experiments-focus-new-scholarly",
+          "note": "Describes the collection and its sources, including Marks's annotated copies.",
+          "match": [
+            "ProQuest collection"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "National Archives and Records Administration, Washington, DC",
+      "collection": "Record Group 46, Records of the U.S. Senate: Select Committee to Study Governmental Operations with Respect to Intelligence Activities (Church Committee), about 105 linear feet, 1958–76",
+      "url": "https://www.archives.gov/research/guide-fed-records/groups/046.html",
+      "digitized": "none",
+      "note": "Committee files from the 1975–76 investigation that preceded the 1977 hearing; the finding aid describes the series, and access to unprocessed material may be restricted.",
+      "aliases": [
+        "NARA",
+        "National Archives"
+      ],
+      "holdings": [
+        {
+          "name": "Church Committee records (Record Group 46)",
+          "ref": "RG 46",
+          "url": "https://www.archives.gov/research/guide-fed-records/groups/046.html",
+          "note": "Guide entry giving extent and dates of the committee's records.",
+          "match": [
+            "Church Committee"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "Weill Cornell Medicine, Medical Center Archives, New York",
+      "collection": "Records of the Division of Human Ecology, Cornell University Medical College; Harold G. Wolff papers, including Society for the Investigation of Human Ecology reports and correspondence",
+      "url": "https://library.weill.cornell.edu/archives",
+      "digitized": "none",
+      "note": "Catalogue descriptions report annual reports, proposals and correspondence of the Society for the Investigation of Human Ecology (1954–61) in the Wolff papers, box 6; the online finding aids returned errors to automated requests, so confirm them directly.",
+      "aliases": [
+        "Weill Cornell Medical Center Archives",
+        "Society for the Investigation of Human Ecology"
+      ],
+      "holdings": [
+        {
+          "name": "Records of the Division of Human Ecology, Cornell University Medical College",
+          "ref": "US-NNCORMA-RG02-SG004-005",
+          "note": "One box, 1956–74, reported to include research funded by the Society for the Investigation of Human Ecology.",
+          "match": [
+            "Division of Human Ecology"
+          ]
+        },
+        {
+          "name": "Harold Wolff, MD Papers",
+          "ref": "US-NNCORMA-RGPPM-067",
+          "note": "26 boxes, with Society for the Investigation of Human Ecology annual reports (1957–61) and proposals and correspondence (1954–61) in box 6.",
+          "match": [
+            "Wolff papers"
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "Princeton University Archives, Seeley G. Mudd Manuscript Library, Princeton, NJ",
+      "collection": "University statements and records on MKULTRA subprojects at Princeton, published 2025",
+      "url": "https://universityarchives.princeton.edu/2025/10/the-cias-quest-for-mind-control-piecing-together-project-mk-ultra-and-its-princeton-connections-part-ii-mk-ultra-at-princeton-university",
+      "digitized": "partial",
+      "note": "An example of a grantee university publishing its own records: the post reports the CIA's 1977 notification to Princeton and payments of $4,075 in 1953 and 1958 for work by two affiliated individuals.",
+      "aliases": [
+        "Princeton University Archives"
+      ]
+    },
+    {
+      "repository": "Internet Archive, San Francisco",
+      "collection": "Mirror of CIA MKULTRA document scans, one item per released document (identifiers of the form DOC_00000nnnnn)",
+      "url": "https://archive.org/details/DOC_0000017461",
+      "digitized": "full",
+      "note": "Individual released documents with OCR text, useful for bulk text search alongside the CIA's own copies.",
+      "holdings": [
+        {
+          "name": "MKULTRA DOC_0000017461",
+          "ref": "DOC_0000017461",
+          "url": "https://archive.org/details/DOC_0000017461",
+          "note": "Example of one released subproject document with full-text OCR.",
+          "match": [
+            "DOC_0000017461"
+          ]
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "drafted_by": "Claude Sonnet 5.5",
+    "drafted_on": "2026-12-01",
+    "compiled_by": "Claude Sonnet 5.5",
+    "compiled_on": "2026-12-01",
+    "needs_on": "2026-12-01",
+    "suggested_by": "Claude Opus 5.5",
+    "reviewed_by": null
+  }
+}

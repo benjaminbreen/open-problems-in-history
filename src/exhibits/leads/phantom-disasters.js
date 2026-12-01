@@ -1,10 +1,30 @@
 import { notedPassages } from "../../lib/lead-notes.js";
 import { leadByline } from "../../render.js";
 
+import { atlasFigure, atlasCredits } from "../../lib/atlas-figure.js";
+import detail from "../../../assets/shared/maps/pays-aix.json" with { type: "json" };
+import alps from "../../../assets/shared/maps/alps-provence.json" with { type: "json" };
+import france from "../../../assets/shared/maps/southern-france.json" with { type: "json" };
+import { stages } from "./static/phantom-disasters/lambesc.js";
+
 export const phantomTitle = "Disasters that never happened";
 export const phantomDescription = "How a 1786 hiking trip entered the Smithsonian catalogue as a confirmed volcanic eruption, a 1934 Italian town suffered an earthquake in 1248, and 145,784 duplicate deaths leaked into public charts—and what happens when AI agents check global hazard databases back against the original historical pages.";
 
 const media = "/media/leads/phantom-disasters";
+
+function lambescMap() {
+  const overview = { ...france.overview, extent: [-6, 40.5, 17.8, 51.8], name: "western Europe", title: "Western Europe" };
+  const controls = `<div class="atlas-filters" role="group" aria-label="Place named in each account">${stages.map((stage, i) =>
+    `<button type="button" data-stage="${i}" aria-pressed="${i === 0}">${stage.tab}</button>`).join("")}</div>`;
+  return `<section id="lambesc-map" aria-labelledby="lambesc-map-title">${atlasFigure({
+    title: "How a rockfall came to be placed at Lambesc", titleId: "lambesc-map-title",
+    region: { ...alps, overview, detail }, places: [], finder: false, areas: stages[0].areas,
+    description: "Successive locations assigned to the rockfall of 1227. Shading shows the region named by the selected writer.",
+    controls, legend: [],
+    credits: `The shaded shapes are approximate regions named by the compilers. The final point uses the coordinates in <a href="${stages.at(-1).source}">NOAA entry 455</a>. The overview shows modern France. ${atlasCredits}`,
+  })}<div class="lambesc-notes" aria-live="polite">${stages.map((stage, i) =>
+    `<p data-stage-note="${i}"${i ? " hidden" : ""}><strong>${stage.author}.</strong> ${stage.note}${stage.source ? ` <a href="${stage.source}">Read the entry.</a>` : ""}</p>`).join("")}</div></section>`;
+}
 
 function ghostTracerExhibit() {
   return `
@@ -192,7 +212,7 @@ export function phantomHTML() {
         <p>Check the original books and newspapers behind those rows, and a different picture emerges. Pre-1900 rows often behave less like instrument readings than like medieval manuscripts, full of scribal slips, bad translations, and old almanac rumors passed from book to book:${ref}</p>
         <ul class="ghost-trio">
           <li><strong>An earthquake in a town that did not exist yet.</strong> NOAA records a 1248 earthquake killing 9,000 people in <em>Sabaudia, Italy</em>. The actual disaster was a limestone rockfall on Mont Granier in Alpine Savoy (<em>Sabaudia</em> in Latin)—a landslide in France that was matched to a coastal Italian town founded by Benito Mussolini in 1934.</li>
-          <li><strong>A morning hike recorded as a “confirmed eruption.”</strong> The Smithsonian catalogue lists Mount Merapi in Java as erupting on 17 July 1786 (<code>#15865</code>). In the original 1792 Dutch account by army engineer François van Boekhold, 17 July is simply the morning he left Salatiga to climb the mountain. At the top he saw ordinary burning sulfur and remarked that with proper gear one could walk close enough to toss a stone into the vent.</li>
+          <li><strong>A morning hike recorded as a “confirmed eruption.”</strong> The Smithsonian catalogue lists Mount Merapi in Java as erupting on 17 July 1786 (<code>#15865</code>). In the <a href="${media}/boekhold-1786-p8.webp">original 1792 Dutch account</a> by army engineer François van Boekhold, 17 July is simply the morning he left Salatiga to climb the mountain. At the top he saw ordinary burning sulfur and remarked that with proper gear one could walk close enough to toss a stone into the vent.</li>
           <li><strong>145,784 duplicate deaths leaked into public charts.</strong> NOAA’s curators do mark duplicate earthquakes inside their records. Yet NOAA’s bulk download API omits that duplicate flag completely, and 18 flagged rows still keep their death tolls. As a result, Our World in Data counts 145,784 deaths on rows NOAA itself marked as duplicates—doubling Italy’s 1693 Sicily disaster to 120,000 deaths and keeping a non-existent 1668 Izmir earthquake with 17,500 fatalities.</li>
         </ul>
       `,
@@ -229,6 +249,7 @@ export function phantomHTML() {
       `,
       note: `The Lambesc chain runs from Aventinus’s 1227 Alpine rockfall (“in Salviorum gente”) → Karl von Hoff (Rhône) → Alexis Perrey (Pays d’Aix) → Robert Mallet (5,000 killed) → John Milne (Aix) → Rothé and Montandon → NOAA “Lambesc.” Each copyist added precision the original chronicle never supported.`,
     },
+    { id: "lambesc-catalogues", wide: true, body: lambescMap },
     {
       id: "scoreboard-section",
       wide: true,

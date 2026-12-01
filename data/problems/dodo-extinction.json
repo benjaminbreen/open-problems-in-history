@@ -1,0 +1,230 @@
+{
+  "id": "dodo-extinction",
+  "title": "When did the dodo become extinct?",
+  "short": "The last undisputed sighting of a dodo on Mauritius is dated 1662, but later Dutch reports of birds called dodaarsen put the date anywhere up to about 1690.",
+  "region": "Indian Ocean",
+  "field": "Science & knowledge",
+  "start": 1598,
+  "end": 1700,
+  "related": [
+    "thylacine"
+  ],
+  "leads": [
+    "dodo-journal"
+  ],
+  "flags": [
+    "digitization",
+    "science"
+  ],
+  "needs": [
+    {
+      "who": "archivists",
+      "ask": "Locate and image the Cape Town copies of Isaac Lamotius's Mauritius journals for 1685–1688 and the related dossiers, and say which series and shelfmarks hold them."
+    },
+    {
+      "who": "philologists",
+      "ask": "Transcribe every passage using dodo, dodaers, dodaarsen or related names in the 1670s and 1680s records, with context on the writers' knowledge of the bird and of the red hen."
+    },
+    {
+      "who": "statisticians",
+      "ask": "Recompute the extinction date from a full sighting table, treating each record as reliable, doubtful or unusable, and publish how the estimate changes with those choices."
+    },
+    {
+      "who": "archaeologists",
+      "ask": "Compare dated dodo and red hen bones from Mare aux Songes and other deposits with the written record, and state what radiocarbon dating can and cannot resolve for the late 1600s."
+    }
+  ],
+  "matters": "The dodo is the standard example of a species lost to human activity, and its date of extinction is used in teaching and in statistical work on extinction. Estimates from sighting records, such as Roberts and Solow (2003), depend on which records are accepted as true dodos. If the 1680s reports are genuine, the bird survived on the main island for some 20 years after the last agreed sighting. If they refer to the red hen, the dodo disappeared unobserved, probably before the Dutch resettled the island in 1664. The answer also bears on how quickly introduced pigs and hunting removed the island's large flightless birds.",
+  "stuck": "No description of the birds called dodaarsen in the 1680s survives, so the records cannot show whether the writers meant dodos or red hens. The writers were educated men who may have known the dodo, but the name was also applied to the red hen by 1681 at the latest (Cheke and Parish 2020). The late entries were found in manuscript journals and few have been transcribed in full, and the Cape Town copies lie outside the digitized VOC transcriptions. Sighting-record methods give a different date for each choice of which reports to count, and Cheke (2014) and Cheke and Parish (2020) argue that the records are too few and too uncertain in identity to support them.",
+  "solved": "A published table of every dated dodo and red hen record from 1598 to 1700, transcribed from the manuscripts and checked against images, in which each entry is assigned to one bird on stated grounds; or dated bones or a description in an unread source that settles which bird the 1680s hunters brought in.",
+  "approach": [
+    "Start from the human scholarship: Cheke (1987) and Cheke and Parish (2020) argue that the dodo was gone from the mainland by the 1660s; Hume (2006), Hume, Martill and Dewdney (2004) and Jackson (2013) argue that records of the 1670s and 1680s are true dodos; Roberts and Solow (2003) supply the statistical framework.",
+    "Build a single table of all dated records from 1598 to 1700, including the English and French accounts, and mark which are in print and which exist only in manuscript. The 1685–1688 entries in Lamotius's journals are counted by Den Hengst (2009) and Parish (2013) at about 20 birds on seven occasions.",
+    "Use the GLOBALISE transcriptions of the Nationaal Archief VOC archive to search Mauritius volumes for any further mention of the dodo or red hen. These transcriptions cover the copies sent to the Netherlands, so they do not test the Cape Town copies in which the 1685–1688 entries were found. A keyword search of Mauritius pages for 1655–1702 can still be used to check for variant spellings and unnamed large birds, and a null result should be recorded as one.",
+    "Rerun the sighting-record estimates with each disputed record in and out, and publish the resulting range of dates rather than one figure.",
+    "Collaboration is needed for two steps. Cape Town archivists would need to help locate and image the Lamotius journals. Palaeontologists working on the Mare aux Songes deposit could advise on whether bone dating can distinguish the 1660s from the 1680s, which it is unlikely to do."
+  ],
+  "existing": [
+    {
+      "year": 1987,
+      "authors": "Anthony S. Cheke",
+      "title": "An ecological history of the Mascarene Islands, with particular reference to extinctions and introductions of land vertebrates",
+      "venue": "In A. W. Diamond (ed.), Studies of Mascarene Island Birds. Cambridge: Cambridge University Press: 5–89",
+      "url": "https://doi.org/10.1017/cbo9780511735769.003",
+      "note": "Reassessed the written record of Mauritius and treated the 1681 report as probably referring to the red hen, which left Evertsz's 1662 sighting as the last."
+    },
+    {
+      "year": 2003,
+      "authors": "David L. Roberts and Andrew R. Solow",
+      "title": "When did the dodo become extinct?",
+      "venue": "Nature 426 (6964): 245",
+      "url": "https://doi.org/10.1038/426245a",
+      "note": "Applied a statistical test to the sighting record and estimated that the dodo survived until about 1690, with a wide 95 per cent interval."
+    },
+    {
+      "year": 2004,
+      "authors": "Julian P. Hume, David Martill and Chris Dewdney",
+      "title": "Dutch diaries and the demise of the dodo",
+      "venue": "Nature 429 (6992)",
+      "url": "https://doi.org/10.1038/nature02688",
+      "note": "Used Lamotius's records of hunting bags to argue that dodos were taken for at least 26 years after 1662, and calculated a date close to that of Roberts and Solow with a narrower interval."
+    },
+    {
+      "year": 2006,
+      "authors": "Anthony S. Cheke",
+      "title": "Establishing extinction dates: the curious case of the Dodo Raphus cucullatus and the Red Hen Aphanapteryx bonasia",
+      "venue": "Ibis 148 (1): 155–158",
+      "url": "https://doi.org/10.1111/j.1474-919x.2006.00478.x",
+      "note": "Argued that the late dodo reports are probably red hens and that extinction dates should not rest on records whose identity is uncertain."
+    },
+    {
+      "year": 2006,
+      "authors": "Julian P. Hume",
+      "title": "The history of the Dodo Raphus cucullatus and the penguin of Mauritius",
+      "venue": "Historical Biology 18 (2): 69–93",
+      "url": "https://doi.org/10.1080/08912960600639400",
+      "note": "Reviewed the historical accounts of the dodo and of the Mauritian penguin."
+    },
+    {
+      "year": 2008,
+      "authors": "Anthony S. Cheke and Julian P. Hume",
+      "title": "Lost Land of the Dodo: An Ecological History of Mauritius, Réunion and Rodrigues",
+      "venue": "London: T. & A. D. Poyser (Bloomsbury edition 2010)",
+      "url": "https://doi.org/10.5040/9781472597656",
+      "note": "Book-length history of the islands' wildlife and of the written sources for it, with the competing readings of the late records."
+    },
+    {
+      "year": 2009,
+      "authors": "Kenneth F. Rijsdijk, Julian P. Hume, Frans Bunnik and others",
+      "title": "Mid-Holocene vertebrate bone Concentration-Lagerstätte on oceanic island Mauritius provides a window into the ecosystem of the Dodo (Raphus cucullatus)",
+      "venue": "Quaternary Science Reviews 28 (1–2): 14–24",
+      "url": "https://doi.org/10.1016/j.quascirev.2008.09.018",
+      "note": "Described the Mare aux Songes deposit, which has yielded the main sample of dodo bones and is the principal source of physical evidence for the species."
+    },
+    {
+      "year": 2009,
+      "authors": "J. Den Hengst",
+      "title": "The dodo and scientific fantasies: durable myths of a tough bird",
+      "venue": "Archives of Natural History 36 (1): 136–145",
+      "url": "https://doi.org/10.3366/e0260954108000697",
+      "note": "Discusses the dodo literature; Cheke and Parish (2020) cite it for a count of the 1685–1688 dodaarsen records."
+    },
+    {
+      "year": 2013,
+      "authors": "Jolyon C. Parish",
+      "title": "The Dodo and the Solitaire: A Natural History",
+      "venue": "Bloomington: Indiana University Press",
+      "url": "https://doi.org/10.2979/4999.0",
+      "note": "Natural history of both birds, including the historical records on which their last sightings rest."
+    },
+    {
+      "year": 2013,
+      "authors": "Andrew Jackson",
+      "title": "Added credence for a late Dodo extinction date",
+      "venue": "Historical Biology 26 (6): 699–701",
+      "url": "https://doi.org/10.1080/08912963.2013.838231",
+      "note": "Short paper arguing for a late extinction date from the later records."
+    },
+    {
+      "year": 2014,
+      "authors": "Anthony S. Cheke",
+      "title": "Speculation, statistics, facts and the Dodo's extinction date",
+      "venue": "Historical Biology 27 (5): 624–633",
+      "url": "https://doi.org/10.1080/08912963.2014.904301",
+      "note": "Replies to the statistical estimates, arguing that the records are too few and their identifications too uncertain to support a late date."
+    },
+    {
+      "year": 2020,
+      "authors": "Anthony S. Cheke and Jolyon C. Parish",
+      "title": "The Dodo and the Red Hen, A Saga of Extinction, Misunderstanding, and Name Transfer: A Review",
+      "venue": "Quaternary 3 (1): 4",
+      "url": "https://doi.org/10.3390/quat3010004",
+      "note": "Re-examined the chronology and concluded that the 1680s dodaarsen were more probably red hens, so that the dodo's extinction went unobserved after a gap in settlement."
+    }
+  ],
+  "archives": [
+    {
+      "repository": "Nationaal Archief, The Hague",
+      "collection": "Archief van de Verenigde Oostindische Compagnie (VOC), 1.04.02: papers received from Mauritius, including journals and day registers kept by the commanders",
+      "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02",
+      "digitized": "full",
+      "note": "Scanned online; the catalogue and viewer are free. The scans can be searched through the GLOBALISE transcriptions.",
+      "aliases": [
+        "Nationaal Archief",
+        "VOC archive"
+      ],
+      "holdings": [
+        {
+          "name": "Ship's journal of April 1615 recording dodeersen brought aboard by hunters",
+          "ref": "VOC 1.04.02, inv. 1059, scan 277",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1059",
+          "note": "The journal treated in the site's Lead exhibit; one of the early dated references to the bird."
+        },
+        {
+          "name": "Journal of Isaac Lamotius, 1677, with hunting returns",
+          "ref": "VOC 1.04.02, inv. 4014",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4014",
+          "note": "Records hunting bags by species, the kind of entry used in Hume, Martill and Dewdney (2004)."
+        },
+        {
+          "name": "Supplies given to the return ship Europa at Mauritius, 1683",
+          "ref": "VOC 1.04.02, inv. 4019",
+          "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4019",
+          "note": "Account of game and livestock supplied to the ship; it lists geese among the unpriced game, and a keyword search found no dodo or red hen in it."
+        }
+      ]
+    },
+    {
+      "repository": "GLOBALISE, Huygens Institute and partners, Amsterdam",
+      "collection": "Handwritten-text-recognition transcriptions of the VOC archive (Generale Missiven and the letters and papers sent to the Netherlands), with a transcriptions viewer",
+      "url": "https://globalise.huygens.knaw.nl/",
+      "digitized": "full",
+      "note": "Makes full-text search possible across some 4.8 million pages; recognition errors in 17th-century hands mean that spelling variants must be searched for.",
+      "aliases": [
+        "GLOBALISE"
+      ]
+    },
+    {
+      "repository": "Western Cape Archives and Records Service, Cape Town",
+      "collection": "VOC records of the Cape, including the Council of Policy and papers on Mauritius, which the Cape administration supervised in the 1680s",
+      "url": "https://docs.globalise.huygens.knaw.nl/tanap/archival-inventories/pdf/CapeTown_1.1.pdf",
+      "digitized": "none",
+      "note": "The link is the TANAP inventory of the Cape Town VOC holdings. Cheke and Parish (2020) place the Lamotius journals that mention dodaarsen among the Cape administration's papers.",
+      "aliases": [
+        "Cape Archives",
+        "Cape Town copies",
+        "Cape Town"
+      ]
+    },
+    {
+      "repository": "National Archives Department, Mauritius",
+      "collection": "Colonial records of Mauritius, Coromandel",
+      "url": "https://nationalarchives.govmu.org/",
+      "digitized": "none",
+      "note": "Holds the island's later colonial records; whether it holds any Dutch-period documents bearing on the dodo has not been confirmed.",
+      "aliases": [
+        "Mauritius Archives"
+      ]
+    },
+    {
+      "repository": "British Library, London",
+      "collection": "Sloane MS 3668: Benjamin Harry's account of Mauritius, 1681",
+      "url": "https://searcharchives.bl.uk/",
+      "digitized": "none",
+      "note": "Contains the last English report of 'Dodos, whose flesh is very hard'; Parish (2013) quotes it from fol. 107r.",
+      "aliases": [
+        "Benjamin Harry",
+        "Sloane MS 3668"
+      ]
+    }
+  ],
+  "provenance": {
+    "drafted_by": "Claude Sonnet 5.5",
+    "drafted_on": "2026-12-01",
+    "compiled_by": "Claude Sonnet 5.5",
+    "compiled_on": "2026-12-01",
+    "needs_on": "2026-12-01",
+    "suggested_by": "Claude Opus 5.5",
+    "reviewed_by": null
+  }
+}
