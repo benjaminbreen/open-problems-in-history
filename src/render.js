@@ -233,12 +233,12 @@ export function rowHTML(ctx, p) {
       <div class="main">
         <a class="ttl" href="/p/${esc(p.id)}">${esc(p.editorial?.metadata?.listingTitle || p.title)}</a>
         ${p.short ? `<p class="short">${esc(p.short)}</p>` : ""}${labels ? `\n        <div class="tags">${labels}</div>` : ""}
-        <div class="m">${[p.field, p.region, period(p)].filter(Boolean).map(esc).join(" · ")}</div>
+        <div class="m">${[p.field, p.region, period(p)].filter(Boolean).map((x) => `<span>${esc(x)}</span>`).join(" · ")}</div>
       </div>
       <span class="c">${esc(p.field)}</span>
       <span class="c">${esc(p.region)}</span>
       <span class="c per">${esc(period(p))}</span>
-      <span class="c com"><button type="button" class="linkbtn" data-comments="${esc(p.id)}" aria-expanded="${!!ctx.open?.has(p.id)}">${commentLabel(ctx, p.id)}</button></span>
+      <span class="c com"><button type="button" class="linkbtn${ncom(ctx, p.id) ? "" : " zero"}" data-comments="${esc(p.id)}" aria-expanded="${!!ctx.open?.has(p.id)}">${commentLabel(ctx, p.id)}</button></span>
       <div class="cbox" data-for="${esc(p.id)}"></div>${breakdown ? `\n      ${breakdown}` : ""}
     </li>`;
 }

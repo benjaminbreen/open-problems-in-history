@@ -98,33 +98,77 @@ function renderList() {
     discussed: "Ordered by number of published comments.",
   };
   const col = (k, label) => `<button type="button" data-sort="${k}" aria-label="${label}" aria-pressed="${view.sort === k}" data-tip="${esc(tips[k])}" aria-description="${esc(tips[k])}">${label}</button>`;
+  // The human column only appears once there are approved human ratings to show.
+  const hasHuman = Object.keys(state.human || {}).length > 0;
+  if (!hasHuman && view.sort === "human") view.sort = "ai";
+  const nh = hasHuman ? "" : " no-human";
   app.innerHTML = `
     <div class="tools">
-      <input type="search" id="q" placeholder="Search problems, authors, archives" value="${esc(view.q)}" aria-label="Search problems">
+      <label class="search"><input type="search" id="q" placeholder="Search problems, authors, archives" value="${esc(view.q)}" aria-label="Search problems" aria-keyshortcuts="/"><kbd aria-hidden="true">/</kbd></label>
       ${seg("show", "Show", [["all", "all"], ["digitization", "digitization"], ["science", "science"], ["decipherment", "decipherment"], ["forensics", "forensics"]])}
-      <span class="count" id="count"></span>
+      <span class="count" id="count" aria-live="polite"></span>
     </div>
     <div class="ranking-tools">
       ${seg("metric", "Rank by", [["historical", "Overall potential"], ["further", "Further research"]])}
       <details class="ranking-help"><summary>How rankings work</summary><div><p>${esc(tips.ai)}</p><p>${esc(tips.human)}</p><a href="/methods#rankings">Read the full method</a></div></details>
       <a href="/rate">Rate the questions</a>
-      <p class="ranking-formula">Chance of a convincing answer × ${outcome} if answered</p>
     </div>
-    <div class="thead" role="group" aria-label="Sort">
-      ${col("ai", "AI rank")}${col("human", "Human rank")}${col("votes", "Votes")}${col("title", "Problem")}${col("field", "Field")}${col("region", "Region")}${col("period", "Period")}${col("discussed", "Comments")}
+    <div class="thead${nh}" role="group" aria-label="Sort">
+      ${col("ai", "AI rank")}${hasHuman ? col("human", "Human rank") : ""}${col("votes", "Votes")}${col("title", "Problem")}${col("field", "Field")}${col("region", "Region")}${col("period", "Period")}${col("discussed", "Comments")}
     </div>
-    <ol class="list" id="list"></ol>`;
+    <ol class="list${nh}" id="list"></ol>`;
   const q = app.querySelector("#q");
   q.addEventListener("input", () => { view.q = q.value; writeURL(); renderRows(); });
+  q.addEventListener("keydown", (e) => {
+    if (e.key !== "Escape") return;
+    if (q.value) { q.value = ""; view.q = ""; writeURL(); renderRows(); } else q.blur();
+  });
   renderRows();
 }
 
 function renderRows() {
   const rows = filtered();
-  app.querySelector("#count").textContent = `${rows.length} ${rows.length === 1 ? "problem" : "problems"}`;
-  app.querySelector("#list").innerHTML = rows.length ? rows.map((p) => rowHTML(ctx(), p)).join("") : `<li class="empty">No problems match.</li>`;
+  // The count only appears while a search or filter is narrowing the list.
+  const narrowed = view.q.trim() || view.show !== "all";
+  app.querySelector("#count").textContent = narrowed && rows.length ? `${rows.length} of ${all().length}` : "";
+  app.querySelector("#list").innerHTML = rows.length ? rows.map((p) => rowHTML(ctx(), p)).join("")
+    : `<li class="empty">Nothing matches${view.q.trim() ? ` “${esc(view.q.trim())}”` : ""}${view.show !== "all" ? ` in ${esc(view.show)}` : ""}. <button type="button" class="linkbtn" data-clear>Show all problems</button></li>`;
+  highlight(view.q);
   for (const id of open) loadComments(id);
 }
+
+// Marks search words in each row's title and summary.
+function highlight(q) {
+  const words = q.toLowerCase().split(/\s+/).filter((w) => w.length > 1);
+  if (!words.length) return;
+  const re = new RegExp(`(${words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})`, "gi");
+  for (const el of app.querySelectorAll("#list .ttl, #list .short")) {
+    const walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while (walk.nextNode()) nodes.push(walk.currentNode);
+    for (const n of nodes) {
+      if (!re.test(n.data)) continue;
+      re.lastIndex = 0;
+      const frag = document.createDocumentFragment();
+      n.data.split(re).forEach((part, i) => {
+        if (!part) return;
+        if (i % 2) { const m = document.createElement("mark"); m.textContent = part; frag.append(m); }
+        else frag.append(part);
+      });
+      n.replaceWith(frag);
+    }
+  }
+}
+
+// "/" jumps to the search box from anywhere on the list.
+document.addEventListener("keydown", (e) => {
+  if (e.key !== "/" || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.target.closest?.("input, textarea, select, [contenteditable]")) return;
+  const q = document.getElementById("q");
+  if (!q) return;
+  e.preventDefault();
+  q.focus(); q.select();
+});
 
 // ---------- comments and proposed approaches ----------
 async function loadComments(id, el = app.querySelector(`.cbox[data-for="${CSS.escape(id)}"]`), kind = "comment") {
@@ -235,6 +279,7 @@ app.addEventListener("click", async (e) => {
     return;
   }
   if (t.dataset.show) { view.show = t.dataset.show; writeURL(); return renderList(); }
+  if (t.dataset.clear != null) { view.q = ""; view.show = "all"; writeURL(); renderList(); return app.querySelector("#q").focus(); }
   if (t.dataset.idea) return toggleIdea(undefined, t.dataset.idea);
   if (t.dataset.share != null) {
     const url = location.origin + location.pathname;
@@ -717,8 +762,14 @@ function internal(a, e) {
     && !/\.[a-z0-9]+$/i.test(a.pathname) && !a.pathname.startsWith("/api") && !a.pathname.startsWith("/data");
 }
 
+// Each history entry remembers its scroll position, so Back from a problem
+// returns to the same place in the list.
+history.scrollRestoration = "manual";
 function go(path) {
-  if (path !== location.pathname + location.search) history.pushState(null, "", path);
+  if (path !== location.pathname + location.search) {
+    history.replaceState({ ...history.state, y: scrollY }, "");
+    history.pushState(null, "", path);
+  }
   window.scrollTo(0, 0);
   route();
 }
@@ -727,7 +778,7 @@ document.addEventListener("click", (e) => {
   const a = e.target.closest("header a, footer a");
   if (a && internal(a, e)) { e.preventDefault(); go(a.pathname); }
 });
-window.addEventListener("popstate", route);
+window.addEventListener("popstate", () => { route(); window.scrollTo(0, history.state?.y ?? 0); });
 
 document.querySelector(".mode").addEventListener("click", () => {
   const dark = getComputedStyle(document.documentElement).colorScheme === "dark";
