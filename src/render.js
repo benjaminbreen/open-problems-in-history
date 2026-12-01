@@ -231,7 +231,7 @@ export function rowHTML(ctx, p) {
       ${rankCell("human", ctx.human?.[p.id], metric)}
       ${voteBox(ctx, p.id)}
       <div class="main">
-        <a class="ttl" href="/p/${esc(p.id)}">${esc(p.title)}</a>
+        <a class="ttl" href="/p/${esc(p.id)}">${esc(p.editorial?.metadata?.listingTitle || p.title)}</a>
         ${p.short ? `<p class="short">${esc(p.short)}</p>` : ""}${labels ? `\n        <div class="tags">${labels}</div>` : ""}
         <div class="m">${[p.field, p.region, period(p)].filter(Boolean).map(esc).join(" · ")}</div>
       </div>
@@ -411,12 +411,12 @@ export function contributeForm(kind, pid, placeholder) {
     </form>`;
 }
 
-function figure(m) {
+function figure(m, field = (_, html) => html) {
   if (!m) return "";
   const lic = m.license_url ? `<a href="${esc(m.license_url)}" target="_blank" rel="noopener">${esc(m.license)}</a>` : esc(m.license);
   return `<figure class="pic">
-      <img src="${esc(m.src)}" alt="${esc(m.caption)}" width="960" height="720" decoding="async">
-      <figcaption>${esc(m.caption)}. <a href="${esc(m.commons)}" target="_blank" rel="noopener">${esc(m.author || "Wikimedia Commons")}</a>, ${lic}</figcaption>
+      <img src="${esc(m.src)}" alt="${esc(m.alt ?? m.caption)}" width="960" height="720" decoding="async">
+      <figcaption>${field("caption", esc(m.caption))}. <a href="${esc(m.commons)}" target="_blank" rel="noopener">${esc(m.author || "Wikimedia Commons")}</a>, ${lic}</figcaption>
     </figure>`;
 }
 
@@ -518,43 +518,60 @@ export function detailHTML(ctx, p) {
   const pv = p.provenance || {};
   const approach = Array.isArray(p.approach) ? p.approach : p.approach ? [p.approach] : [];
   const linker = s ? () => (x) => x : citeLinker(p.existing, p.archives);
+  const editorial = p.editorial || {};
+  const pieces = new Map();
+  // Stored layouts contain named slots for record fields and live reader features.
+  // A ballot, reader form or vote total is always rendered from the current context.
+  function piece(name, html, field = false) {
+    const kind = field ? "field" : "live";
+    const content = field ? editorial.rich?.[name] ?? html : html;
+    const result = ctx.manuscript
+      ? `<hp-${kind} data-name="${name}">${content}</hp-${kind}>`
+      : content;
+    pieces.set(name, result);
+    return result;
+  }
+  const field = (key, html) => piece(key, html, true);
   const lpara = (x) => para(x, linker());
-  return `
-    <div class="backrow"><a class="back" href="/">← All problems</a><span class="pn" id="pn"></span></div>
+  const base = `
+    ${piece("back", `<div class="backrow"><a class="back" href="/">← All problems</a><span class="pn" id="pn"></span></div>`)}
     <article id="ballot-reading">
     <div class="head${p.image ? " has-img" : ""}">
-      ${voteBox(ctx, p.id)}
+      ${piece("votes", voteBox(ctx, p.id))}
       <div class="head-text">
-        <h1>${esc(p.title)}</h1>
-        ${s ? "" : `<p class="short">${esc(p.short)}</p>`}
-        <div class="meta"><span>${[p.field, p.region, period(p)].filter(Boolean).map(esc).join(" · ")}</span>${tags(p)}<button type="button" class="linkbtn share" data-share>Share</button></div>
-        ${s ? "" : helpsLine(p)}
+        <h1>${field("title", esc(p.title))}</h1>
+        ${s ? "" : `<p class="short">${field("short", esc(p.short))}</p>`}
+        ${piece("metadata", `<div class="meta"><span>${[p.field, p.region, period(p)].filter(Boolean).map(esc).join(" · ")}</span>${tags(p)}<button type="button" class="linkbtn share" data-share>Share</button></div>`)}
+        ${piece("helps", s ? "" : helpsLine(p))}
       </div>
-      ${figure(p.image)}
+      ${p.image ? figure(p.image, field) : ""}
     </div>
-    ${hasBallots ? problemScores(p, ctx.ballots, scores) : ""}
-    ${s ? "" : recentWork(p)}${p.links?.length ? `<nav class="problem-links" aria-label="Related reading">${p.links.map(({ href, label }) => `<a href="${esc(href)}">${esc(label)} <span aria-hidden="true">→</span></a>`).join("")}</nav>` : ""}
+    ${piece("scores", hasBallots ? problemScores(p, ctx.ballots, scores) : "")}
+    ${piece("recent", s ? "" : recentWork(p))}${piece("related", p.links?.length ? `<nav class="problem-links" aria-label="Related reading">${p.links.map(({ href, label }) => `<a href="${esc(href)}">${esc(label)} <span aria-hidden="true">→</span></a>`).join("")}</nav>` : "")}
     <div class="detail">
     ${s ? sec("Suggestion", para(s.details) + `<p class="note">${esc(s.name || "Anonymous")} · ${when(s.t)}</p>`) : `
-    ${sec("Why it matters", lpara(p.matters))}
-    ${sec("Why it is open", lpara(p.stuck))}
-    ${p.caseStudy ? sec(esc(p.caseStudy.title), lpara(p.caseStudy.text) +
+    ${sec("Why it matters", field("matters", lpara(p.matters)))}
+    ${sec("Why it is open", field("stuck", lpara(p.stuck)))}
+    ${p.caseStudy ? sec(field("caseTitle", esc(p.caseStudy.title)), field("caseText", lpara(p.caseStudy.text)) +
       `<p>${p.caseStudy.sources.map(source => extLink(source.url, esc(source.label))).join(" · ")}</p>`, esc(p.caseStudy.id)) : ""}
-    ${sec("What would count as a solution", lpara(p.solved))}
-    ${sec("Potential approach", `<ul class="steps">${((l) => approach.map((x) => `<li>${l(esc(x))}</li>`).join(""))(linker())}</ul>
+    ${sec("What would count as a solution", field("solved", lpara(p.solved)))}
+    ${sec("Potential approach", `<ul class="steps">${field("approach", ((l) => approach.map((x) => `<li>${l(esc(x))}</li>`).join(""))(linker()))}</ul>
       ${prov("Drafted", pv.drafted_by, pv.drafted_on, `Drafted the problem statement and approach${pv.suggested_by ? `. Suggested for the site by ${pv.suggested_by}.` : ""}`)}
-      <div id="ideas" class="ideas"></div>
+      ${piece("ideas", `<div id="ideas" class="ideas"></div>
       <button type="button" class="linkbtn idea-toggle" data-idea="idea-form" aria-expanded="false">Have another idea for an approach to solving this? Suggest it here</button>
-      <div class="slide" id="idea-form"><div>${contributeForm("approach", p.id, "Your approach")}</div></div>`, "approach")}
-    ${needsOf(p).length ? sec("Who can help", needsSection(p), "help") : ""}
-    ${sec("Existing work", p.existing?.length ? `<ol class="works">${p.existing.map(cite).join("")}</ol>${p.existing.map(citeCard).join("")}
+      <div class="slide" id="idea-form"><div>${contributeForm("approach", p.id, "Your approach")}</div></div>`)}`, "approach")}
+    ${piece("needs", needsOf(p).length ? sec("Who can help", needsSection(p), "help") : "")}
+    ${piece("works", sec("Existing work", p.existing?.length ? `<ol class="works">${p.existing.map(cite).join("")}</ol>${p.existing.map(citeCard).join("")}
       <button type="button" class="linkbtn idea-toggle" data-idea="work-form" aria-expanded="false">Know of a work that belongs here? Suggest it</button>
-      <div class="slide" id="work-form"><div>${contributeForm("work", p.id, "Author, title, year and venue, with a link if you have one, and a sentence on why it belongs")}</div></div>` : "")}
-    ${sec("Archives and collections", p.archives?.length ? `<ul class="archives">${p.archives.map((a, i) => archive(a, i, noteLinker(p.existing)())).join("")}</ul>${p.archives.map(archiveCards).join("")}${prov("Compiled", pv.compiled_by, pv.compiled_on, "Compiled the existing work and archives; citations checked against DOI and catalogue records")}` : "")}`}
-    <section id="comments"><h2>Comments</h2><div class="sbody" id="cbox"></div></section>
-    ${hasBallots ? modelExplanations(p, ctx.ballots) : ""}
+      <div class="slide" id="work-form"><div>${contributeForm("work", p.id, "Author, title, year and venue, with a link if you have one, and a sentence on why it belongs")}</div></div>` : ""))}
+    ${piece("archives", sec("Archives and collections", p.archives?.length ? `<ul class="archives">${p.archives.map((a, i) => archive(a, i, noteLinker(p.existing)())).join("")}</ul>${p.archives.map(archiveCards).join("")}${prov("Compiled", pv.compiled_by, pv.compiled_on, "Compiled the existing work and archives; citations checked against DOI and catalogue records")}` : ""))}`}
+    ${piece("comments", `<section id="comments"><h2>Comments</h2><div class="sbody" id="cbox"></div></section>`)}
+    ${piece("explanations", hasBallots ? modelExplanations(p, ctx.ballots) : "")}
     </div>
     </article>`.replace(/^[ \t]+$/gm, "");
+  if (!editorial.layout) return base;
+  return editorial.layout.replace(/<hp-(?:field|live) data-name="([a-zA-Z]+)"><\/hp-(?:field|live)>/g,
+    (_, name) => pieces.get(name) ?? "");
 }
 
 // ---------- about ----------

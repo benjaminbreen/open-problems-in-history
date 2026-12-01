@@ -8,3 +8,5 @@ docs
 test
 node_modules
 .env*
+
+scripts/editor/

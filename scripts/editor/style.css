@@ -1,0 +1,216 @@
+.hp-launch,
+#hp-tools,
+#hp-dialog {
+  font:
+    14px/1.4 -apple-system,
+    BlinkMacSystemFont,
+    "Helvetica Neue",
+    sans-serif;
+  color: var(--ink, #26221f);
+}
+.hp-launch {
+  position: fixed;
+  bottom: 1.25rem;
+  right: 1.25rem;
+  z-index: 1000;
+  background: var(--bg, #fff);
+  padding: 0.7rem 1.15rem;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  box-shadow: 0 3px 14px #0002;
+  text-decoration: none;
+}
+.hp-launch[hidden],
+#hp-tools [hidden] {
+  display: none;
+}
+#hp-tools {
+  position: sticky;
+  top: 0;
+  z-index: 500;
+  background: var(--bg, #fff);
+  border-bottom: 1px solid var(--line, #c9c6c0);
+  box-shadow: 0 2px 8px #0001;
+}
+.hp-bar,
+.hp-formats {
+  max-width: 1100px;
+  padding: 8px 18px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.hp-bar {
+  min-height: 46px;
+}
+.hp-name {
+  font:
+    600 17px Georgia,
+    serif;
+  margin: 0 8px;
+}
+.hp-actions {
+  margin-left: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+#hp-status {
+  color: var(--muted, #595754);
+}
+#hp-status[data-error] {
+  color: var(--red, #b33120);
+}
+#hp-tools button,
+#hp-dialog button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border: 1px solid var(--line, #ccc);
+  border-radius: 4px;
+  padding: 5px 9px;
+  background: var(--bg, #fff);
+}
+#hp-tools button:hover,
+#hp-dialog button:hover {
+  border-color: currentColor;
+}
+#hp-tools button.hp-primary,
+#hp-dialog button.hp-primary {
+  background: var(--ink, #28231f);
+  color: var(--bg, #fff);
+}
+.hp-formats {
+  border-top: 1px solid var(--line, #ddd);
+}
+.hp-formats button {
+  min-width: 32px;
+}
+#hp-menu {
+  position: absolute;
+  z-index: 5;
+  max-width: min(90vw, 46em);
+  margin: 2px 16px;
+  padding: 10px;
+  background: var(--bg, #fff);
+  border: 1px solid var(--line, #ccc);
+  border-radius: 5px;
+  box-shadow: 0 4px 15px #0002;
+}
+#hp-menu button {
+  margin: 2px;
+}
+#hp-dialog {
+  padding: 20px;
+  position: fixed;
+  margin: auto;
+  max-width: min(580px, 90vw);
+  width: 100%;
+  max-height: 84vh;
+  overflow: auto;
+  background: var(--bg, #fff);
+  border: 1px solid var(--line, #bbb);
+  border-radius: 8px;
+}
+#hp-dialog::backdrop {
+  background: #0005;
+}
+.hp-dialog-head,
+#hp-dialog-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.hp-dialog-head h2 {
+  font:
+    500 1.5rem Georgia,
+    serif;
+  margin: 0;
+}
+#hp-dialog-body {
+  display: grid;
+  gap: 12px;
+  padding: 15px 0;
+}
+#hp-dialog label {
+  display: grid;
+  gap: 4px;
+  font-weight: 500;
+}
+#hp-dialog input,
+#hp-dialog textarea,
+#hp-dialog select {
+  width: 100%;
+  color: inherit;
+  background: var(--bg, #fff);
+  padding: 8px;
+  border: 1px solid var(--line, #aaa);
+  border-radius: 3px;
+  font: inherit;
+  box-sizing: border-box;
+}
+#hp-dialog textarea {
+  min-height: 5em;
+}
+#hp-dialog details {
+  border-top: 1px solid var(--line, #ccc);
+  padding-top: 8px;
+}
+#hp-dialog details > div {
+  padding: 8px 0 8px 10px;
+  display: grid;
+  gap: 8px;
+}
+#hp-dialog-actions {
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+.hp-selected {
+  outline: 1px dashed var(--red, #c4321c);
+  outline-offset: 4px;
+}
+.hp-writing .tiptap {
+  outline: none;
+  min-height: 1em;
+}
+.hp-writing .tiptap > p {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+.hp-writing .tiptap > p + p {
+  margin-top: 0.6em;
+}
+hp-field {
+  display: contents;
+}
+hp-live {
+  display: block;
+  margin: 4px 0;
+  font: 11px/1.4 monospace;
+  color: var(--muted, #655f59);
+}
+hp-live:before {
+  content: attr(aria-label);
+}
+hp-live[data-name="back"],
+hp-live[data-name="ideas"],
+hp-live[data-name="helps"] {
+  display: none;
+}
+.hp-reading main {
+  padding-bottom: 35vh;
+}
+.hp-reading main :is(h1, h2, h3, p, figcaption, dd, li) {
+  scroll-margin-top: 110px;
+}
+[data-hp-selected] {
+  outline: 1px dashed var(--red, #ba402c);
+  outline-offset: 4px;
+}
+.hp-reading div.hp-writing > .tiptap > p {
+  margin: revert;
+}

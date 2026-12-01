@@ -1,0 +1,28 @@
+<div id="hp-tools" aria-label="Local post editor">
+  <div class="hp-bar">
+    <a id="hp-back">← Posts</a><span class="hp-name">Local draft</span
+    ><output id="hp-status" aria-live="polite">Opening…</output>
+    <div class="hp-actions">
+      <button data-do="details">Post details</button><button data-do="preview">Preview</button
+      ><button data-do="apply" class="hp-primary">Apply to source</button>
+    </div>
+  </div>
+  <div class="hp-formats" aria-label="Formatting and blocks">
+    <button data-do="bold" aria-label="Bold (⌘B)"><b>B</b></button
+    ><button data-do="italic" aria-label="Italic (⌘I)"><i>I</i></button> <button data-do="link">Link</button
+    ><button data-do="credit">AI credit</button> <button data-do="insert">＋ Insert</button
+    ><button data-do="block">Block options</button> <button data-do="undo">Undo</button
+    ><button data-do="redo">Redo</button>
+  </div>
+  <div id="hp-menu" hidden></div>
+</div>
+<dialog id="hp-dialog">
+  <form method="dialog">
+    <div class="hp-dialog-head">
+      <h2></h2>
+      <button type="button" data-close aria-label="Close">×</button>
+    </div>
+    <div id="hp-dialog-body"></div>
+    <div id="hp-dialog-actions"></div>
+  </form>
+</dialog>

@@ -1,8 +1,8 @@
 .leads-index { --thumb-width: clamp(8rem, 13vw, 10.5rem); --column-gap: clamp(1.2rem, 3vw, 2.3rem); }
 .leads-page.leads-index .page-title { font-size: clamp(2.3rem, 5.3vw, 3.8rem); }
 .leads-index .lead-intro { max-width: 66ch; }
-.lead-jumps { margin: 4px 0 0; font: 500 12px/1.5 var(--mono); color: var(--muted); }
-.lead-jumps a { color: var(--ink-2); text-underline-offset: 3px; text-decoration-color: var(--accent); }
+.lead-jumps { width: auto; flex-wrap: wrap; gap: 0 1rem; margin: 4px 0 0; font: 500 12px/1.5 var(--mono); color: var(--muted); }
+.lead-jumps a { display: inline-flex; align-items: center; min-height: 2rem; text-decoration-line: underline; color: var(--ink-2); text-underline-offset: 3px; text-decoration-color: var(--accent); }
 .lead-section-head { margin: 2.8rem 0 0; padding-top: 12px; border-top: 2px solid var(--ink); font: 600 13px/1.4 var(--mono); letter-spacing: .08em; text-transform: uppercase; scroll-margin-top: 16px; }
 .lead-section-note { margin: .55rem 0 0; max-width: 66ch; font: 1rem/1.45 var(--serif); color: var(--muted); }
 .lead-index-list { list-style: none; margin: 2rem 0 0; padding: 0; border-bottom: 1px solid var(--rule); }
@@ -18,6 +18,7 @@
   margin: 0;
   border: 0;
 }
+.lead-excerpt { display: contents; }
 .lead-thumb { grid-area: thumb; display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: var(--bg-2); }
 .lead-entry[href$="/mughal-dodo"] .lead-thumb { object-fit: contain; background: transparent; }
 .lead-entry[href$="/wilkinson-dictionary"] .lead-thumb { object-position: 50% 22%; }
@@ -30,12 +31,18 @@
 .lead-versions { margin: .55rem 0 0 calc(var(--thumb-width) + var(--column-gap)); }
 .lead-versions a { display: inline-block; }
 @media (max-width: 640px) {
-  .leads-index { --thumb-width: 5.4rem; --column-gap: .9rem; }
-  .lead-index-list { margin-top: 1.5rem; }
+  .leads-index { --thumb-width: clamp(4.25rem, 20vw, 5.5rem); }
+  .lead-section-head { margin-top: 1.4rem; scroll-margin-top: calc(var(--head-h, 0px) + .75rem); }
+  .lead-section-head + .lead-index-list, .lead-section-note + .lead-index-list { margin-top: .35rem; }
   .lead-index-row { padding-block: 1.1rem; }
-  .leads-index .lead-entry { grid-template-areas: "thumb label" "thumb title" "summary summary" "details details"; }
-  .leads-index .lead-label { align-self: end; }
-  .leads-index .lead-entry .lead-summary { margin-top: .7rem; }
+  .lead-index-row:first-child { border-top: 0; padding-top: .5rem; }
+  .leads-index .lead-entry { grid-template-columns: minmax(0, 1fr); grid-template-areas: "title" "label" "excerpt" "details"; row-gap: .45rem; }
+  .leads-index .lead-entry h2 { margin: 0; }
+  .leads-index .lead-label { text-transform: none; letter-spacing: .025em; color: var(--muted); font-size: .75rem; }
+  .lead-place { display: none; }
+  .lead-excerpt { display: flow-root; grid-area: excerpt; }
+  .lead-excerpt .lead-thumb { float: right; width: var(--thumb-width); margin: .15rem 0 .25rem .85rem; }
+  .leads-index .lead-entry .lead-summary { margin: 0; }
   .lead-versions { margin-left: 0; }
 }
 @media (max-width: 380px) {

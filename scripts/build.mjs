@@ -24,7 +24,13 @@ import { grantDescription, grantHTML, grantTitle, langleyDescription, langleyHTM
 import { wilkinsonDescription, wilkinsonHTML, wilkinsonTitle } from "../src/exhibits/leads/wilkinson.js";
 import { wilkinsonBDescription, wilkinsonBHTML, wilkinsonBTitle } from "../src/exhibits/leads/wilkinson-b.js";
 
-const OUT = "dist";
+import { applyPostPages, sourceRecord } from "./post-content.mjs";
+
+const privateBuild = process.env.HP_LOCAL_BUILD;
+if (privateBuild && !/^[a-zA-Z0-9_-]+$/.test(privateBuild)) throw Error("Invalid local build directory");
+const OUT = privateBuild ? path.join(".data/editor/builds", path.basename(privateBuild)) : "dist";
+const staging = privateBuild && process.env.HP_STAGED_RECORD
+  ? new Map([JSON.parse(fs.readFileSync(process.env.HP_STAGED_RECORD, "utf8"))]) : new Map();
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 
@@ -44,7 +50,7 @@ const dir = "data/problems";
 const need = ["id", "title", "short", "region", "field", "start", "end", "flags", "matters", "stuck", "solved", "approach", "existing", "archives"];
 const problems = [];
 for (const f of fs.readdirSync(dir).filter((f) => f.endsWith(".json")).sort()) {
-  const p = JSON.parse(fs.readFileSync(`${dir}/${f}`, "utf8"));
+  const p = staging.get(`/p/${f.slice(0, -5)}`) ?? JSON.parse(fs.readFileSync(`${dir}/${f}`, "utf8"));
   const missing = need.filter((k) => p[k] === undefined);
   if (missing.length) console.warn(`${f}: missing ${missing.join(", ")}`);
   p.existing = (p.existing || []).sort((a, b) => a.year - b.year);
@@ -58,10 +64,16 @@ for (const f of fs.readdirSync(dir).filter((f) => f.endsWith(".json")).sort()) {
     const { caption, commons, author, license, license_url } = JSON.parse(fs.readFileSync(imgMeta, "utf8"));
     p.image = { src: `/img/${p.id}.webp`, caption, commons, author, license, license_url };
   }
+  if (p.editorial?.image) p.image = { ...p.image, ...p.editorial.image };
+  if (p.editorial?.noImage) delete p.image;
   problems.push(p);
 }
 const byId = new Map(problems.map((p) => [p.id, p]));
 const leadTitles = new Map([...[...archiveLeads, ...leadStubs].map(lead => [lead.slug, lead.title]), ["prephonograph-music", prephonographMusicTitle], ["ceres-1893", ceresTitle], ["phantom-disasters", phantomTitle], ["makassar-smallpox", makassarSmallpoxTitle], ["1770-superstorm", superstormTitle], ["dodo-journal", dodoTitle], ["grant-cylinder", grantTitle], ["wilkinson-dictionary", wilkinsonTitle], ["langley-kite", langleyTitle]]);
+for (const [slug] of leadTitles) {
+  const post = staging.get("/leads/" + slug) ?? sourceRecord("/leads/" + slug);
+  if (post.metadata?.title) leadTitles.set(slug, post.metadata.title);
+}
 for (const p of problems) {
   const links = [
     ...(p.leads || []).map((id) => ({ href: `/leads/${id}`, label: leadTitles.get(id) })),
@@ -70,7 +82,12 @@ for (const p of problems) {
   if (links.some((link) => !link.label)) throw new Error(`Unknown related page for ${p.id}`);
   if (links.length) p.links = links;
 }
-fs.writeFileSync("data/problems.json", JSON.stringify(problems));
+function dataset(name, json) {
+  const text = JSON.stringify(json);
+  writeOut("data/" + name, text);
+  if (!privateBuild) fs.writeFileSync("data/" + name, text);
+}
+dataset("problems.json", problems);
 
 // The Markdown sent to judges is also the source of the human ballot.
 const originalPacket = fs.readFileSync("." + originalPacketPath, "utf8");
@@ -102,7 +119,7 @@ function expandedPacket(packetPath, titles) {
     throw new Error(`Question IDs do not match ${packetPath}`);
   return { packet, instructions, questions };
 }
-const { packet, instructions, questions } = expandedPacket(currentPacketPath, new Map(problems.map(p => [p.id, p.title])));
+const { packet, instructions, questions } = expandedPacket(currentPacketPath, new Map(problems.map(p => [p.id, p.editorial?.ratedTitle ?? p.title])));
 function matchingBriefs(earlier) {
   const byId = new Map(earlier.map(q => [q.id, q]));
   return questions.filter(q => JSON.stringify(q) === JSON.stringify(byId.get(q.id))).map(q => q.id);
@@ -154,7 +171,7 @@ for (const [id, result] of Object.entries(ai)) {
   const ratedTitle = originalTitles.get(id);
   if (ratedTitle !== byId.get(id).title) result.ratedTitle = ratedTitle;
 }
-fs.writeFileSync("data/research-potential.json", JSON.stringify({ questions, ...archivedQuestions, archivedInstructions, unchangedIdsByRound, readingLinks, guide, rubric, scoringNote, originalRubric, currentRoundId, aiRoundId: originalRoundId, ai, ballots }));
+dataset("research-potential.json", { questions, ...archivedQuestions, archivedInstructions, unchangedIdsByRound, readingLinks, guide, rubric, scoringNote, originalRubric, currentRoundId, aiRoundId: originalRoundId, ai, ballots });
 
 // Copy static assets, client modules, public data and exhibit assets into dist/.
 copyOut("assets/img", "img");
@@ -171,8 +188,9 @@ copyOut("src/exhibits/null-results/null-result.css", "null-results/null-result.c
 copyOut("data/problems", "data/problems");
 copyOut("data/recent", "data/recent");
 copyOut("data/SCHEMA.md", "data/SCHEMA.md");
-copyOut("data/problems.json", "data/problems.json");
-copyOut("data/research-potential.json", "data/research-potential.json");
+for (const [route, record] of staging) {
+  if (route.startsWith("/p/")) writeOut(`data/problems/${record.id}.json`, JSON.stringify(record, null, 2) + "\n");
+}
 copyOut("rating-passes", "rating-passes");
 
 // Content hash on the CSS and JS URLs so browsers fetch new copies after each change.
@@ -180,16 +198,16 @@ const ver = crypto.createHash("sha1").update([
   "src/client/style.css",
   "src/client/app.js",
   "src/render.js",
-  "data/problems.json",
-  "data/research-potential.json",
+  OUT + "/data/problems.json",
+  OUT + "/data/research-potential.json",
   "src/lib/potential.js",
   "src/exhibits/leads/static/grant-cylinder/grant-player.js",
 ].map((f) => fs.readFileSync(f)).join("")).digest("hex").slice(0, 8);
 const template = fs.readFileSync("src/template.html", "utf8")
   .replace('href="/style.css"', `href="/style.css?v=${ver}"`).replace('src="/app.js"', `src="/app.js?v=${ver}"`);
 const page = ({ title, description, head = "", main }) => template
-  .replace("{{title}}", esc(title)).replace("{{description}}", esc(description))
-  .replace("{{head}}", head).replace("{{main}}", main);
+  .replace("{{title}}", () => esc(title)).replace("{{description}}", () => esc(description))
+  .replace("{{head}}", () => head).replace("{{main}}", () => main);
 const ctx = { ai, ballots, tally: {}, counts: {}, mine: {}, open: new Set() };
 const SITE = "Open Problems in History";
 const URL = "https://historyproblems.com";
@@ -517,4 +535,5 @@ if (fs.existsSync("README.md")) {
   }
 }
 
+applyPostPages(OUT, staging);
 console.log(`${problems.length} problems, ${problems.length} pages -> ${OUT}/`);

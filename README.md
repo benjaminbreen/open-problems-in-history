@@ -195,6 +195,16 @@ npm run dev
 - Local votes, comments, ratings, and suggestions are stored in `.data/store.json`.
 - The local admin token defaults to `dev` (visit `http://localhost:4320/admin`).
 
+### Editing existing posts on your Mac
+
+From the repository, run `npm install` after pulling editor dependencies, then `npm run edit`. On macOS this opens the Leads index in your browser. The terminal prints the loopback address. Use the Problems link for ranked entries, or open any lead, cautionary tale, or null result and choose **Edit draft**. To start without opening a browser, run `npm run edit -- --no-open`. Stop the server with Control-C.
+
+Click a headline, paragraph, or figure caption to type. Select text for emphasis, a link, or a **Written by** credit. With just a cursor, **AI credit** inserts a badge there. **Insert** adds prose, a heading, an inset, a hero, featured text, an image, or a byline. Select an image or another block and use **Block options** to edit, move, or remove it. **Select enclosing** lets you move a whole section or a passage with its notes. **Post details** includes listing and sharing metadata, author, date, and the structured archive and scholarship records for ranked problems.
+
+Drafts and uploaded images autosave under the Git-ignored `.data/editor/` folder. **Preview** opens the article or its listing using the static site build. **Apply to source** checks a private build before writing source files. On exhibits, edits are stored in `data/posts/<section>/<slug>.json`; a saved body becomes that exhibit’s article markup, while its original scripts and styles still supply its interactive features. Ranked edits update `data/problems/<id>.json` and the generated datasets. A changed headline keeps the original ballot wording intact. Uploaded images used by an applied post go into `assets/media/editor/`.
+
+Review and commit those changes through the normal deployment workflow. Under **Post details → Draft and revision history**, you can reopen a previous applied version as a draft, download a draft copy, or discard a draft. If source changes externally while you are editing, the editor blocks a stale apply. Download the draft for comparison, restart the editor, and reconcile it against the updated source. Local drafts and revisions live only on this Mac.
+
 ### Commands
 
 | Command | Action |

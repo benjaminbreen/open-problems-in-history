@@ -3,7 +3,7 @@ import { archiveLeads } from "./archive-leads.js";
 import { cautionaryTales } from "../cautionary-tales/index.js";
 import { nullResults } from "../null-results/index.js";
 import { notedPassages } from "../../lib/lead-notes.js";
-import { leadByline } from "../../render.js";
+import { esc, leadByline } from "../../render.js";
 import { wilkinsonTitle } from "./wilkinson.js";
 
 import { dodoTitle, dodoDescription } from "./dodo.js";
@@ -24,7 +24,15 @@ const transfer = "https://www.nps.gov/edis/learn/photosmultimedia/upload/08-tenh
 const plan = "https://scholarsjunction.msstate.edu/cgi/viewcontent.cgi?article=1003&amp;context=fdg-and-ihg-correspondence#page=7";
 const register = "https://books.google.com/books?id=V33R3iW7K50C&amp;pg=RA1-PA61";
 
-export const leadsDescription = "Preliminary writeups of promising leads, cautionary tales and null results from tackling open historical problems using digitized archives and agentic research.";
+export const leadsDescription = "What AI-assisted archival research turns up, where it goes wrong, and what remains unresolved.";
+
+// Three-part index labels give place, period and subject. Keep the full label
+// available to the editor, with period and subject taking priority on phones.
+export function leadIndexLabel(label) {
+  const parts = label.split(" · ");
+  if (parts.length !== 3) return esc(label);
+  return `<span class="lead-place">${esc(parts[0])} · </span>${esc(parts.slice(1).join(" · "))}`;
+}
 
 export function leadsHTML() {
   // First appearance of each writeup on the Leads index, in repository time.
@@ -101,17 +109,19 @@ export function leadsHTML() {
   const renderRows = (list) => [...list].sort((a, b) => Date.parse(b.published) - Date.parse(a.published)).map(entry => `
     <li class="lead-index-row">
       <a class="lead-entry" href="${entry.href || `/leads/${entry.slug}`}" aria-labelledby="title-${entry.slug}">
-        <img class="lead-thumb" src="${entry.image}" alt="${entry.alt}" width="168" height="126">
-        <p class="lead-label">${entry.label}</p>
         <h2 id="title-${entry.slug}">${entry.title}</h2>
-        <p class="lead-summary">${entry.description}</p>
+        <p class="lead-label">${leadIndexLabel(entry.label)}</p>
+        <div class="lead-excerpt">
+          <img class="lead-thumb" src="${entry.image}" alt="${entry.alt}" width="168" height="126">
+          <p class="lead-summary">${entry.description}</p>
+        </div>
         <div class="lead-index-details"><span class="lead-link">${entry.action} <span aria-hidden="true">→</span></span><time datetime="${entry.published}">Published ${dateFormat.format(new Date(entry.published))}</time></div>
       </a>${entry.versions ? `\n      <p class="lead-versions">${entry.versions}</p>` : ""}
     </li>`).join("");
   return `<article class="leads-page leads-index">
     <h1 class="page-title">Leads and warnings</h1>
     <p class="lead-intro">${leadsDescription}</p>
-    <p class="lead-jumps"><a href="#promising-leads">Promising leads</a> · <a href="#cautionary-tales">Cautionary tales</a> · <a href="#null-results">Null results</a></p>
+    <nav class="lead-jumps" aria-label="On this page"><a href="#promising-leads">Leads</a><a href="#cautionary-tales">Cautionary tales</a><a href="#null-results">Null results</a></nav>
     <h2 class="lead-section-head" id="promising-leads">Promising leads</h2>
     <ol class="lead-index-list" aria-label="Promising leads, newest first">${renderRows(entries)}</ol>
     <h2 class="lead-section-head" id="cautionary-tales">Cautionary tales</h2>

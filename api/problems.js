@@ -8,7 +8,11 @@ import { impact } from "../src/lib/impact.js";
 import { humanPotential, compareRank } from "../src/lib/potential.js";
 import round from "../data/research-potential.json" with { type: "json" };
 
-export default async function handler(req, res) {
+export default function handler(req, res) {
+  return readProblems(req, res, problems, round, db);
+}
+
+export async function readProblems(req, res, problems, round, db) {
   res.setHeader("Cache-Control", "public, s-maxage=60, stale-while-revalidate=600");
   res.setHeader("Access-Control-Allow-Origin", "*");
   const destination = Object.hasOwn(round.readingLinks, req.query.id) && round.readingLinks[req.query.id];
