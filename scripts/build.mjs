@@ -10,7 +10,7 @@ import crypto from "node:crypto";
 import { rankBallots, validJudgment, compareRank, editions, originalPacketPath, currentPacketPath, expandedRoundId, currentRoundId, originalRoundId } from "../src/lib/potential.js";
 import { esc, rowHTML, detailHTML, aboutHTML, methodsHTML, colophonHTML, forHTML, forIndexHTML, NEEDS, collectSources, sourcesHTML, period, REPO } from "../src/render.js";
 
-import { findingsDescription, findingsHTML } from "../src/exhibits/findings/index.js";
+import { findings, findingsDescription, findingsHTML, findingHTML } from "../src/exhibits/findings/index.js";
 import { leadStubs, stubHTML } from "../src/exhibits/leads/stubs.js";
 import { archiveLeads } from "../src/exhibits/leads/archive-leads.js";
 import { cautionaryTales } from "../src/exhibits/cautionary-tales/index.js";
@@ -297,9 +297,27 @@ writeOut("findings/index.html", page({
   title: `Findings · ${SITE}`,
   description: findingsDescription,
   head: social({ title: `Findings · ${SITE}`, description: findingsDescription, url: `${URL}/findings`, image: `${URL}/og/index.jpg` })
-    + `<link rel="stylesheet" href="/findings/index.css?v=${ver}">\n`,
+    + '<link rel="stylesheet" href="/leads/index.css">\n'
+    + `<link rel="stylesheet" href="/findings/index.css?v=${ver}">\n`
+    + `<script>
+        function openLegacyFinding() {
+          if (location.hash === "#portia-1614") location.replace("/findings/portia-1614");
+        }
+        window.addEventListener("hashchange", openLegacyFinding);
+        openLegacyFinding();
+      </script>\n`,
   main: findingsHTML(),
 }));
+for (const finding of findings) {
+  const { slug, title, description } = finding;
+  writeOut(`findings/${slug}/index.html`, page({
+    title: `${title} · ${SITE}`,
+    description,
+    head: social({ title, description, url: `${URL}/findings/${slug}`, image: `${URL}/og/index.jpg`, type: "article" })
+      + `<link rel="stylesheet" href="/findings/index.css?v=${ver}">\n`,
+    main: findingHTML(finding),
+  }));
+}
 
 writeOut("leads/index.html", page({
   title: `Leads and warnings · ${SITE}`,
@@ -537,6 +555,7 @@ ${NEEDS.map((n) => `<url><loc>${URL}/for/${n.slug}</loc></url>`).join("\n")}
 <url><loc>${URL}/sources</loc></url>
 <url><loc>${URL}/leads</loc></url>
 <url><loc>${URL}/findings</loc></url>
+${findings.map(({ slug }) => `<url><loc>${URL}/findings/${slug}</loc></url>`).join("\n")}
 <url><loc>${URL}/leads/heerlen</loc></url>
 <url><loc>${URL}/leads/heerlen-v2</loc></url>
 <url><loc>${URL}/leads/heerlen-c</loc></url>
