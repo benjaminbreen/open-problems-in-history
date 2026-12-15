@@ -24,6 +24,7 @@
 <p align="center">
   <a href="https://historyproblems.com"><strong>Live Site</strong></a> ·
   <a href="https://historyproblems.com/leads">Leads &amp; Exhibits</a> ·
+  <a href="https://historyproblems.com/findings">Findings</a> ·
   <a href="https://historyproblems.com/for">Who Can Help</a> ·
   <a href="https://historyproblems.com/sources">Sources</a> ·
   <a href="https://historyproblems.com/methods">Methods</a> ·
@@ -103,6 +104,7 @@ open-problems-in-history/
 │   ├── client/                   #   Browser runtime (app.js) & global stylesheet (style.css)
 │   ├── exhibits/                 #   Primary-source exhibits, cautionary tales & null results
 │   │   ├── leads/                #     Lead renderer modules + static/ exhibit assets
+│   │   ├── findings/             #     Short findings with scans and transcriptions
 │   │   ├── cautionary-tales/     #     Cautionary tales module & CSS
 │   │   └── null-results/         #     Null results module & CSS
 │   ├── lib/                      #   Shared Node/browser logic (potential, impact, store, notify)

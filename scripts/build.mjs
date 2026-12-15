@@ -10,6 +10,7 @@ import crypto from "node:crypto";
 import { rankBallots, validJudgment, compareRank, editions, originalPacketPath, currentPacketPath, expandedRoundId, currentRoundId, originalRoundId } from "../src/lib/potential.js";
 import { esc, rowHTML, detailHTML, aboutHTML, methodsHTML, colophonHTML, forHTML, forIndexHTML, NEEDS, collectSources, sourcesHTML, period, REPO } from "../src/render.js";
 
+import { findingsDescription, findingsHTML } from "../src/exhibits/findings/index.js";
 import { leadStubs, stubHTML } from "../src/exhibits/leads/stubs.js";
 import { archiveLeads } from "../src/exhibits/leads/archive-leads.js";
 import { cautionaryTales } from "../src/exhibits/cautionary-tales/index.js";
@@ -189,6 +190,7 @@ copyOut("src/client/style.css", "style.css");
 copyOut("src/render.js", "render.js");
 copyOut("src/lib/potential.js", "lib/potential.js");
 copyOut("src/exhibits/leads/static", "leads");
+copyOut("src/exhibits/findings/index.css", "findings/index.css");
 copyOut("src/exhibits/cautionary-tales/tale.css", "cautionary-tales/tale.css");
 copyOut("src/exhibits/null-results/null-result.css", "null-results/null-result.css");
 copyOut("data/problems", "data/problems");
@@ -202,6 +204,7 @@ copyOut("rating-passes", "rating-passes");
 // Content hash on the CSS and JS URLs so browsers fetch new copies after each change.
 const ver = crypto.createHash("sha1").update([
   "src/client/style.css",
+  "src/exhibits/findings/index.css",
   "src/client/app.js",
   "src/render.js",
   OUT + "/data/problems.json",
@@ -289,6 +292,14 @@ for (const p of problems) {
     main: detailHTML(ctx, p),
   }));
 }
+
+writeOut("findings/index.html", page({
+  title: `Findings · ${SITE}`,
+  description: findingsDescription,
+  head: social({ title: `Findings · ${SITE}`, description: findingsDescription, url: `${URL}/findings`, image: `${URL}/og/index.jpg` })
+    + `<link rel="stylesheet" href="/findings/index.css?v=${ver}">\n`,
+  main: findingsHTML(),
+}));
 
 writeOut("leads/index.html", page({
   title: `Leads and warnings · ${SITE}`,
@@ -525,6 +536,7 @@ writeOut("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 ${NEEDS.map((n) => `<url><loc>${URL}/for/${n.slug}</loc></url>`).join("\n")}
 <url><loc>${URL}/sources</loc></url>
 <url><loc>${URL}/leads</loc></url>
+<url><loc>${URL}/findings</loc></url>
 <url><loc>${URL}/leads/heerlen</loc></url>
 <url><loc>${URL}/leads/heerlen-v2</loc></url>
 <url><loc>${URL}/leads/heerlen-c</loc></url>
@@ -606,6 +618,7 @@ ${problems.map((p) => `- [${p.title}](${URL}/p/${p.id}): ${p.short} · ${p.field
 - Problems grouped by the specialities they need (archivists, geneticists, astronomers and others), with what each could do: ${URL}/for and ${URL}/for/<speciality>
 - How the problems were chosen and how research potential is ranked: ${URL}/methods
 - Primary-source exhibits and cautionary tales: ${URL}/leads
+- Findings with scans and transcriptions: ${URL}/findings
 - Every work and archive cited across the problems: ${URL}/sources
 - Current research-potential ballot and source briefs (Markdown): ${URL}${currentPacketPath}
 - About the project: ${URL}/about

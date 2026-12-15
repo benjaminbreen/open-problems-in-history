@@ -752,7 +752,7 @@ function route() {
 }
 
 // Pre-rendered sections the client router leaves alone.
-const isStaticPath = (path) => /^\/(leads|cautionary-tales|null-results)(\/|$)/.test(path);
+const isStaticPath = (path) => /^\/(leads|findings|cautionary-tales|null-results)(\/|$)/.test(path);
 
 // Links handled by the client router: same-origin pages only, not files (llms.txt, images) or the API.
 function internal(a, e) {
