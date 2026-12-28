@@ -6,6 +6,8 @@ import { atlasFigure, atlasCredits } from '../../lib/atlas-figure.js';
 import buruRegion from '../../../assets/shared/maps/buru.json' with { type: 'json' };
 import indonesia from '../../../assets/shared/maps/indonesia.json' with { type: 'json' };
 import { places as buruPlaces } from './static/buru-tsunami/places.js';
+import { beforeBroadStreet } from './before-broad-street.js';
+import { hunt } from './sterry-hunt.js';
 
 const archive = number => `https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/7913/file/NL-HaNA_1.04.02_7913_${number}`;
 const map = 'https://commons.wikimedia.org/wiki/File:AMH-7996-KB_Map_of_the_island_of_Boero.jpg';
@@ -127,4 +129,4 @@ function khipuHTML() {
   ]);
 }
 
-export const archiveLeads = [{ ...buru, html: buruHTML }, { ...khipus, html: khipuHTML }];
+export const archiveLeads = [beforeBroadStreet, hunt, { ...buru, html: buruHTML }, { ...khipus, html: khipuHTML }];

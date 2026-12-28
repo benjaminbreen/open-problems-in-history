@@ -4,6 +4,7 @@
 .findings p { max-width: 42em; margin: .7em 0 1.45em; font-size: 1.22rem; line-height: 1.4; color: var(--ink-2); }
 .finding-sources { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(1.5rem, 4vw, 3rem); }
 .finding-sources figure { margin: 0; display: grid; grid-row: span 3; grid-template-rows: subgrid; }
+.finding-sources.scans-only figure { grid-row: span 2; }
 .finding-sources figcaption { border-top: 1px solid var(--rule); padding: .85em 0 .7em; font-size: 1.09rem; line-height: 1.3; }
 .finding-scan { display: block; cursor: zoom-in; }
 .finding-scan svg { display: block; width: 100%; overflow: hidden; }
@@ -20,6 +21,8 @@
 
 #johnston-1855 .lead-thumb { object-position: 50% 7%; }
 .finding-sources p { margin: 1.2em 0 0; font-size: 1.08rem; }
+.finding-sources blockquote p { margin: .8em 0 0; font-size: inherit; line-height: inherit; color: inherit; }
+.finding-sources blockquote p:first-child { margin-top: 0; }
 .finding-translation { display: block; margin-bottom: .45em; font: .78rem/1.45 var(--mono); color: var(--muted); }
 .finding-variant { margin-top: 2rem; border-top: 1px solid var(--rule); }
 .finding-variant summary { padding: .9em 0; cursor: pointer; font-size: 1.2rem; }

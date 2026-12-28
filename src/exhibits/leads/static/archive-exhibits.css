@@ -1,5 +1,6 @@
 @import url("/leads/methodology.css");
 @import url("/leads/notes.css");
+@import url("/findings/index.css");
 
 .leads-page.archive-lead { max-width: 67.5rem; margin: 1.6rem auto 3rem; }
 .archive-lead a { text-underline-offset: .17em; }
@@ -20,6 +21,7 @@
 .exhibit-jump { font: .86rem/1.5 var(--mono); }
 .archive-lead .lead-passage { color: var(--ink-2); font: 1.21rem/1.52 var(--serif); }
 .archive-lead .lead-passage > p { margin: 0 0 .85em; }
+.lead-passage > .finding-sources { margin: .4rem 0 1.8rem; }
 .archive-lead :is(.lead-passage, .source-exhibit) > h2 {
   margin: 1.4rem 0 .6rem; border: 0; padding: 0; color: var(--ink);
   text-transform: none; letter-spacing: -.025em; font: 500 clamp(1.6rem, 3vw, 2.06rem)/1.14 var(--serif);
