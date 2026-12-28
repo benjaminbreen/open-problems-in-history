@@ -542,7 +542,9 @@ ul.holdings li { padding: 4px 8px 8px; font: 15px/1.45 var(--serif); }
 ul.holdings li:last-child { padding-bottom: 4px; }
 
 /* sticky header: hides while scrolling down, returns on scroll up (app.js); the list's sort headings stick beneath it */
-.top { position: sticky; top: 0; z-index: 20; background: var(--bg); box-shadow: 0 0 0 100vmax var(--bg); clip-path: inset(0 -100vmax); transition: transform .3s cubic-bezier(.3,0,.2,1); }
+.top { position: sticky; top: 0; z-index: 20; background: var(--bg); transition: transform .3s cubic-bezier(.3,0,.2,1); }
+/* Fills the gutters. Not a clipped 100vmax shadow: browsers can drop the clip mid-scroll, blanking the page. */
+.top::before { content: ""; position: absolute; inset: 0 calc(50% - 50vw); z-index: -1; background: var(--bg); pointer-events: none; }
 .top.away { transform: translateY(-100%); }
 .thead { position: sticky; top: var(--head-h, 0px); z-index: 10; background: var(--bg); transition: top .3s cubic-bezier(.3,0,.2,1); }
 @media (prefers-reduced-motion: reduce) { .top, .thead { transition: none; } }
