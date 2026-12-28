@@ -1,8 +1,9 @@
 import { esc } from "../../render.js";
+import { johnston } from "./johnston-1855.js";
 import { portia } from "./portia-1614.js";
 
 // Newest first. The build generates a separate page and sitemap entry for each finding.
-export const findings = [portia];
+export const findings = [johnston, portia];
 export const findingsDescription = "Historical findings with scans and transcriptions of the original sources.";
 
 export function findingsHTML() {

@@ -1,15 +1,7 @@
+import { scan } from "./scan.js";
+
 const quarto = "https://archive.org/details/bim_early-english-books-1475-1640_the-most-excellent-histo_shakespeare-william_1600/page/n57/mode/1up";
 const andrewes = "https://archive.org/details/bim_early-english-books-1475-1640_christ-his-crosse-_andrewes-john_1614";
-
-// Show a passage in page coordinates. The link opens the complete scan.
-function scan(file, width, height, viewBox, label) {
-  const src = "/media/findings/" + file;
-  return `<a class="finding-scan" href="${src}" aria-label="View full page of ${label}">
-    <svg viewBox="${viewBox}" aria-hidden="true">
-      <image href="${src}" width="${width}" height="${height}"/>
-    </svg>
-  </a>`;
-}
 
 export const portia = {
   slug: "portia-1614",
